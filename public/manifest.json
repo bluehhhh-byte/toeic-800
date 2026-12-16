@@ -1,0 +1,32 @@
+{
+  "name": "TOEIC 800 입문 학습앱",
+  "short_name": "TOEIC 800",
+  "description": "틴더식 단어 스와이프와 듀오링고 스타일 게이미피케이션으로 매일 즐겁게 TOEIC 800점을 달성하는 모바일 학습 앱",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f7f9f5",
+  "theme_color": "#58cc02",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

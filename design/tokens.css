@@ -1,0 +1,325 @@
+/* ==========================================================================
+   TOEIC 800 Beginner Study App — Design Tokens (Duolingo-Inspired Playful UI)
+   Bright green primary, chunky 3D-press shadows, playful rounded type,
+   XP/streak gamification accents, clean white cards, full dark mode.
+   ========================================================================== */
+
+:root {
+  color-scheme: light dark;
+
+  /* ── Brand & Gamification Palette ─────────────────────────────────────── */
+  /* Feather Green (Primary) */
+  --color-green-400: #61e002;
+  --color-green-500: #58cc02;
+  --color-green-600: #46a302;
+  --color-green-700: #337a00;
+  --color-green-100: #d7ffb8;
+  --color-green-50: #efffe0;
+
+  /* Macaw Sky Blue (Secondary / Info / Audio) */
+  --color-blue-400: #3cc3ff;
+  --color-blue-500: #1cb0f6;
+  --color-blue-600: #1899d6;
+  --color-blue-700: #0c74a8;
+  --color-blue-100: #ddf4ff;
+
+  /* Streak Fox Orange */
+  --color-orange-500: #ff9600;
+  --color-orange-600: #d97706;
+  --color-orange-100: #fff2d9;
+
+  /* XP Bee Gold */
+  --color-gold-500: #ffc800;
+  --color-gold-600: #cc9400;
+  --color-gold-700: #9a6d00;
+  --color-gold-100: #fff8d6;
+
+  /* Cardinal Coral Red (Wrong / Danger) */
+  --color-red-500: #ff4b4b;
+  --color-red-600: #ea2b2b;
+  --color-red-700: #c41d1d;
+  --color-red-100: #ffdfe0;
+
+  /* Quiz Gem Purple */
+  --color-purple-500: #a855f7;
+  --color-purple-600: #8b3dff;
+  --color-purple-100: #f3e8ff;
+
+  /* ── Semantic Colors (Light Mode Default) ─────────────────────────────── */
+  --color-bg: #f7f9f5;
+  --color-bg-accent: #edf9e3;
+  --color-surface: #ffffff;
+  --color-surface-subtle: #f7f8fa;
+  --color-surface-hover: #f0f4f8;
+  --color-surface-elevated: #ffffff;
+
+  --color-text: #2b3540;
+  --color-text-secondary: #4b5563;
+  --color-text-muted: #667380;
+
+  --color-border: #e5e7eb;
+  --color-border-strong: #d5dbe2;
+  --color-card-ledge: #e2e6eb;
+
+  --color-brand: var(--color-green-500);
+  --color-brand-hover: var(--color-green-400);
+  --color-brand-ledge: var(--color-green-600);
+  --color-brand-text: var(--color-green-700);
+  --color-brand-soft: var(--color-green-50);
+  --color-brand-soft-strong: var(--color-green-100);
+  --color-brand-border: #9be864;
+  --color-on-brand: #ffffff;
+
+  --color-secondary: var(--color-blue-500);
+  --color-secondary-hover: var(--color-blue-400);
+  --color-secondary-ledge: var(--color-blue-600);
+  --color-secondary-text: var(--color-blue-700);
+  --color-secondary-soft: var(--color-blue-100);
+  --color-secondary-border: #84d8ff;
+
+  --color-ok: var(--color-green-700);
+  --color-ok-fill: var(--color-green-500);
+  --color-ok-ledge: var(--color-green-600);
+  --color-ok-soft: var(--color-green-100);
+  --color-ok-border: #7ae033;
+
+  --color-warn: var(--color-orange-600);
+  --color-warn-fill: var(--color-orange-500);
+  --color-warn-ledge: #d97800;
+  --color-warn-soft: var(--color-orange-100);
+  --color-warn-border: #ffc66d;
+
+  --color-xp: var(--color-gold-700);
+  --color-xp-fill: var(--color-gold-500);
+  --color-xp-soft: var(--color-gold-100);
+  --color-xp-border: #f5d25c;
+
+  --color-ng: var(--color-red-700);
+  --color-ng-fill: var(--color-red-500);
+  --color-ng-ledge: var(--color-red-600);
+  --color-ng-soft: var(--color-red-100);
+  --color-ng-border: #ff9c9c;
+
+  --color-focus-ring: rgba(28, 176, 246, 0.45);
+  --color-hero-bg: #58cc02;
+  --color-hero-to: #46a302;
+  --color-hero-ledge: #3b8a00;
+  --color-hero-text: #ffffff;
+  --color-hero-muted: rgba(255, 255, 255, 0.92);
+
+  /* Legacy aliases */
+  --bg: var(--color-bg);
+  --card: var(--color-surface);
+  --text: var(--color-text);
+  --muted: var(--color-text-muted);
+  --brand: var(--color-brand);
+  --brand-soft: var(--color-brand-soft);
+  --ok: var(--color-ok);
+  --ok-soft: var(--color-ok-soft);
+  --ng: var(--color-ng);
+  --ng-soft: var(--color-ng-soft);
+  --mid: var(--color-warn);
+  --border: var(--color-border);
+
+  /* ── Typography (Playful Rounded + Crisp Korean) ──────────────────────── */
+  --font-display: 'Nunito', 'Jua', 'Pretendard Variable', Pretendard, 'Apple SD Gothic Neo', sans-serif;
+  --font-sans: 'Nunito', 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont,
+    'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --text-xs: 0.78rem;     /* 12.5px */
+  --text-sm: 0.9rem;      /* 14.4px */
+  --text-base: 1rem;      /* 16px */
+  --text-lg: 1.15rem;     /* 18.4px */
+  --text-xl: 1.3rem;      /* 20.8px */
+  --text-2xl: 1.6rem;     /* 25.6px */
+  --text-3xl: 2.25rem;    /* 36px */
+
+  --leading-tight: 1.25;
+  --leading-snug: 1.4;
+  --leading-normal: 1.6;
+
+  --weight-regular: 500;
+  --weight-medium: 600;
+  --weight-semibold: 700;
+  --weight-bold: 800;
+  --weight-extrabold: 900;
+
+  /* ── Spacing Scale (4px base grid) ────────────────────────────────────── */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+
+  /* ── Border Radius (Chunky & Friendly) ────────────────────────────────── */
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --radius-xl: 22px;
+  --radius-2xl: 28px;
+  --radius-pill: 9999px;
+
+  /* ── Chunky 3D Shadows & Elevation ────────────────────────────────────── */
+  --shadow-card: 0 3px 0 var(--color-card-ledge);
+  --shadow-btn-neutral: 0 4px 0 var(--color-border-strong);
+  --shadow-btn-primary: 0 4px 0 var(--color-brand-ledge);
+  --shadow-btn-secondary: 0 4px 0 var(--color-secondary-ledge);
+  --shadow-btn-danger: 0 4px 0 var(--color-ng-ledge);
+  --shadow-btn-warn: 0 4px 0 var(--color-warn-ledge);
+  --shadow-btn-pressed: 0 1px 0;
+  --shadow-focus: 0 0 0 3px var(--color-focus-ring);
+
+  /* ── Motion ───────────────────────────────────────────────────────────── */
+  --duration-fast: 120ms;
+  --duration-base: 220ms;
+  --duration-slow: 360ms;
+  --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* ── Layout & Accessibility ───────────────────────────────────────────── */
+  --container-max: 960px;
+  --tap-min: 46px;
+  --z-sticky: 20;
+}
+
+/* ==========================================================================
+   Dark Mode — Deep Slate Night Mode (Automatic & Explicit Toggle)
+   ========================================================================== */
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --color-bg: #131f24;
+    --color-bg-accent: #192b33;
+    --color-surface: #1b2b34;
+    --color-surface-subtle: #16242c;
+    --color-surface-hover: #223642;
+    --color-surface-elevated: #223642;
+
+    --color-text: #f1f7fa;
+    --color-text-secondary: #cbd9e2;
+    --color-text-muted: #93a9b8;
+
+    --color-border: #2c414e;
+    --color-border-strong: #395261;
+    --color-card-ledge: #0d161b;
+
+    --color-brand: #58cc02;
+    --color-brand-hover: #67e00c;
+    --color-brand-ledge: #3e9300;
+    --color-brand-text: #89e219;
+    --color-brand-soft: rgba(88, 204, 2, 0.14);
+    --color-brand-soft-strong: rgba(88, 204, 2, 0.22);
+    --color-brand-border: rgba(137, 226, 25, 0.45);
+    --color-on-brand: #0e1a05;
+
+    --color-secondary: #49c0f8;
+    --color-secondary-hover: #66ccfa;
+    --color-secondary-ledge: #1b8ec7;
+    --color-secondary-text: #6ad0ff;
+    --color-secondary-soft: rgba(73, 192, 248, 0.16);
+    --color-secondary-border: rgba(73, 192, 248, 0.45);
+
+    --color-ok: #89e219;
+    --color-ok-fill: #58cc02;
+    --color-ok-ledge: #3e9300;
+    --color-ok-soft: rgba(88, 204, 2, 0.18);
+    --color-ok-border: rgba(137, 226, 25, 0.5);
+
+    --color-warn: #ffb020;
+    --color-warn-fill: #ff9600;
+    --color-warn-ledge: #bd6a00;
+    --color-warn-soft: rgba(255, 150, 0, 0.18);
+    --color-warn-border: rgba(255, 176, 32, 0.45);
+
+    --color-xp: #ffd644;
+    --color-xp-fill: #ffc800;
+    --color-xp-soft: rgba(255, 200, 0, 0.16);
+    --color-xp-border: rgba(255, 214, 68, 0.45);
+
+    --color-ng: #ff6b6b;
+    --color-ng-fill: #ff4b4b;
+    --color-ng-ledge: #c92626;
+    --color-ng-soft: rgba(255, 75, 75, 0.18);
+    --color-ng-border: rgba(255, 107, 107, 0.48);
+
+    --color-focus-ring: rgba(73, 192, 248, 0.5);
+    --color-hero-bg: #2a6e00;
+    --color-hero-to: #1f5500;
+    --color-hero-ledge: #163c00;
+    --color-hero-text: #f6fff0;
+    --color-hero-muted: rgba(236, 255, 222, 0.88);
+  }
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --color-bg: #131f24;
+  --color-bg-accent: #192b33;
+  --color-surface: #1b2b34;
+  --color-surface-subtle: #16242c;
+  --color-surface-hover: #223642;
+  --color-surface-elevated: #223642;
+
+  --color-text: #f1f7fa;
+  --color-text-secondary: #cbd9e2;
+  --color-text-muted: #93a9b8;
+
+  --color-border: #2c414e;
+  --color-border-strong: #395261;
+  --color-card-ledge: #0d161b;
+
+  --color-brand: #58cc02;
+  --color-brand-hover: #67e00c;
+  --color-brand-ledge: #3e9300;
+  --color-brand-text: #89e219;
+  --color-brand-soft: rgba(88, 204, 2, 0.14);
+  --color-brand-soft-strong: rgba(88, 204, 2, 0.22);
+  --color-brand-border: rgba(137, 226, 25, 0.45);
+  --color-on-brand: #0e1a05;
+
+  --color-secondary: #49c0f8;
+  --color-secondary-hover: #66ccfa;
+  --color-secondary-ledge: #1b8ec7;
+  --color-secondary-text: #6ad0ff;
+  --color-secondary-soft: rgba(73, 192, 248, 0.16);
+  --color-secondary-border: rgba(73, 192, 248, 0.45);
+
+  --color-ok: #89e219;
+  --color-ok-fill: #58cc02;
+  --color-ok-ledge: #3e9300;
+  --color-ok-soft: rgba(88, 204, 2, 0.18);
+  --color-ok-border: rgba(137, 226, 25, 0.5);
+
+  --color-warn: #ffb020;
+  --color-warn-fill: #ff9600;
+  --color-warn-ledge: #bd6a00;
+  --color-warn-soft: rgba(255, 150, 0, 0.18);
+  --color-warn-border: rgba(255, 176, 32, 0.45);
+
+  --color-xp: #ffd644;
+  --color-xp-fill: #ffc800;
+  --color-xp-soft: rgba(255, 200, 0, 0.16);
+  --color-xp-border: rgba(255, 214, 68, 0.45);
+
+  --color-ng: #ff6b6b;
+  --color-ng-fill: #ff4b4b;
+  --color-ng-ledge: #c92626;
+  --color-ng-soft: rgba(255, 75, 75, 0.18);
+  --color-ng-border: rgba(255, 107, 107, 0.48);
+
+  --color-focus-ring: rgba(73, 192, 248, 0.5);
+  --color-hero-bg: #2a6e00;
+  --color-hero-to: #1f5500;
+  --color-hero-ledge: #163c00;
+  --color-hero-text: #f6fff0;
+  --color-hero-muted: rgba(236, 255, 222, 0.88);
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+}
