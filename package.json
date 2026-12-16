@@ -7,7 +7,8 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "test": "node --test src/lib/lib.test.js src/lib/actions.test.js src/lib/gamification.test.js src/lib/content.test.js"
+    "test": "node --test src/lib/lib.test.js src/lib/actions.test.js src/lib/gamification.test.js src/lib/content.test.js src/lib/screens.test.js",
+    "check:screens": "node scripts/check-screens.mjs"
   },
   "dependencies": {
     "react": "^18.3.1",
@@ -15,6 +16,7 @@
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^4.3.4",
+    "playwright-core": "^1.66.0",
     "vite": "^5.4.11"
   }
 }

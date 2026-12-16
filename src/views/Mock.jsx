@@ -96,7 +96,7 @@ export default function Mock({ update, today }) {
     const answered = Object.keys(answers).length;
     return (
       <section>
-        <div className="card row between wrap">
+        <div className="card mockbar row between wrap">
           <strong>남은 시간 {formatRemaining(test.deadline - now)}</strong>
           <span className="muted">
             답한 문항 {answered} / {test.items.length}
@@ -104,19 +104,6 @@ export default function Mock({ update, today }) {
           <button className="danger" onClick={() => window.confirm('제출하면 결과를 보게 됩니다. 제출할까요?') && submit()}>
             제출하기
           </button>
-        </div>
-
-        <div className="card row wrap navgrid">
-          {test.items.map((it, i) => (
-            <button
-              key={it.id}
-              className={`${i === index ? 'primary ' : ''}${answers[it.id] !== undefined ? 'answered' : ''}`}
-              onClick={() => setIndex(i)}
-              aria-label={`${i + 1}번 문항`}
-            >
-              {i + 1}
-            </button>
-          ))}
         </div>
 
         <ItemPanel
@@ -138,6 +125,25 @@ export default function Mock({ update, today }) {
             다음
           </button>
         </div>
+
+        {/* 문항 번호판은 접어 둔다. 펼쳐 두면 휴대폰에서 번호 버튼이 화면을 다 채워 문제가 보이지 않는다. */}
+        <details className="card navdetails">
+          <summary>
+            문항 이동 ({index + 1}번 / {test.items.length}문항)
+          </summary>
+          <div className="row wrap navgrid">
+            {test.items.map((it, i) => (
+              <button
+                key={it.id}
+                className={`${i === index ? 'primary ' : ''}${answers[it.id] !== undefined ? 'answered' : ''}`}
+                onClick={() => setIndex(i)}
+                aria-label={`${i + 1}번 문항`}
+              >
+                {i + 1}
+              </button>
+            ))}
+          </div>
+        </details>
       </section>
     );
   }

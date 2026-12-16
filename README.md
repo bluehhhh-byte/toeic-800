@@ -20,7 +20,10 @@ npm install
 npm run dev     # 개발 서버
 npm test        # 로직 단위 테스트
 npm run build   # dist/ 생성
+# 휴대폰 크기 브라우저 화면 점검(독해·듣기·모의고사가 문제를 실제로 보여 주는지). Chrome 필요
+npm run preview &
+npm run check:screens -- http://localhost:4173/   # 배포 주소를 넣어도 됨
 ```
 
 ## 배포
-`main` 브랜치에 push하면 `.github/workflows/deploy.yml`이 테스트·빌드 후 GitHub Pages에 배포합니다.
+`main` 브랜치에 push하면 `.github/workflows/deploy.yml`이 테스트·빌드·화면 점검 후 GitHub Pages에 배포합니다.

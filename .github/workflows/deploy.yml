@@ -26,6 +26,12 @@ jobs:
       - run: npm ci
       - run: npm test
       - run: npm run build
+      # 배포 전에 휴대폰 크기 화면에서 독해·듣기·모의고사가 문제를 실제로 보여 주는지 확인한다.
+      - name: Screen check (mobile viewport)
+        run: |
+          npm run preview -- --port 4173 --strictPort > preview.log 2>&1 &
+          for i in $(seq 1 30); do curl -sf http://localhost:4173/toeic-800/ > /dev/null && break; sleep 1; done
+          CHROME_PATH="$(command -v google-chrome || command -v google-chrome-stable)" npm run check:screens -- http://localhost:4173/toeic-800/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

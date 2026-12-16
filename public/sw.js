@@ -1,4 +1,4 @@
-const CACHE_NAME = 'toeic-800-v2';
+const CACHE_NAME = 'toeic-800-v3';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -38,7 +38,8 @@ self.addEventListener('fetch', (event) => {
 
   if (request.mode === 'navigate') {
     event.respondWith(
-      fetch(request)
+      // no-cache: GitHub Pages가 index.html을 10분간 캐시하므로, 배포 직후에도 새 번들 주소를 받도록 매번 서버에 확인한다.
+      fetch(request.url, { cache: 'no-cache' })
         .then((res) => {
           const copy = res.clone();
           caches.open(CACHE_NAME).then((cache) => cache.put('./index.html', copy));

@@ -35,8 +35,13 @@ export default function Practice({ parts, state, update, today, taskId, title, i
 
   return (
     <section>
-      <h2>{title}</h2>
-      <p className="muted">{intro}</p>
+      {/* 풀이 중에는 제목·안내를 숨겨 휴대폰 첫 화면에 지문과 질문, 보기가 들어오게 한다. */}
+      {!session && (
+        <>
+          <h2>{title}</h2>
+          <p className="muted">{intro}</p>
+        </>
+      )}
 
       {!session && (
         <div className="card form">
