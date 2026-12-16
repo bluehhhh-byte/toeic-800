@@ -41,12 +41,12 @@
     "difficulty": 2,
     "q": "What is included in the standard package at no extra cost?",
     "c": [
+     "Tables and chairs for all guests",
      "Two vegetarian mains, a gluten-free option, and a dessert table",
      "Setup staff and cleanup",
-     "Tables and chairs for all guests",
      "Beverages and a bar service"
     ],
-    "a": 0,
+    "a": 1,
     "ex": "Carlos는 표준 패키지에 채식 메인 2종, 글루텐 프리 요리, 디저트 테이블이 추가 비용 없이 포함된다고 말합니다."
    },
    {
@@ -55,12 +55,12 @@
     "difficulty": 2,
     "q": "What does Ms. Benson decide to add to the order?",
     "c": [
-     "A setup service",
-     "A second dessert table",
      "A live music performance",
-     "Extra vegetarian dishes"
+     "Extra vegetarian dishes",
+     "A setup service",
+     "A second dessert table"
     ],
-    "a": 0,
+    "a": 2,
     "ex": "Laura는 자사 직원이 바쁘다는 이유로 설치 서비스(setup service)를 추가하고 싶다고 말합니다."
    },
    {
@@ -69,12 +69,12 @@
     "difficulty": 3,
     "q": "What can be inferred about the CEO's request?",
     "c": [
-     "It changes the vegetarian dish to a seafood dish.",
-     "It delays the event to July.",
      "It cancels the dessert table.",
-     "It increases the number of guests."
+     "It changes the vegetarian dish to a seafood dish.",
+     "It increases the number of guests.",
+     "It delays the event to July."
     ],
-    "a": 0,
+    "a": 1,
     "ex": "Laura는 CEO의 요청에 따라 채식 요리 한 가지를 해산물 요리로 바꾸고 싶다고 말합니다."
    },
    {
@@ -83,12 +83,12 @@
     "difficulty": 3,
     "q": "What is NOT mentioned in the email chain?",
     "c": [
+     "The order must be confirmed by June 10.",
      "The total quote is attached.",
      "The guest count is about eighty.",
-     "A signed agreement will be sent by fax.",
-     "The order must be confirmed by June 10."
+     "A signed agreement will be sent by fax."
     ],
-    "a": 2,
+    "a": 3,
     "ex": "NOT 문제: 견적서 첨부, 손님 약 80명, 6월 10일 확인 기한은 언급됩니다. 팩스로 계약서를 보낸다는 내용은 없습니다."
    }
   ]
@@ -122,9 +122,9 @@
     "q": "What is the main subject of the three documents?",
     "c": [
      "A change in bus service to a business park",
-     "A new monthly transit pass price",
      "The construction of a new train station",
-     "A dispute between employees and HR"
+     "A dispute between employees and HR",
+     "A new monthly transit pass price"
     ],
     "a": 0,
     "ex": "세 문서 모두 버스 노선 변경과 그에 따른 이용 안내를 다루고 있습니다."
@@ -135,12 +135,12 @@
     "difficulty": 2,
     "q": "How often will the Route 14 bus run during weekday peak hours?",
     "c": [
-     "Every twelve minutes",
      "Every thirty minutes",
      "Every hour",
-     "Every five minutes"
+     "Every five minutes",
+     "Every twelve minutes"
     ],
-    "a": 0,
+    "a": 3,
     "ex": "공지에 평일 출퇴근 시간에는 12분 간격으로 운행한다고 나옵니다."
    },
    {
@@ -149,12 +149,12 @@
     "difficulty": 2,
     "q": "Why is the Route 9 bus being discontinued?",
     "c": [
+     "It was replaced by a train line",
      "Few passengers used it",
      "The bus company went bankrupt",
-     "The park closed permanently",
-     "It was replaced by a train line"
+     "The park closed permanently"
     ],
-    "a": 0,
+    "a": 1,
     "ex": "기사에서 시 당국은 Route 9를 이용하는 승객이 적어 폐지한다고 밝혔습니다."
    },
    {
@@ -163,12 +163,12 @@
     "difficulty": 3,
     "q": "What can be inferred about the employees at Lakeview Business Park?",
     "c": [
-     "They had complained about long walks from the station.",
-     "They are being moved to a different office.",
      "They will pay higher fares on the new route.",
-     "They helped design the new bus schedule."
+     "They are being moved to a different office.",
+     "They helped design the new bus schedule.",
+     "They had complained about long walks from the station."
     ],
-    "a": 0,
+    "a": 3,
     "ex": "기사에서 200명 이상의 직원이 역에서 먼 거리 도보에 불만을 제기했다고 나옵니다. 이것이 노선 연장의 계기입니다."
    },
    {
@@ -177,12 +177,12 @@
     "difficulty": 3,
     "q": "In the HR message, why does the writer mention the shuttle service?",
     "c": [
-     "To help staff who have trouble with the new route",
-     "To advertise a new company car program",
      "To announce that the Route 14 bus will be cancelled",
-     "To request volunteers for the morning shift"
+     "To request volunteers for the morning shift",
+     "To help staff who have trouble with the new route",
+     "To advertise a new company car program"
     ],
-    "a": 0,
+    "a": 2,
     "ex": "HR은 새 노선에 적응하기 어려운 직원을 위해 셔틀을 마련했다고 말합니다. 따라서 적응을 돕기 위한 의도입니다."
    }
   ]
@@ -195,7 +195,7 @@
    {
     "kind": "form",
     "title": "Invoice #4471",
-    "body": "Supplier: Northgate Paper Co.\nBill to: Kimura Design Studio\nItems: 40 boxes of A4 copy paper (x $18.50), 12 toner cartridges (x $64.00), 6 whiteboard markers packs (x $9.25)\nSubtotal: $1,548.50\nDiscount (early payment, 2%): –$30.97\nTotal due: $1,517.53\nPayment due: within 30 days of invoice date"
+    "body": "Supplier: Northgate Paper Co.\nBill to: Kimura Design Studio\nItems: 40 boxes of A4 copy paper (x $18.50), 12 toner cartridges (x $64.00), 6 packs of whiteboard markers (x $9.25)\nSubtotal: $1,563.50\nDiscount (early payment, 2%): –$31.27\nTotal due: $1,532.23\nPayment due: within 30 days of invoice date"
    },
    {
     "kind": "email",
@@ -215,12 +215,12 @@
     "difficulty": 2,
     "q": "What was the original unit price of the toner cartridges on the invoice?",
     "c": [
-     "$64.00",
      "$58.00",
-     "$18.50",
-     "$9.25"
+     "$64.00",
+     "$9.25",
+     "$18.50"
     ],
-    "a": 0,
+    "a": 1,
     "ex": "송장에는 토너 카트리지 1개당 64달러로 기재되어 있습니다. 이후 정정된 가격은 58달러입니다."
    },
    {
@@ -229,12 +229,12 @@
     "difficulty": 2,
     "q": "Why does Ms. Shaw contact the supplier?",
     "c": [
-     "The toner was billed at an incorrect price",
      "The paper arrived damaged",
+     "The toner was billed at an incorrect price",
      "The payment deadline was missed",
      "The markers were never delivered"
     ],
-    "a": 0,
+    "a": 1,
     "ex": "Shaw는 토너 가격이 구매 주문서와 다르게 잘못 청구되었다고 말하며 정정 송장을 요청합니다."
    },
    {
@@ -243,13 +243,13 @@
     "difficulty": 3,
     "q": "What is the most likely amount of the corrected total?",
     "c": [
-     "Less than $1,517.53",
-     "More than $1,548.50",
-     "Exactly $1,548.50",
-     "Exactly $1,000.00"
+     "Exactly $1,563.50",
+     "Less than $1,532.23",
+     "Exactly $1,000.00",
+     "More than $1,563.50"
     ],
-    "a": 0,
-    "ex": "카트리지 가격이 64달러에서 58달러로 내려갔으므로 총액은 원래 금액보다 낮아집니다. 조정된 청구서의 총액은 1,517.53달러보다 적을 가능성이 큽니다."
+    "a": 1,
+    "ex": "카트리지 가격이 64달러에서 58달러로 내려갔으므로 소계와 할인 후 총액 모두 원래보다 줄어듭니다. 정정 후 총액은 원래 청구액인 1,532.23달러보다 적습니다."
    },
    {
     "id": "p7-18-4",
@@ -257,9 +257,9 @@
     "difficulty": 3,
     "q": "What is NOT stated about the early payment discount?",
     "c": [
+     "It was offered on the original invoice.",
      "It is 2% of the subtotal.",
      "It applies only within ten days of the revised invoice date.",
-     "It was offered on the original invoice.",
      "It is valid for every type of payment method."
     ],
     "a": 3,
@@ -271,12 +271,12 @@
     "difficulty": 3,
     "q": "In the email, why does Ms. Shaw say, \"We intend to pay the full amount as soon as the correction is made\"?",
     "c": [
-     "To show that the company will pay promptly and still expects the discount",
      "To threaten to cancel the order",
+     "To refuse to pay any fee",
      "To ask for a longer payment period",
-     "To refuse to pay any fee"
+     "To show that the company will pay promptly and still expects the discount"
     ],
-    "a": 0,
+    "a": 3,
     "ex": "Shaw는 정정이 끝나면 즉시 전액을 지급하겠다고 말해, 신속하게 결제하고 할인을 받고 싶다는 의도를 드러냅니다."
    }
   ]
@@ -309,12 +309,12 @@
     "difficulty": 1,
     "q": "What is included with every room?",
     "c": [
-     "Free breakfast and access to the fitness center",
-     "Free parking and airport transfers",
+     "Daily laundry service",
      "A complimentary minibar",
-     "Daily laundry service"
+     "Free breakfast and access to the fitness center",
+     "Free parking and airport transfers"
     ],
-    "a": 0,
+    "a": 2,
     "ex": "광고는 모든 객실에 무료 아침 식사와 피트니스 센터 이용권이 포함된다고 말합니다."
    },
    {
@@ -323,27 +323,27 @@
     "difficulty": 2,
     "q": "What problem did the reviewer have with the spa voucher?",
     "c": [
-     "It could not be used on weekends.",
-     "It had expired before she arrived.",
+     "It was not given to the guest at check-in.",
      "It only covered massages.",
-     "It was not given to her at check-in."
+     "It had expired before the guest arrived.",
+     "It could not be used on weekends."
     ],
-    "a": 0,
+    "a": 3,
     "ex": "후기 작성자는 스파 바우처가 주말에는 사용할 수 없었다고 말하며 광고에 이 내용이 없었다고 지적합니다."
    },
    {
     "id": "p7-19-3",
-    "type": "추론",
+    "type": "세부 정보",
     "difficulty": 2,
-    "q": "What is the reviewer most likely to do on her next visit?",
+    "q": "What does the manager offer the reviewer?",
     "c": [
-     "Accept the upgrade offered by the hotel",
-     "Book the rooftop pool for a private party",
-     "Stay at a different hotel",
-     "Ask for a refund for breakfast"
+     "A refund for the breakfast buffet",
+     "A complimentary room upgrade on a future stay",
+     "A free spa treatment this week",
+     "A discount at the hotel restaurant"
     ],
-    "a": 0,
-    "ex": "매니저가 다음 방문 시 무료 업그레이드를 제안했고, 후기 작성자가 다시 방문할 가능성이 있다고 볼 수 있습니다. 따라서 업그레이드를 받을 가능성이 높다는 추론이 가장 적절합니다."
+    "a": 1,
+    "ex": "매니저는 답신에서 다음 방문 때 무료 객실 업그레이드를 제공하겠다고 말합니다."
    },
    {
     "id": "p7-19-4",
@@ -351,26 +351,26 @@
     "difficulty": 3,
     "q": "Which is NOT mentioned about the rooftop pool?",
     "c": [
-     "It is open from May through September.",
-     "It was crowded late in the morning.",
      "It has a separate entrance for children.",
-     "It was praised by the reviewer as beautiful."
+     "It is open from May through September.",
+     "It was praised by the reviewer as beautiful.",
+     "It was crowded late in the morning."
     ],
-    "a": 2,
+    "a": 0,
     "ex": "NOT 문제: 운영 기간, 오전 늦게 혼잡함, 리뷰어가 아름답다고 한 평가는 언급됩니다. 아이 전용 출입구는 언급되지 않았습니다."
    },
    {
     "id": "p7-19-5",
-    "type": "문장 삽입",
+    "type": "세부 정보",
     "difficulty": 3,
     "q": "In the manager's reply, what does \"We have also added a note on our website\" most likely refer to?",
     "c": [
-     "A notice about the weekend restriction for spa vouchers",
-     "A list of nearby restaurants",
      "A map of the rooftop pool area",
-     "A schedule for the fitness center"
+     "A schedule for the fitness center",
+     "A notice about the weekend restriction for spa vouchers",
+     "A list of nearby restaurants"
     ],
-    "a": 0,
+    "a": 2,
     "ex": "매니저는 웹사이트에 주말 스파 바우처 제한에 관한 안내를 추가했다고 말합니다. 이는 후기에서 지적된 내용에 대한 조치입니다."
    }
   ]
@@ -388,7 +388,7 @@
    {
     "kind": "email",
     "title": "Application email",
-    "body": "From: Minjae Kwon\nTo: Hansol Trading Careers\nSubject: Application for Junior Accountant\n\nDear Hiring Team,\n\nI am applying for the junior accountant position. I graduated last year with a degree in finance and have worked for two years at a small firm, where I prepared monthly reports and managed client invoices. I am confident in advanced spreadsheet functions and have taken a business English course. My resume is attached. I am available for an interview at any time after August 20.\n\nSincerely,\nMinjae Kwon"
+    "body": "From: Minjae Kwon\nTo: Hansol Trading Careers\nSubject: Application for Junior Accountant\n\nDear Hiring Team,\n\nI am applying for the junior accountant position. I graduated two years ago with a degree in finance and have worked at a small firm since then, where I prepared monthly reports and managed client invoices. I am confident in advanced spreadsheet functions and have taken a business English course. My resume is attached. I am available for an interview at any time after August 20.\n\nSincerely,\nMinjae Kwon"
    },
    {
     "kind": "email",
@@ -403,12 +403,12 @@
     "difficulty": 2,
     "q": "What is required of candidates according to the job posting?",
     "c": [
-     "A degree in accounting or finance and English fluency",
-     "Five years of audit experience",
+     "Knowledge of a foreign language other than English",
      "A certificate from a government agency",
-     "Knowledge of a foreign language other than English"
+     "A degree in accounting or finance and English fluency",
+     "Five years of audit experience"
     ],
-    "a": 0,
+    "a": 2,
     "ex": "구인 공고는 회계 또는 재무 학위와 영어 유창성을 요구합니다."
    },
    {
@@ -418,8 +418,8 @@
     "q": "What is the purpose of the interview invitation?",
     "c": [
      "To schedule an interview and explain its format",
-     "To reject the applicant",
      "To request a salary history",
+     "To reject the applicant",
      "To announce the job offer"
     ],
     "a": 0,
@@ -446,9 +446,9 @@
     "q": "What must Mr. Kwon bring to the interview?",
     "c": [
      "His own laptop",
+     "A cover letter in English",
      "A printed copy of his degree",
-     "A reference letter from his former employer",
-     "A cover letter in English"
+     "A reference letter from his former employer"
     ],
     "a": 0,
     "ex": "면접 초대 이메일은 노트북을 직접 가져오라고 요청합니다. 쓰기 시험에서 스프레드시트 기술을 평가하기 때문입니다."
@@ -461,10 +461,10 @@
     "c": [
      "Applications must be submitted through the online careers page.",
      "Only shortlisted candidates will be contacted.",
-     "The position requires preparing monthly reports.",
-     "Candidates may cancel the interview without notice."
+     "Candidates may cancel the interview without notice.",
+     "The position requires preparing monthly reports."
     ],
-    "a": 3,
+    "a": 2,
     "ex": "NOT 문제: 온라인 지원, 최종 후보에게만 연락, 월간 보고서 업무는 공고에 나옵니다. 사전 통보 없이 면접을 취소할 수 있다는 내용은 없으며, 일정 변경은 8월 25일까지 미리 알려야 합니다."
    }
   ]

@@ -1,22 +1,302 @@
 [
- {"id":"lc1-01","part":"1","type":"사진 묘사","difficulty":1,"context":"Photo: A woman is standing at a counter in a bakery, placing bread into a paper bag.","c":["She is paying for some bread.","She is sweeping the floor.","She is placing bread into a bag.","She is baking bread in an oven."],"a":2,"ex":"사진 설명은 여자가 빵집 계산대에서 빵을 봉투에 담고 있다는 장면입니다. 정답은 'placing bread into a bag'입니다. 'paying'은 결제 장면이 아니므로 틀립니다."},
- {"id":"lc1-02","part":"1","type":"사진 묘사","difficulty":1,"context":"Photo: Two men are sitting at a conference table, reviewing papers while a projector shows a chart on the wall.","c":["They are reviewing documents together.","They are repairing a projector.","They are standing near a window.","They are shaking hands with clients."],"a":0,"ex":"두 남성이 회의 테이블에서 서류를 함께 보고 있습니다. 'reviewing documents together'가 장면과 일치합니다."},
- {"id":"lc1-03","part":"1","type":"사진 묘사(사물 위치)","difficulty":2,"context":"Photo: A laptop is open on a desk next to a cup of coffee and a stack of notebooks. A lamp is turned on beside the laptop.","c":["A cup is placed beside the notebooks.","A laptop is closed on the shelf.","The lamp has been turned off.","Papers are scattered on the floor."],"a": 0,"ex":"사진에는 노트북 옆에 커피잔과 노트북 더미가 있습니다. 'A cup is placed beside the notebooks'가 위치를 정확히 설명합니다. 노트북은 열려 있고 램프는 켜져 있어 나머지 보기는 틀립니다."},
- {"id":"lc1-04","part":"1","type":"사진 묘사(사람 동작)","difficulty":2,"context":"Photo: A technician in a yellow vest is kneeling beside a machine, holding a wrench and looking at a panel.","c":["The technician is repairing the machine.","The technician is cleaning the windows.","The machine is being loaded onto a truck.","The panel is being painted."],"a":0,"ex":"기술자가 기계 옆에 무릎을 꿇고 렌치를 들고 패널을 보고 있으므로 수리 중이라는 설명이 맞습니다."},
- {"id":"lc1-05","part":"1","type":"사진 묘사(장소)","difficulty":1,"context":"Photo: Passengers are waiting on a platform at a train station. A train is pulling in on the left, and a digital sign displays the departure time.","c":["A train is arriving at the platform.","The passengers are boarding a bus.","The sign is covered with snow.","The platform is empty."],"a":0,"ex":"승객들이 승강장에서 기차를 기다리고 있고 기차가 들어오는 중입니다. 'arriving'이 장면과 맞습니다."},
- {"id":"lc1-06","part":"1","type":"사진 묘사(수동태)","difficulty":2,"context":"Photo: Several boxes are stacked on wooden pallets in a warehouse. A forklift is parked nearby.","c":["The boxes are being stacked on pallets.","The forklift is being driven across the street.","The pallets are being sold at a market.","The warehouse doors are open to the public."],"a":0,"ex":"상자들이 팔레트 위에 쌓여 있습니다. 'The boxes are being stacked'는 쌓여 있는 장면을 수동으로 설명한 보기이며 정답입니다. 나머지는 사진에 없는 내용입니다."},
- {"id":"lc1-07","part":"1","type":"사진 묘사(사람 수)","difficulty":1,"context":"Photo: Three people are gathered around a whiteboard in an office. One is writing on the board, and the others are taking notes.","c":["Three people are writing on the board.","One person is writing while others take notes.","The office is empty.","Two people are leaving the room."],"a":1,"ex":"한 명이 칠판에 쓰고 나머지는 메모하고 있습니다. 'One person is writing while others take notes'가 정확합니다. 첫 번째 보기는 세 명 모두 쓴다고 잘못 설명합니다."},
- {"id":"lc1-08","part":"1","type":"사진 묘사(상태)","difficulty":2,"context":"Photo: A long hallway with rows of closed office doors. The carpet is being cleaned by a worker with a vacuum.","c":["The carpet is being cleaned.","The doors are being painted.","The hallway is full of people.","The vacuum has been left outside."],"a":0,"ex":"복도에서 작업자가 카펫을 청소하고 있습니다. 'The carpet is being cleaned'가 정답입니다."},
- {"id":"lc1-09","part":"1","type":"사진 묘사(장소·사물)","difficulty":2,"context":"Photo: A customer is looking at shoes displayed on shelves in a store. A sales assistant is standing behind the counter.","c":["A customer is trying on shoes at the counter.","The shoes are arranged on shelves.","The store is closed for renovation.","The assistant is carrying boxes out of the store."],"a":1,"ex":"신발이 선반에 진열되어 있다는 설명이 사진과 맞습니다. 고객은 신발을 보고 있지만 신고 있지는 않으므로 첫 번째 보기는 틀립니다."},
- {"id":"lc1-10","part":"1","type":"사진 묘사(야외)","difficulty":1,"context":"Photo: A group of workers in hard hats stands beside a new building under construction. Cranes are visible in the background.","c":["The workers are building a house.","The construction site is quiet.","The workers are inspecting a building.","There are no cranes in the picture."],"a":2,"ex":"작업자들이 공사 중인 건물 옆에 서 있습니다. 'inspecting'은 점검하는 모습과 가까워 정답입니다. 보기 1은 주택이 아니라는 점에서 부정확하고, 4는 사진과 반대입니다."},
- {"id":"lc1-11","part":"1","type":"사진 묘사(음식)","difficulty":2,"context":"Photo: Two chefs are preparing dishes in a restaurant kitchen. One is chopping vegetables, while the other is adjusting a pot on the stove.","c":["One chef is chopping vegetables.","Both chefs are eating lunch.","The stove has been turned off.","The restaurant is serving customers outside."],"a":0,"ex":"한 명은 채소를 썰고 있고 다른 한 명은 냄비를 조절하고 있습니다. 'chopping vegetables'가 정답입니다."},
- {"id":"lc1-12","part":"1","type":"사진 묘사(시설)","difficulty":2,"context":"Photo: A conference room with a long table and chairs. The projector screen shows a bar graph, and a water pitcher sits in the middle of the table.","c":["A water pitcher is on the table.","The chairs are stacked in the corner.","The screen is turned off.","The table has been removed from the room."],"a":0,"ex":"회의실 테이블 가운데 물병이 있습니다. 스크린에는 막대 그래프가 나와 있으므로 꺼져 있다는 보기는 틀립니다."},
- {"id":"lc1-13","part":"1","type":"사진 묘사(동작·사람)","difficulty":3,"context":"Photo: A pharmacist behind a counter is handing a small paper bag to an elderly man, who is holding a prescription slip.","c":["The pharmacist is handing a bag to the customer.","The man is filling a prescription at the counter.","The pharmacist is writing a receipt for the bag.","The man is leaving the pharmacy without a bag."],"a":0,"ex":"약사가 노인에게 종이봉투를 건네고 있습니다. 두 번째 보기는 처방전을 들고 있다는 점은 맞지만 조제하는 장면이 아니므로 틀립니다."},
- {"id":"lc1-14","part":"1","type":"사진 묘사(실외 교통)","difficulty":2,"context":"Photo: A bus is parked at a curb, and passengers are stepping off through the rear door. A bicycle lane runs beside the road.","c":["The passengers are stepping off the bus.","A bicycle is parked inside the bus.","The bus is driving on a highway.","The bicycle lane is closed for repairs."],"a": 0,"ex":"승객들이 버스 뒷문으로 내리고 있습니다. 정답은 'stepping off the bus'입니다. 버스가 고속도로를 달린다는 설명은 사진과 맞지 않습니다."},
- {"id":"lc1-15","part":"1","type":"사진 묘사(사무실)","difficulty":1,"context":"Photo: A woman is typing on a computer keyboard in a small office. A plant sits on the windowsill, and a calendar hangs on the wall.","c":["She is typing on a keyboard.","She is answering the telephone.","A plant is being watered.","The calendar has been taken down."],"a": 0,"ex":"여자가 컴퓨터 키보드로 입력하고 있습니다. 'She is typing on a keyboard'가 정답입니다."},
- {"id":"lc1-16","part":"1","type":"사진 묘사(시설·안전)","difficulty":3,"context":"Photo: A worker wearing safety goggles is using a drill on a metal panel. Protective gloves and a toolbox sit on a nearby bench.","c":["The worker is wearing safety goggles while drilling.","The toolbox is being carried out of the building.","The metal panel has been painted blue.","The gloves are being sold at a counter."],"a": 0,"ex":"작업자가 보안경을 쓰고 금속판에 드릴 작업을 하고 있습니다. 'wearing safety goggles while drilling'이 장면과 일치합니다."},
- {"id":"lc1-17","part":"1","type":"사진 묘사(사람·사물)","difficulty":2,"context":"Photo: A delivery driver is unloading boxes from the back of a van onto a loading dock. A supervisor with a clipboard is checking the boxes.","c":["The supervisor is checking the boxes.","The driver is driving away in the van.","The boxes are being loaded into a plane.","The loading dock is empty."],"a": 0,"ex":"관리자가 클립보드를 들고 상자를 확인하고 있습니다. 'The supervisor is checking the boxes'가 정답입니다."},
- {"id":"lc1-18","part":"1","type":"사진 묘사(휴식 공간)","difficulty":2,"context":"Photo: Several employees are sitting on sofas in a company lounge, drinking coffee from paper cups. A vending machine stands near the wall.","c":["The employees are drinking coffee in the lounge.","The vending machine has been moved outside.","The sofas are being delivered to the lounge.","The employees are working at computers."],"a": 0,"ex":"직원들이 휴게실 소파에 앉아 커피를 마시고 있습니다. 컴퓨터 작업 장면은 없습니다."},
- {"id":"lc1-19","part":"1","type":"사진 묘사(고객 응대)","difficulty":3,"context":"Photo: A customer is standing at a service counter, speaking with a clerk. A sign on the counter reads Returns and Exchanges.","c":["The customer is speaking with a clerk about a return.","The clerk is handing out brochures to the customers in line.","The sign is advertising a sale on electronics.","The counter is being cleaned by a janitor."],"a": 0,"ex":"고객이 반품·교환 창구에서 직원과 이야기하고 있습니다. 'a return' 관련 상담이라는 보기가 정답입니다."},
- {"id":"lc1-20","part":"1","type":"사진 묘사(환경)","difficulty":3,"context":"Photo: A city park with a footpath lined with benches. Several people are walking their dogs along the path, and a fountain is running in the background.","c":["Several people are walking their dogs.","The fountain has been turned off.","The benches are being removed.","The path is covered with snow."],"a": 0,"ex":"공원 산책로에서 여러 사람이 개를 산책시키고 있습니다. 분수는 작동 중이므로 꺼졌다는 보기는 틀립니다."}
+ {
+  "id": "lc1-01",
+  "part": "1",
+  "type": "사진 묘사",
+  "difficulty": 1,
+  "context": "Photo: A woman is standing at a counter in a bakery, placing bread into a paper bag.",
+  "c": [
+   "She is paying for some bread.",
+   "She is baking bread in an oven.",
+   "She is placing bread into a bag.",
+   "She is sweeping the floor."
+  ],
+  "a": 2,
+  "ex": "사진 설명은 여자가 빵집 계산대에서 빵을 봉투에 담고 있다는 장면입니다. 정답은 'placing bread into a bag'입니다. 'paying'은 결제 장면이 아니므로 틀립니다."
+ },
+ {
+  "id": "lc1-02",
+  "part": "1",
+  "type": "사진 묘사",
+  "difficulty": 1,
+  "context": "Photo: Two men are sitting at a conference table, reviewing papers while a projector shows a chart on the wall.",
+  "c": [
+   "They are standing near a window.",
+   "They are reviewing documents together.",
+   "They are shaking hands with clients.",
+   "They are repairing a projector."
+  ],
+  "a": 1,
+  "ex": "두 남성이 회의 테이블에서 서류를 함께 보고 있습니다. 'reviewing documents together'가 장면과 일치합니다."
+ },
+ {
+  "id": "lc1-03",
+  "part": "1",
+  "type": "사진 묘사(사물 위치)",
+  "difficulty": 2,
+  "context": "Photo: A laptop is open on a desk next to a cup of coffee and a stack of notebooks. A lamp is turned on beside the laptop.",
+  "c": [
+   "A laptop is closed on the shelf.",
+   "Papers are scattered on the floor.",
+   "The lamp has been turned off.",
+   "A cup is placed beside the notebooks."
+  ],
+  "a": 3,
+  "ex": "사진에는 노트북 옆에 커피잔과 노트북 더미가 있습니다. 'A cup is placed beside the notebooks'가 위치를 정확히 설명합니다. 노트북은 열려 있고 램프는 켜져 있어 나머지 보기는 틀립니다."
+ },
+ {
+  "id": "lc1-04",
+  "part": "1",
+  "type": "사진 묘사(사람 동작)",
+  "difficulty": 2,
+  "context": "Photo: A technician in a yellow vest is kneeling beside a machine, holding a wrench and looking at a panel.",
+  "c": [
+   "The panel is being painted.",
+   "The technician is repairing the machine.",
+   "The machine is being loaded onto a truck.",
+   "The technician is cleaning the windows."
+  ],
+  "a": 1,
+  "ex": "기술자가 기계 옆에 무릎을 꿇고 렌치를 들고 패널을 보고 있으므로 수리 중이라는 설명이 맞습니다."
+ },
+ {
+  "id": "lc1-05",
+  "part": "1",
+  "type": "사진 묘사(장소)",
+  "difficulty": 1,
+  "context": "Photo: Passengers are waiting on a platform at a train station. A train is pulling in on the left, and a digital sign displays the departure time.",
+  "c": [
+   "The sign is covered with snow.",
+   "A train is arriving at the platform.",
+   "The platform is empty.",
+   "The passengers are boarding a bus."
+  ],
+  "a": 1,
+  "ex": "승객들이 승강장에서 기차를 기다리고 있고 기차가 들어오는 중입니다. 'arriving'이 장면과 맞습니다."
+ },
+ {
+  "id": "lc1-06",
+  "part": "1",
+  "type": "사진 묘사(상태)",
+  "difficulty": 2,
+  "context": "Photo: Several boxes are stacked on wooden pallets in a warehouse. A forklift is parked nearby.",
+  "c": [
+   "The pallets are being sold at a market.",
+   "The warehouse doors are open to the public.",
+   "The forklift is being driven across the street.",
+   "Some boxes are stacked on wooden pallets."
+  ],
+  "a": 3,
+  "ex": "상자들이 창고의 나무 팔레트 위에 쌓여 있는 상태를 묘사한 보기가 정답입니다. 나머지는 사진에 없는 내용입니다."
+ },
+ {
+  "id": "lc1-07",
+  "part": "1",
+  "type": "사진 묘사(사람 수)",
+  "difficulty": 1,
+  "context": "Photo: Three people are gathered around a whiteboard in an office. One is writing on the board, and the others are taking notes.",
+  "c": [
+   "One person is writing while others take notes.",
+   "Two people are leaving the room.",
+   "Three people are writing on the board.",
+   "The office is empty."
+  ],
+  "a": 0,
+  "ex": "한 명이 칠판에 쓰고 나머지는 메모하고 있습니다. 'One person is writing while others take notes'가 정확합니다. 첫 번째 보기는 세 명 모두 쓴다고 잘못 설명합니다."
+ },
+ {
+  "id": "lc1-08",
+  "part": "1",
+  "type": "사진 묘사(상태)",
+  "difficulty": 2,
+  "context": "Photo: A long hallway with rows of closed office doors. The carpet is being cleaned by a worker with a vacuum.",
+  "c": [
+   "The doors are being painted.",
+   "The vacuum has been left outside.",
+   "The carpet is being cleaned.",
+   "The hallway is full of people."
+  ],
+  "a": 2,
+  "ex": "복도에서 작업자가 카펫을 청소하고 있습니다. 'The carpet is being cleaned'가 정답입니다."
+ },
+ {
+  "id": "lc1-09",
+  "part": "1",
+  "type": "사진 묘사(장소·사물)",
+  "difficulty": 2,
+  "context": "Photo: A customer is looking at shoes displayed on shelves in a store. A sales assistant is standing behind the counter.",
+  "c": [
+   "A customer is trying on shoes at the counter.",
+   "The assistant is carrying boxes out of the store.",
+   "The shoes are arranged on shelves.",
+   "The store is closed for renovation."
+  ],
+  "a": 2,
+  "ex": "신발이 선반에 진열되어 있다는 설명이 사진과 맞습니다. 고객은 신발을 보고 있지만 신고 있지는 않으므로 첫 번째 보기는 틀립니다."
+ },
+ {
+  "id": "lc1-10",
+  "part": "1",
+  "type": "사진 묘사(야외)",
+  "difficulty": 1,
+  "context": "Photo: A group of workers in hard hats stands beside a new building under construction. Cranes are visible in the background.",
+  "c": [
+   "Some workers are standing near a building under construction.",
+   "There are no cranes in the picture.",
+   "The workers are painting a fence.",
+   "The building is being demolished."
+  ],
+  "a": 0,
+  "ex": "안전모를 쓴 작업자들이 공사 중인 건물 옆에 서 있습니다. 철거나 페인트 작업은 사진에 없고, 배경에 크레인이 보이므로 마지막 보기는 사진과 반대입니다."
+ },
+ {
+  "id": "lc1-11",
+  "part": "1",
+  "type": "사진 묘사(음식)",
+  "difficulty": 2,
+  "context": "Photo: Two chefs are preparing dishes in a restaurant kitchen. One is chopping vegetables, while the other is adjusting a pot on the stove.",
+  "c": [
+   "Both chefs are eating lunch.",
+   "The stove has been turned off.",
+   "The restaurant is serving customers outside.",
+   "One chef is chopping vegetables."
+  ],
+  "a": 3,
+  "ex": "한 명은 채소를 썰고 있고 다른 한 명은 냄비를 조절하고 있습니다. 'chopping vegetables'가 정답입니다."
+ },
+ {
+  "id": "lc1-12",
+  "part": "1",
+  "type": "사진 묘사(시설)",
+  "difficulty": 2,
+  "context": "Photo: A conference room with a long table and chairs. The projector screen shows a bar graph, and a water pitcher sits in the middle of the table.",
+  "c": [
+   "A water pitcher is on the table.",
+   "The table has been removed from the room.",
+   "The chairs are stacked in the corner.",
+   "The screen is turned off."
+  ],
+  "a": 0,
+  "ex": "회의실 테이블 가운데 물병이 있습니다. 스크린에는 막대 그래프가 나와 있으므로 꺼져 있다는 보기는 틀립니다."
+ },
+ {
+  "id": "lc1-13",
+  "part": "1",
+  "type": "사진 묘사(동작·사람)",
+  "difficulty": 3,
+  "context": "Photo: A pharmacist behind a counter is handing a small paper bag to an elderly man, who is holding a prescription slip.",
+  "c": [
+   "The pharmacist is handing a bag to the customer.",
+   "The pharmacist is writing a receipt for the bag.",
+   "The man is filling a prescription at the counter.",
+   "The man is leaving the pharmacy without a bag."
+  ],
+  "a": 0,
+  "ex": "약사가 노인에게 종이봉투를 건네고 있습니다. 두 번째 보기는 처방전을 들고 있다는 점은 맞지만 조제하는 장면이 아니므로 틀립니다."
+ },
+ {
+  "id": "lc1-14",
+  "part": "1",
+  "type": "사진 묘사(실외 교통)",
+  "difficulty": 2,
+  "context": "Photo: A bus is parked at a curb, and passengers are stepping off through the rear door. A bicycle lane runs beside the road.",
+  "c": [
+   "The bus is driving on a highway.",
+   "The bicycle lane is closed for repairs.",
+   "The passengers are stepping off the bus.",
+   "A bicycle is parked inside the bus."
+  ],
+  "a": 2,
+  "ex": "승객들이 버스 뒷문으로 내리고 있습니다. 정답은 'stepping off the bus'입니다. 버스가 고속도로를 달린다는 설명은 사진과 맞지 않습니다."
+ },
+ {
+  "id": "lc1-15",
+  "part": "1",
+  "type": "사진 묘사(사무실)",
+  "difficulty": 1,
+  "context": "Photo: A woman is typing on a computer keyboard in a small office. A plant sits on the windowsill, and a calendar hangs on the wall.",
+  "c": [
+   "A plant is being watered.",
+   "She is typing on a keyboard.",
+   "The calendar has been taken down.",
+   "She is answering the telephone."
+  ],
+  "a": 1,
+  "ex": "여자가 컴퓨터 키보드로 입력하고 있습니다. 'She is typing on a keyboard'가 정답입니다."
+ },
+ {
+  "id": "lc1-16",
+  "part": "1",
+  "type": "사진 묘사(시설·안전)",
+  "difficulty": 3,
+  "context": "Photo: A worker wearing safety goggles is using a drill on a metal panel. Protective gloves and a toolbox sit on a nearby bench.",
+  "c": [
+   "The worker is wearing safety goggles while drilling.",
+   "The toolbox is being carried out of the building.",
+   "The gloves are being sold at a counter.",
+   "The metal panel has been painted blue."
+  ],
+  "a": 0,
+  "ex": "작업자가 보안경을 쓰고 금속판에 드릴 작업을 하고 있습니다. 'wearing safety goggles while drilling'이 장면과 일치합니다."
+ },
+ {
+  "id": "lc1-17",
+  "part": "1",
+  "type": "사진 묘사(사람·사물)",
+  "difficulty": 2,
+  "context": "Photo: A delivery driver is unloading boxes from the back of a van onto a loading dock. A supervisor with a clipboard is checking the boxes.",
+  "c": [
+   "The driver is driving away in the van.",
+   "The supervisor is checking the boxes.",
+   "The boxes are being loaded into a plane.",
+   "The loading dock is empty."
+  ],
+  "a": 1,
+  "ex": "관리자가 클립보드를 들고 상자를 확인하고 있습니다. 'The supervisor is checking the boxes'가 정답입니다."
+ },
+ {
+  "id": "lc1-18",
+  "part": "1",
+  "type": "사진 묘사(휴식 공간)",
+  "difficulty": 2,
+  "context": "Photo: Several employees are sitting on sofas in a company lounge, drinking coffee from paper cups. A vending machine stands near the wall.",
+  "c": [
+   "The sofas are being delivered to the lounge.",
+   "The employees are working at computers.",
+   "The employees are drinking coffee in the lounge.",
+   "The vending machine has been moved outside."
+  ],
+  "a": 2,
+  "ex": "직원들이 휴게실 소파에 앉아 커피를 마시고 있습니다. 컴퓨터 작업 장면은 없습니다."
+ },
+ {
+  "id": "lc1-19",
+  "part": "1",
+  "type": "사진 묘사(고객 응대)",
+  "difficulty": 3,
+  "context": "Photo: A customer is standing at a service counter, speaking with a clerk. A sign on the counter reads Returns and Exchanges.",
+  "c": [
+   "The clerk is handing out brochures to the customers in line.",
+   "The counter is being cleaned by a janitor.",
+   "The sign is advertising a sale on electronics.",
+   "A customer is speaking with a clerk."
+  ],
+  "a": 3,
+  "ex": "고객이 서비스 창구에서 직원과 이야기하고 있습니다. 나머지는 사진에 없는 내용입니다."
+ },
+ {
+  "id": "lc1-20",
+  "part": "1",
+  "type": "사진 묘사(환경)",
+  "difficulty": 3,
+  "context": "Photo: A city park with a footpath lined with benches. Several people are walking their dogs along the path, and a fountain is running in the background.",
+  "c": [
+   "The benches are being removed.",
+   "The fountain has been turned off.",
+   "The path is covered with snow.",
+   "Several people are walking their dogs."
+  ],
+  "a": 3,
+  "ex": "공원 산책로에서 여러 사람이 개를 산책시키고 있습니다. 분수는 작동 중이므로 꺼졌다는 보기는 틀립니다."
+ }
 ]

@@ -32,7 +32,7 @@
   "n",
   "운영 체제",
   "The operating system needs a security update.",
-  3
+  2
  ],
  [
   "network",
@@ -116,7 +116,7 @@
   "n",
   "인공지능",
   "Artificial intelligence is changing customer service.",
-  3
+  2
  ],
  [
   "automation tool",
@@ -137,7 +137,7 @@
   "n",
   "인터페이스",
   "The new interface is easy to use.",
-  3
+  2
  ],
  [
   "user",
@@ -151,7 +151,7 @@
   "n",
   "사용자 인터페이스",
   "The user interface was redesigned for tablets.",
-  3
+  2
  ],
  [
   "user manual",
@@ -256,7 +256,7 @@
   "n",
   "방화벽",
   "The firewall blocked the suspicious message.",
-  3
+  2
  ],
  [
   "malware",
@@ -480,7 +480,7 @@
   "n",
   "저장 용량",
   "The storage capacity of the server is limited.",
-  3
+  2
  ],
  [
   "memory",
@@ -599,7 +599,7 @@
   "n",
   "소셜 네트워크",
   "The social network connects our customers.",
-  2
+  1
  ],
  [
   "mobile payment",
@@ -648,56 +648,42 @@
   "n",
   "화면 공유",
   "Screen sharing helped us review the slides.",
-  3
+  2
  ],
  [
   "technical term",
   "n",
   "전문 용어",
   "Avoid technical terms when speaking to customers.",
-  3
+  2
  ],
  [
   "innovation",
   "n",
   "혁신",
   "Innovation keeps the company competitive.",
-  3
+  2
  ],
  [
   "innovative",
   "adj",
   "혁신적인",
   "The innovative design won an award.",
-  3
- ],
- [
-  "prototype software",
-  "n",
-  "시험용 소프트웨어",
-  "The team is testing a prototype software.",
-  3
+  2
  ],
  [
   "beta version",
   "n",
   "베타 버전",
   "Users can join the beta version for free.",
-  3
+  2
  ],
  [
   "sync",
   "v",
   "동기화하다",
   "Sync your calendar with your phone.",
-  3
- ],
- [
-  "synchronize",
-  "v",
-  "동기화하다",
-  "Synchronize the files before you leave.",
-  3
+  2
  ],
  [
   "notification",
@@ -711,7 +697,7 @@
   "n",
   "팝업 차단기",
   "The pop-up blocker stopped the ad.",
-  3
+  2
  ],
  [
   "spam",
@@ -739,7 +725,7 @@
   "n",
   "우편함, 메일함",
   "Your mailbox is full.",
-  2
+  1
  ],
  [
   "password reset",
@@ -760,13 +746,6 @@
   "n",
   "기술 설명서",
   "The technical manual explains each function.",
-  3
- ],
- [
-  "tech support",
-  "n",
-  "기술 지원",
-  "Tech support will call you back soon.",
   2
  ],
  [
@@ -781,7 +760,7 @@
   "n",
   "생산성 도구",
   "A productivity tool helps track deadlines.",
-  3
+  2
  ],
  [
   "workflow",

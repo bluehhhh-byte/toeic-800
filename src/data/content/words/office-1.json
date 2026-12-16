@@ -4,7 +4,7 @@
   "n",
   "일정",
   "The meeting schedule changed at the last minute.",
-  2
+  1
  ],
  [
   "deadline",
@@ -25,21 +25,21 @@
   "n",
   "관리자",
   "The manager approved my vacation request.",
-  2
+  1
  ],
  [
   "department",
   "n",
   "부서",
   "She moved to the sales department last year.",
-  3
+  2
  ],
  [
   "employee",
   "n",
   "직원",
   "Every employee must wear an ID badge.",
-  2
+  1
  ],
  [
   "employer",
@@ -67,7 +67,7 @@
   "v",
   "사직하다",
   "She decided to resign after five years.",
-  1
+  2
  ],
  [
   "salary",
@@ -88,21 +88,21 @@
   "n",
   "면접",
   "The job interview lasted about thirty minutes.",
-  2
+  1
  ],
  [
   "resume",
   "n",
   "이력서",
   "Please send your resume by email.",
-  1
+  2
  ],
  [
   "experience",
   "n",
   "경력, 경험",
   "She has three years of experience in sales.",
-  3
+  1
  ],
  [
   "skill",
@@ -123,7 +123,7 @@
   "v",
   "배정하다",
   "The manager assigned me to a new project.",
-  1
+  2
  ],
  [
   "task",
@@ -137,7 +137,7 @@
   "n",
   "프로젝트",
   "The project team meets every Monday morning.",
-  2
+  1
  ],
  [
   "budget",
@@ -158,7 +158,7 @@
   "v",
   "거절하다, 반려하다",
   "The committee rejected the proposal.",
-  1
+  2
  ],
  [
   "proposal",
@@ -179,14 +179,14 @@
   "v",
   "수정하다",
   "Please revise the draft before printing.",
-  1
+  2
  ],
  [
   "submit",
   "v",
   "제출하다",
   "Submit your expense forms by the end of the month.",
-  1
+  2
  ],
  [
   "attend",
@@ -200,14 +200,14 @@
   "n",
   "안건, 의제",
   "The agenda includes three main topics.",
-  1
+  2
  ],
  [
   "conference",
   "n",
   "회의, 학회",
   "The annual conference will be held in Busan.",
-  3
+  2
  ],
  [
   "negotiate",
@@ -235,7 +235,7 @@
   "n",
   "손님, 소비자",
   "The customer asked for a full refund.",
-  2
+  1
  ],
  [
   "supplier",
@@ -291,7 +291,7 @@
   "n",
   "할인",
   "Students get a ten percent discount.",
-  2
+  1
  ],
  [
   "expense",
@@ -326,21 +326,21 @@
   "n",
   "품질",
   "The quality of this product is excellent.",
-  2
+  1
  ],
  [
   "improve",
   "v",
   "개선하다",
   "We want to improve our customer service.",
-  2
+  1
  ],
  [
   "increase",
   "v",
   "증가하다, 늘리다",
   "Sales increased during the holiday season.",
-  2
+  1
  ],
  [
   "decrease",
@@ -375,14 +375,14 @@
   "adj",
   "이용 가능한, 시간이 되는",
   "Is this size available in blue?",
-  2
+  1
  ],
  [
   "competitor",
   "n",
   "경쟁사, 경쟁자",
   "Our competitor opened a new store nearby.",
-  3
+  2
  ],
  [
   "market",
@@ -396,7 +396,7 @@
   "n",
   "백화점",
   "We bought the gifts at a department store downtown.",
-  3
+  1
  ],
  [
   "personnel",
@@ -410,14 +410,14 @@
   "n",
   "감독자, 상사",
   "My supervisor reviews my work every week.",
-  3
+  2
  ],
  [
   "shift",
   "n",
   "교대 근무",
   "She works the night shift on weekends.",
-  1
+  2
  ],
  [
   "overtime",
@@ -438,7 +438,7 @@
   "n",
   "메시지",
   "I left a message for the director.",
-  2
+  1
  ],
  [
   "reply",
@@ -466,14 +466,14 @@
   "v",
   "통지하다",
   "You will be notified by text message.",
-  1
+  2
  ],
  [
   "confirm",
   "v",
   "확인하다, 확정하다",
   "Please confirm your attendance by Monday.",
-  2
+  1
  ],
  [
   "inquire",
@@ -501,7 +501,7 @@
   "n",
   "첨부 파일",
   "The attachment is too large to open.",
-  3
+  1
  ],
  [
   "forward",
@@ -522,14 +522,14 @@
   "v",
   "사과하다",
   "We apologize for the inconvenience.",
-  2
+  1
  ],
  [
   "cooperation",
   "n",
   "협조, 협력",
   "Thank you for your cooperation.",
-  3
+  2
  ],
  [
   "announce",
@@ -543,7 +543,7 @@
   "n",
   "발표, 공지",
   "The announcement was made during lunch.",
-  3
+  2
  ],
  [
   "update",
@@ -564,35 +564,35 @@
   "v",
   "참여하다",
   "Everyone should participate in the discussion.",
-  3
+  2
  ],
  [
   "present",
   "v",
   "발표하다, 제시하다",
   "She will present the new plan tomorrow.",
-  2
+  1
  ],
  [
   "presentation",
   "n",
   "발표",
   "The presentation lasted twenty minutes.",
-  3
+  1
  ],
  [
   "discuss",
   "v",
   "논의하다",
   "Let us discuss the budget during the meeting.",
-  2
+  1
  ],
  [
   "suggest",
   "v",
   "제안하다",
   "I suggest we meet on Wednesday.",
-  2
+  1
  ],
  [
   "agree",
@@ -606,21 +606,21 @@
   "v",
   "고려하다",
   "We are considering a different location.",
-  2
+  1
  ],
  [
   "recommend",
   "v",
   "추천하다",
   "I recommend this hotel for families.",
-  2
+  1
  ],
  [
   "recommendation",
   "n",
   "추천",
   "Thank you for your recommendation.",
-  3
+  2
  ],
  [
   "feedback",
@@ -634,7 +634,7 @@
   "n",
   "의견, 댓글",
   "The manager made a few comments on the draft.",
-  2
+  1
  ],
  [
   "clarify",
@@ -662,7 +662,7 @@
   "v",
   "일정을 변경하다",
   "We need to reschedule the interview.",
-  3
+  2
  ],
  [
   "remind",
@@ -676,7 +676,7 @@
   "n",
   "발신자",
   "The sender of the email is unknown.",
-  1
+  2
  ],
  [
   "recipient",
@@ -690,14 +690,14 @@
   "n",
   "주소",
   "Please confirm your mailing address.",
-  2
+  1
  ],
  [
   "phone number",
   "n",
   "전화번호",
   "What is your phone number?",
-  3
+  1
  ],
  [
   "voicemail",
@@ -711,7 +711,7 @@
   "n",
   "대화",
   "Our conversation lasted for an hour.",
-  3
+  1
  ],
  [
   "translate",
@@ -724,7 +724,7 @@
   "interpret",
   "v",
   "통역하다, 해석하다",
-  "A professional interpreter helped us at the meeting.",
+  "Can you interpret the figures in this chart for me?",
   2
  ]
 ]

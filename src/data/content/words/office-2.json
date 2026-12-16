@@ -25,7 +25,7 @@
   "n",
   "서류 보관함",
   "Old contracts are stored in the filing cabinet.",
-  2
+  1
  ],
  [
   "photocopier",
@@ -74,14 +74,14 @@
   "n",
   "사내 전산망",
   "Company policies are listed on the intranet.",
-  3
+  2
  ],
  [
   "bulletin board",
   "n",
   "게시판",
   "The schedule is pinned to the bulletin board.",
-  1
+  2
  ],
  [
   "reception desk",
@@ -151,7 +151,7 @@
   "v",
   "조율하다",
   "She coordinates the schedules of all regional offices.",
-  3
+  2
  ],
  [
   "oversee",
@@ -165,14 +165,14 @@
   "v",
   "감독하다",
   "The chief engineer supervises three projects.",
-  3
+  2
  ],
  [
   "update",
   "v",
   "갱신하다",
   "Please update the spreadsheet before Monday.",
-  2
+  1
  ],
  [
   "retrieve",
@@ -186,14 +186,14 @@
   "v",
   "보관하다",
   "Please archive the files after the project ends.",
-  3
+  2
  ],
  [
   "prioritize",
   "v",
   "우선순위를 정하다",
   "We must prioritize urgent requests first.",
-  3
+  2
  ],
  [
   "expedite",
@@ -207,7 +207,7 @@
   "v",
   "확인하다",
   "Please verify the accuracy of the figures.",
-  3
+  2
  ],
  [
   "approval",
@@ -249,7 +249,7 @@
   "n",
   "규정",
   "All staff must follow the safety regulations.",
-  3
+  2
  ],
  [
   "compliance",
@@ -284,7 +284,7 @@
   "n",
   "요약",
   "Please write a summary of the report in one page.",
-  2
+  1
  ],
  [
   "outline",
@@ -396,7 +396,7 @@
   "adj",
   "기밀의",
   "The salary data is strictly confidential.",
-  3
+  2
  ],
  [
   "unavailable",
@@ -424,21 +424,21 @@
   "adj",
   "완료된",
   "The completed forms go to the HR office.",
-  2
+  1
  ],
  [
   "incomplete",
   "adj",
   "불완전한",
   "The application was incomplete and was returned.",
-  3
+  2
  ],
  [
   "urgently",
   "adv",
   "긴급하게",
   "Please reply urgently, because the client is waiting.",
-  3
+  2
  ],
  [
   "promptly",
@@ -452,28 +452,28 @@
   "adv",
   "철저히",
   "Please review the contract thoroughly.",
-  3
+  2
  ],
  [
   "regularly",
   "adv",
   "정기적으로",
   "Staff members meet regularly to share updates.",
-  2
+  1
  ],
  [
   "occasionally",
   "adv",
   "가끔",
   "I occasionally work from home on Fridays.",
-  3
+  2
  ],
  [
   "in advance",
   "adv",
   "미리",
   "Please book the room in advance.",
-  2
+  1
  ],
  [
   "on schedule",
@@ -494,14 +494,14 @@
   "adv",
   "직접",
   "The interview will be held in person.",
-  2
+  1
  ],
  [
   "via email",
   "adv",
   "이메일로",
   "Send your questions via email.",
-  2
+  1
  ],
  [
   "on behalf of",
@@ -543,7 +543,7 @@
   "prep",
   "~ 이전에",
   "Please register prior to the workshop.",
-  3
+  2
  ],
  [
   "in addition to",
@@ -585,14 +585,14 @@
   "n",
   "행정, 관리 부서",
   "The administration office handles all forms.",
-  3
+  2
  ],
  [
   "executive",
   "n",
   "임원, 경영진",
   "The executives will attend the annual review.",
-  3
+  2
  ],
  [
   "director",
@@ -606,14 +606,14 @@
   "n",
   "의장",
   "The chairperson opened the meeting at nine.",
-  3
+  2
  ],
  [
   "board of directors",
   "n",
   "이사회",
   "The board of directors approved the budget.",
-  3
+  2
  ],
  [
   "committee",
@@ -641,28 +641,28 @@
   "n",
   "본사 직원",
   "Headquarters staff visit the branch once a year.",
-  3
+  2
  ],
  [
   "workload",
   "n",
   "업무량",
   "The workload increased after the merger.",
-  3
+  2
  ],
  [
   "deadline extension",
   "n",
   "마감 연장",
   "I requested a deadline extension for the report.",
-  3
+  2
  ],
  [
   "productivity",
   "n",
   "생산성",
   "Better tools can raise productivity.",
-  3
+  2
  ],
  [
   "morale",
@@ -704,14 +704,14 @@
   "n",
   "병가",
   "Employees may take sick leave with a doctor's note.",
-  2
+  1
  ],
  [
   "maternity leave",
   "n",
   "출산 휴가",
   "Maternity leave lasts for three months.",
-  3
+  2
  ],
  [
   "attendance",
@@ -767,7 +767,7 @@
   "v",
   "채용하다, 모집하다",
   "The company will recruit more sales staff.",
-  3
+  2
  ],
  [
   "onboarding",
@@ -854,13 +854,6 @@
   2
  ],
  [
-  "itinerary notes",
-  "n",
-  "일정 메모",
-  "Keep the itinerary notes in your folder.",
-  3
- ],
- [
   "signature",
   "n",
   "서명",
@@ -942,13 +935,6 @@
   "n",
   "오리엔테이션",
   "Orientation begins at 8:30 in the main hall.",
-  2
- ],
- [
-  "attachment file",
-  "n",
-  "첨부 파일",
-  "Open the attachment file to see the price list.",
   2
  ],
  [
@@ -1040,21 +1026,21 @@
   "adj",
   "정규직의, 상근의",
   "She accepted a full-time position.",
-  2
+  1
  ],
  [
   "part-time",
   "adj",
   "시간제의",
   "We need two part-time assistants.",
-  2
+  1
  ],
  [
   "freelance",
   "adj",
   "프리랜서의",
   "He works as a freelance translator.",
-  3
+  2
  ],
  [
   "onsite",
@@ -1082,7 +1068,7 @@
   "adj",
   "예정된",
   "The scheduled maintenance starts at midnight.",
-  2
+  1
  ],
  [
   "unexpected",
@@ -1096,7 +1082,7 @@
   "adj",
   "상세한",
   "Please provide a detailed explanation.",
-  2
+  1
  ],
  [
   "concise",
@@ -1131,6 +1117,6 @@
   "adj",
   "도움이 되는",
   "The manager is supportive of new ideas.",
-  3
+  2
  ]
 ]

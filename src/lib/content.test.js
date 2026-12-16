@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readRawContent } from './readContentFiles.mjs';
-import { validateContent, buildContent, MIN_COUNTS } from './content.js';
+import { validateContent, buildContent, MIN_COUNTS, exampleMentions } from './content.js';
 import { buildMock, pickPractice, scoreByPart, approximateScore, GROUP_PARTS, shuffle } from './select.js';
 import { swipeDirection } from './swipe.js';
 import { formatRemaining, buildMockResult } from './mockRunner.js';
@@ -116,4 +116,65 @@ test('shuffle은 원본을 바꾸지 않는다', () => {
   const src = [1, 2, 3, 4];
   shuffle(src, seeded(1));
   assert.deepEqual(src, [1, 2, 3, 4]);
+});
+
+// ---------- 검증기 자체 테스트: 일부러 망가뜨린 콘텐츠를 잡아내는지 ----------
+const broken = (mutate) => {
+  const copy = structuredClone(raw);
+  mutate(copy);
+  return validateContent(copy).errors;
+};
+const hasError = (errs, text) => errs.some((e) => e.includes(text));
+
+test('검증기: 정답 번호 범위, 보기 중복, 빈 보기를 잡아낸다', () => {
+  assert.ok(hasError(broken((r) => { r.part5[0].data[0].a = 9; }), '정답 번호(a)가 범위를 벗어났습니다'));
+  assert.ok(hasError(broken((r) => { r.part5[0].data[0].c[1] = r.part5[0].data[0].c[0]; }), '보기에 중복이 있습니다'));
+  assert.ok(hasError(broken((r) => { r.part5[0].data[0].c[2] = '  '; }), '비었습니다'));
+  assert.ok(hasError(broken((r) => { r.part5[0].data[0].c[3] = r.part5[0].data[0].c[0].toUpperCase(); }), '대소문자만 다른'));
+  assert.ok(hasError(broken((r) => { r.part5[0].data[0].c[0] = 'A) ' + r.part5[0].data[0].c[0]; }), 'A) 같은 기호'));
+  assert.ok(hasError(broken((r) => { r.listening.find((f) => f.file.includes('part2')).data[0].c.push('extra'); }), '보기는 3개여야 합니다'));
+});
+
+test('검증기: id 중복(같은 파트·파트 사이)과 빈 필드를 잡아낸다', () => {
+  assert.ok(hasError(broken((r) => { r.part5[0].data[1].id = r.part5[0].data[0].id; }), 'id 중복'));
+  assert.ok(hasError(broken((r) => { r.part5[0].data[1].id = r.part6[0].data[0].questions[0].id; }), '겹칩니다'));
+  assert.ok(hasError(broken((r) => { r.part5[0].data[0].ex = ''; }), '한국어 해설'));
+  assert.ok(hasError(broken((r) => { r.part5[0].data[0].type = ''; }), 'type'));
+  assert.ok(hasError(broken((r) => { r.part7[0].data[0].questions[0].q = ''; }), '질문 문장'));
+  assert.ok(hasError(broken((r) => { r.words[0].data[0][2] = 'repair'; }), '한글'));
+  assert.ok(hasError(broken((r) => { r.words[0].data[0][3] = 'Fix it now'; }), '마침표'));
+  assert.ok(hasError(broken((r) => { r.words[0].data[0][3] = 'The mechanic will fix the car tomorrow.'; }), '쓰이지 않았습니다'));
+});
+
+test('검증기: Part 6 빈칸 표시와 문장 삽입 형식을 검사한다', () => {
+  const insertionIdx = raw.part6[0].data.findIndex((s) => s.questions.some((q) => q.type === '문장 삽입'));
+  assert.ok(insertionIdx >= 0);
+  const withTail = (r) => {
+    const set = r.part6[0].data[insertionIdx];
+    const q = set.questions.find((x) => x.type === '문장 삽입');
+    set.passage = set.passage.replace(`[${q.n}]`, `[${q.n}] any questions, contact us.`);
+  };
+  assert.ok(hasError(broken(withTail), '문장 조각이 이어집니다'));
+  assert.ok(hasError(broken((r) => { r.part6[0].data[0].passage += ' Extra [999] marker.'; }), '해당하는 문제가 없습니다'));
+  assert.ok(hasError(broken((r) => { r.part6[0].data[0].questions.reverse(); }), '순서대로'));
+});
+
+test('검증기: 정답 위치가 한쪽에 몰리면 실패, 단어 레벨이 한쪽에 몰려도 실패', () => {
+  assert.ok(hasError(broken((r) => { for (const f of r.part5) for (const q of f.data) { const right = q.c[q.a]; q.c = [right, ...q.c.filter((_, i) => i !== q.a)]; q.a = 0; } }), '정답 위치가 한쪽에'));
+  assert.ok(hasError(broken((r) => { for (const f of r.words) for (const row of f.data) row[4] = 3; }), '레벨 1이 전체의 15% 미만'));
+});
+
+test('정답 위치는 파트마다 고르게 퍼져 있다', () => {
+  for (const [part, spread] of Object.entries(counts.answerSpread)) {
+    const nums = spread.split('/').map(Number);
+    const total = nums.reduce((a, b) => a + b, 0);
+    assert.ok(Math.max(...nums) / total <= (nums.length === 3 ? 0.5 : 0.4), `Part ${part}: ${spread}`);
+  }
+});
+
+test('예문 표제어 검사 helper', () => {
+  assert.ok(exampleMentions('The mechanic will repair the car.', 'repair'));
+  assert.ok(exampleMentions('Staff well-being is a company priority.', 'well-being'));
+  assert.ok(exampleMentions('She was dismissed for fraud.', 'dismiss'));
+  assert.ok(!exampleMentions('The car is fast.', 'repair'));
 });

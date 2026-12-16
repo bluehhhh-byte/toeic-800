@@ -4,12 +4,55 @@
   "setType": "single",
   "title": "Article with sentence insertion",
   "docs": [
-   {"kind": "article", "title": "Business Section", "body": "Maplewood Furniture has decided to close its factory in Ohio and move production to a new plant in Vietnam. [1] The company said the change was necessary to reduce costs and respond to rising demand in Asian markets. [2] Local officials expressed disappointment, since the factory had been one of the largest employers in the county for more than thirty years. [3] Maplewood has promised to offer retraining and job placement assistance to affected workers. [4] The first shipments from the new plant are expected to begin in early spring, according to a company spokesperson.\n\nThe decision comes after months of negotiations with labor representatives, who had asked the company to keep the Ohio plant open. Analysts say the move reflects a broader trend among manufacturers seeking lower production costs overseas."}
+   {
+    "kind": "article",
+    "title": "Business Section",
+    "body": "Maplewood Furniture has decided to close its factory in Ohio and move production to a new plant in Vietnam. [1] The company said the change was necessary to reduce costs and respond to rising demand in Asian markets. [2] Local officials expressed disappointment, since the factory had been one of the largest employers in the county for more than thirty years. [3] Maplewood has promised to offer retraining and job placement assistance to affected workers. [4] The first shipments from the new plant are expected to begin in early spring, according to a company spokesperson.\n\nThe decision comes after months of negotiations with labor representatives, who had asked the company to keep the Ohio plant open. Analysts say the move reflects a broader trend among manufacturers seeking lower production costs overseas."
+   }
   ],
   "questions": [
-   {"id": "p7-09-1", "type": "문장 삽입", "difficulty": 3, "q": "In which position marked [1], [2], [3], or [4] does the following sentence best fit? \"The workers will receive six months of severance pay under the agreement.\"", "c": ["[1]", "[2]", "[3]", "[4]"], "a": 2, "ex": "문장 삽입 문제: 삽입 문장은 근로자 보상과 협상 결과를 다룹니다. [3] 앞뒤에서 근로자 재교육 지원이 언급되고, 그 뒤 보상 내용이 이어지는 것이 자연스럽습니다. 따라서 [3]이 정답입니다."},
-   {"id": "p7-09-2", "type": "주제·목적", "difficulty": 1, "q": "What is the article mainly about?", "c": ["A company moving its production overseas", "A new product launch in Asia", "A labor strike at a factory", "The history of furniture design"], "a": 0, "ex": "기사의 핵심은 Maplewood가 오하이오 공장을 닫고 베트남으로 생산을 옮긴다는 내용입니다."},
-   {"id": "p7-09-3", "type": "추론", "difficulty": 3, "q": "What does the article suggest about the labor representatives?", "c": ["They wanted the Ohio plant to remain open.", "They agreed to move to Vietnam.", "They supported the company's cost-cutting plan.", "They were not involved in any negotiations."], "a": 0, "ex": "노동자 대표가 오하이오 공장을 계속 운영하도록 요청했다고 기사에 나옵니다."}
+   {
+    "id": "p7-09-1",
+    "type": "문장 삽입",
+    "difficulty": 3,
+    "q": "In which position marked [1], [2], [3], or [4] does the following sentence best fit? \"In addition, those workers will receive six months of severance pay.\"",
+    "c": [
+     "[1]",
+     "[2]",
+     "[3]",
+     "[4]"
+    ],
+    "a": 3,
+    "ex": "문장 삽입 문제: 삽입 문장의 those workers는 바로 앞 문장의 affected workers(영향을 받는 근로자)를 가리키고, In addition이 재교육 지원에 더해지는 혜택을 덧붙입니다. 따라서 [4]가 정답입니다."
+   },
+   {
+    "id": "p7-09-2",
+    "type": "주제·목적",
+    "difficulty": 1,
+    "q": "What is the article mainly about?",
+    "c": [
+     "A new product launch in Asia",
+     "A labor strike at a factory",
+     "The history of furniture design",
+     "A company moving its production overseas"
+    ],
+    "a": 3,
+    "ex": "기사의 핵심은 Maplewood가 오하이오 공장을 닫고 베트남으로 생산을 옮긴다는 내용입니다."
+   },
+   {
+    "id": "p7-09-3",
+    "type": "추론",
+    "difficulty": 3,
+    "q": "What does the article suggest about the labor representatives?",
+    "c": [
+     "They were not involved in any negotiations.",
+     "They agreed to move to Vietnam.",
+     "They supported the company's cost-cutting plan.",
+     "They wanted the Ohio plant to remain open."
+    ],
+    "a": 3,
+    "ex": "노동자 대표가 오하이오 공장을 계속 운영하도록 요청했다고 기사에 나옵니다."
+   }
   ]
  },
  {
@@ -17,12 +60,55 @@
   "setType": "single",
   "title": "Notice about a training workshop",
   "docs": [
-   {"kind": "notice", "title": "Customer Service Workshop", "body": "The Customer Service Department invites all front-line staff to a two-day workshop on handling difficult customer situations. The workshop will be held on April 22 and 23 in the training center on the fourth floor. Sessions run from 9:00 a.m. to 4:30 p.m. with a one-hour lunch break. Participants will practice role-playing exercises and learn techniques for remaining calm during complaints. Staff who have already completed the online course are still required to attend, although they may skip the first module. Please confirm your attendance with your supervisor by April 10."}
+   {
+    "kind": "notice",
+    "title": "Customer Service Workshop",
+    "body": "The Customer Service Department invites all front-line staff to a two-day workshop on handling difficult customer situations. The workshop will be held on April 22 and 23 in the training center on the fourth floor. Sessions run from 9:00 a.m. to 4:30 p.m. with a one-hour lunch break. Participants will practice role-playing exercises and learn techniques for remaining calm during complaints. Staff who have already completed the online course are still required to attend, although they may skip the first module. Please confirm your attendance with your supervisor by April 10."
+   }
   ],
   "questions": [
-   {"id": "p7-10-1", "type": "세부 정보", "difficulty": 1, "q": "Who is the workshop intended for?", "c": ["Front-line staff", "Senior managers", "Office accountants", "New job applicants"], "a": 0, "ex": "공지는 현장(front-line) 직원을 대상으로 한다고 명시합니다."},
-   {"id": "p7-10-2", "type": "세부 정보", "difficulty": 2, "q": "What is true about staff who finished the online course?", "c": ["They must still attend, but may skip one module.", "They are exempt from the workshop.", "They must take the online course again.", "They will receive a bonus for attending."], "a": 0, "ex": "온라인 과정을 마친 직원도 참석해야 하지만 첫 모듈은 건너뛸 수 있습니다."},
-   {"id": "p7-10-3", "type": "NOT 문제", "difficulty": 2, "q": "What is NOT included in the workshop?", "c": ["Role-playing exercises", "A one-hour lunch break", "Techniques for handling complaints", "A certificate of completion"], "a": 3, "ex": "NOT 문제: 역할극, 점심시간, 불만 처리 기술은 언급됩니다. 수료증은 지문에 없습니다."}
+   {
+    "id": "p7-10-1",
+    "type": "세부 정보",
+    "difficulty": 1,
+    "q": "Who is the workshop intended for?",
+    "c": [
+     "New job applicants",
+     "Front-line staff",
+     "Senior managers",
+     "Office accountants"
+    ],
+    "a": 1,
+    "ex": "공지는 현장(front-line) 직원을 대상으로 한다고 명시합니다."
+   },
+   {
+    "id": "p7-10-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What is true about staff who finished the online course?",
+    "c": [
+     "They are exempt from the workshop.",
+     "They must still attend, but may skip one module.",
+     "They must take the online course again.",
+     "They will receive a bonus for attending."
+    ],
+    "a": 1,
+    "ex": "온라인 과정을 마친 직원도 참석해야 하지만 첫 모듈은 건너뛸 수 있습니다."
+   },
+   {
+    "id": "p7-10-3",
+    "type": "NOT 문제",
+    "difficulty": 2,
+    "q": "What is NOT included in the workshop?",
+    "c": [
+     "Techniques for handling complaints",
+     "A certificate of completion",
+     "Role-playing exercises",
+     "A one-hour lunch break"
+    ],
+    "a": 1,
+    "ex": "NOT 문제: 역할극, 점심시간, 불만 처리 기술은 언급됩니다. 수료증은 지문에 없습니다."
+   }
   ]
  },
  {
@@ -30,12 +116,55 @@
   "setType": "single",
   "title": "Email about a schedule change",
   "docs": [
-   {"kind": "email", "title": "Re: Meeting time", "body": "From: Marcus Hill\nTo: Elena Ruiz\nSubject: Re: Quarterly review\n\nHi Elena,\n\nThanks for flagging the conflict. I checked with the finance team, and they can't attend on Thursday because of the audit. Would Tuesday at 2 p.m. work for you instead? If so, I'll book the large conference room on the sixth floor, which has the projector we need for the slides. Please also send me the revised agenda by Monday so I can share it with the directors before the meeting.\n\nBest,\nMarcus"}
+   {
+    "kind": "email",
+    "title": "Re: Meeting time",
+    "body": "From: Marcus Hill\nTo: Elena Ruiz\nSubject: Re: Quarterly review\n\nHi Elena,\n\nThanks for flagging the conflict. I checked with the finance team, and they can't attend on Thursday because of the audit. Would Tuesday at 2 p.m. work for you instead? If so, I'll book the large conference room on the sixth floor, which has the projector we need for the slides. Please also send me the revised agenda by Monday so I can share it with the directors before the meeting.\n\nBest,\nMarcus"
+   }
   ],
   "questions": [
-   {"id": "p7-11-1", "type": "의도 파악", "difficulty": 2, "q": "Why does Marcus write, \"Would Tuesday at 2 p.m. work for you instead?\"", "c": ["To propose an alternative time", "To confirm a room booking", "To ask for a budget report", "To cancel the audit"], "a": 0, "ex": "Marcus는 목요일 대신 화요일 오후 2시가 괜찮은지 물으며 대체 시간을 제안하고 있습니다."},
-   {"id": "p7-11-2", "type": "세부 정보", "difficulty": 1, "q": "What does Marcus ask Elena to do?", "c": ["Send the revised agenda by Monday", "Reserve the projector", "Contact the finance team", "Prepare a budget report"], "a": 0, "ex": "Marcus는 월요일까지 수정된 안건을 보내 달라고 요청합니다."},
-   {"id": "p7-11-3", "type": "추론", "difficulty": 3, "q": "Why does Marcus choose the sixth-floor conference room?", "c": ["It has the equipment needed for slides.", "It is closer to the finance office.", "It is the only room available on Tuesday.", "It has better lunch facilities."], "a": 0, "ex": "Marcus는 슬라이드에 필요한 프로젝터가 있다는 이유로 6층 대회의실을 선택한다고 말합니다."}
+   {
+    "id": "p7-11-1",
+    "type": "의도 파악",
+    "difficulty": 2,
+    "q": "Why does Marcus write, \"Would Tuesday at 2 p.m. work for you instead?\"",
+    "c": [
+     "To propose an alternative time",
+     "To confirm a room booking",
+     "To ask for a budget report",
+     "To cancel the audit"
+    ],
+    "a": 0,
+    "ex": "Marcus는 목요일 대신 화요일 오후 2시가 괜찮은지 물으며 대체 시간을 제안하고 있습니다."
+   },
+   {
+    "id": "p7-11-2",
+    "type": "세부 정보",
+    "difficulty": 1,
+    "q": "What does Marcus ask Elena to do?",
+    "c": [
+     "Reserve the projector",
+     "Prepare a budget report",
+     "Send the revised agenda by Monday",
+     "Contact the finance team"
+    ],
+    "a": 2,
+    "ex": "Marcus는 월요일까지 수정된 안건을 보내 달라고 요청합니다."
+   },
+   {
+    "id": "p7-11-3",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "Why does Marcus choose the sixth-floor conference room?",
+    "c": [
+     "It is the only room available on Tuesday.",
+     "It has better lunch facilities.",
+     "It is closer to the finance office.",
+     "It has the equipment needed for slides."
+    ],
+    "a": 3,
+    "ex": "Marcus는 슬라이드에 필요한 프로젝터가 있다는 이유로 6층 대회의실을 선택한다고 말합니다."
+   }
   ]
  },
  {
@@ -43,12 +172,55 @@
   "setType": "single",
   "title": "Advertisement for a fitness center",
   "docs": [
-   {"kind": "advertisement", "title": "Summer Membership Special", "body": "Get in shape this summer at Peak Fitness Center! New members who sign up for a twelve-month membership before June 30 will receive three months free and a complimentary personal training session. Our facilities include a 25-meter swimming pool, a full cardio area, and free weight rooms open from 5:30 a.m. to 11 p.m. Group classes such as yoga and spin are offered every day. Membership is not transferable, and cancellations require thirty days' written notice. Visit our front desk or call us to schedule a free tour."}
+   {
+    "kind": "advertisement",
+    "title": "Summer Membership Special",
+    "body": "Get in shape this summer at Peak Fitness Center! New members who sign up for a twelve-month membership before June 30 will receive three months free and a complimentary personal training session. Our facilities include a 25-meter swimming pool, a full cardio area, and free weight rooms open from 5:30 a.m. to 11 p.m. Group classes such as yoga and spin are offered every day. Membership is not transferable, and cancellations require thirty days' written notice. Visit our front desk or call us to schedule a free tour."
+   }
   ],
   "questions": [
-   {"id": "p7-12-1", "type": "세부 정보", "difficulty": 1, "q": "What do new members get with a twelve-month membership signed before June 30?", "c": ["Three months free and a free training session", "A discount on swimming lessons", "A free towel service for a year", "Free parking for the whole year"], "a": 0, "ex": "지문은 12개월 회원권을 6월 30일 이전에 등록하면 3개월 무료 이용과 개인 트레이닝 1회를 준다고 말합니다."},
-   {"id": "p7-12-2", "type": "NOT 문제", "difficulty": 2, "q": "Which of the following is NOT stated about the membership?", "c": ["It cannot be transferred to another person.", "Cancellation requires thirty days' written notice.", "Group classes are offered daily.", "Membership includes free parking."], "a": 3, "ex": "NOT 문제: 양도 불가, 30일 전 서면 취소, 매일 그룹 수업은 언급됩니다. 무료 주차는 지문에 없습니다."},
-   {"id": "p7-12-3", "type": "추론", "difficulty": 3, "q": "What is most likely true about the free tour?", "c": ["Visitors can request it by calling the center.", "It is only available to current members.", "It requires a fee in addition to membership.", "It takes place only on weekends."], "a": 0, "ex": "광고는 방문 또는 전화로 무료 투어를 예약하라고 안내합니다. 따라서 전화 예약이 가능하다고 추론할 수 있습니다."}
+   {
+    "id": "p7-12-1",
+    "type": "세부 정보",
+    "difficulty": 1,
+    "q": "What do new members get with a twelve-month membership signed before June 30?",
+    "c": [
+     "A discount on swimming lessons",
+     "Free parking for the whole year",
+     "Three months free and a free training session",
+     "A free towel service for a year"
+    ],
+    "a": 2,
+    "ex": "지문은 12개월 회원권을 6월 30일 이전에 등록하면 3개월 무료 이용과 개인 트레이닝 1회를 준다고 말합니다."
+   },
+   {
+    "id": "p7-12-2",
+    "type": "NOT 문제",
+    "difficulty": 2,
+    "q": "Which of the following is NOT stated about the membership?",
+    "c": [
+     "Group classes are offered daily.",
+     "Membership includes free parking.",
+     "Cancellation requires thirty days' written notice.",
+     "It cannot be transferred to another person."
+    ],
+    "a": 1,
+    "ex": "NOT 문제: 양도 불가, 30일 전 서면 취소, 매일 그룹 수업은 언급됩니다. 무료 주차는 지문에 없습니다."
+   },
+   {
+    "id": "p7-12-3",
+    "type": "추론",
+    "difficulty": 3,
+    "q": "What is most likely true about the free tour?",
+    "c": [
+     "It takes place only on weekends.",
+     "Visitors can request it by calling the center.",
+     "It is only available to current members.",
+     "It requires a fee in addition to membership."
+    ],
+    "a": 1,
+    "ex": "광고는 방문 또는 전화로 무료 투어를 예약하라고 안내합니다. 따라서 전화 예약이 가능하다고 추론할 수 있습니다."
+   }
   ]
  },
  {
@@ -56,12 +228,55 @@
   "setType": "single",
   "title": "Text message exchange about a delivery",
   "docs": [
-   {"kind": "chat", "title": "Text messages", "body": "Ana Costa (4:02 p.m.): Hi, this is Ana from Brightway Logistics. Your delivery is scheduled for tomorrow between 10 and 12.\nJames Park (4:05 p.m.): Thanks. Could you move it to the afternoon? I'll be out of the office until 1.\nAna Costa (4:07 p.m.): The earliest afternoon slot I have is 2 to 4 p.m. Would that work?\nJames Park (4:08 p.m.): Yes, that's fine. Please leave the boxes with the receptionist on the first floor.\nAna Costa (4:09 p.m.): Will do. The driver will call when he is ten minutes away."}
+   {
+    "kind": "chat",
+    "title": "Text messages",
+    "body": "Ana Costa (4:02 p.m.): Hi, this is Ana from Brightway Logistics. Your delivery is scheduled for tomorrow between 10 and 12.\nJames Park (4:05 p.m.): Thanks. Could you move it to the afternoon? I'll be out of the office until 1.\nAna Costa (4:07 p.m.): The earliest afternoon slot I have is 2 to 4 p.m. Would that work?\nJames Park (4:08 p.m.): Yes, that's fine. Please leave the boxes with the receptionist on the first floor.\nAna Costa (4:09 p.m.): Will do. The driver will call when he is ten minutes away."
+   }
   ],
   "questions": [
-   {"id": "p7-13-1", "type": "세부 정보", "difficulty": 1, "q": "What time was the delivery originally scheduled for?", "c": ["Between 10 and 12", "Between 2 and 4", "Before noon", "After 5 p.m."], "a": 0, "ex": "Ana는 배송이 내일 10시에서 12시 사이로 예정되어 있다고 처음 말합니다."},
-   {"id": "p7-13-2", "type": "의도 파악", "difficulty": 2, "q": "At 4:05 p.m., why does James say, \"I'll be out of the office until 1\"?", "c": ["To explain why he needs a later delivery time", "To ask Ana to call him at one o'clock", "To say he will be late for a meeting", "To request a change in the delivery address"], "a": 0, "ex": "James는 오후 1시까지 자리를 비운다고 말하며, 그래서 배송 시간을 늦춰 달라고 요청한 것입니다."},
-   {"id": "p7-13-3", "type": "세부 정보", "difficulty": 2, "q": "Where will the boxes be left?", "c": ["With the receptionist on the first floor", "At the loading dock", "With the driver", "In James's office"], "a": 0, "ex": "James는 1층 안내 데스크 직원에게 상자를 맡겨 달라고 요청합니다."}
+   {
+    "id": "p7-13-1",
+    "type": "세부 정보",
+    "difficulty": 1,
+    "q": "What time was the delivery originally scheduled for?",
+    "c": [
+     "Between 2 and 4",
+     "Before noon",
+     "Between 10 and 12",
+     "After 5 p.m."
+    ],
+    "a": 2,
+    "ex": "Ana는 배송이 내일 10시에서 12시 사이로 예정되어 있다고 처음 말합니다."
+   },
+   {
+    "id": "p7-13-2",
+    "type": "의도 파악",
+    "difficulty": 2,
+    "q": "At 4:05 p.m., why does James say, \"I'll be out of the office until 1\"?",
+    "c": [
+     "To explain why he needs a later delivery time",
+     "To ask Ana to call him at one o'clock",
+     "To request a change in the delivery address",
+     "To say he will be late for a meeting"
+    ],
+    "a": 0,
+    "ex": "James는 오후 1시까지 자리를 비운다고 말하며, 그래서 배송 시간을 늦춰 달라고 요청한 것입니다."
+   },
+   {
+    "id": "p7-13-3",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "Where will the boxes be left?",
+    "c": [
+     "At the loading dock",
+     "With the driver",
+     "With the receptionist on the first floor",
+     "In James's office"
+    ],
+    "a": 2,
+    "ex": "James는 1층 안내 데스크 직원에게 상자를 맡겨 달라고 요청합니다."
+   }
   ]
  },
  {
@@ -69,12 +284,55 @@
   "setType": "single",
   "title": "Notice about a building evacuation drill",
   "docs": [
-   {"kind": "notice", "title": "Emergency Drill Notice", "body": "A building-wide evacuation drill will take place on Wednesday, November 5, at 10:30 a.m. When the alarm sounds, employees should save their work, leave their belongings, and proceed calmly to the nearest exit. Please do not use elevators during the drill. Assembly points are marked on the parking lot side of the building. Floor wardens will conduct a headcount at each assembly point. This drill is required by city regulations, and participation is mandatory for all staff, including visitors who are on site at that time."}
+   {
+    "kind": "notice",
+    "title": "Emergency Drill Notice",
+    "body": "A building-wide evacuation drill will take place on Wednesday, November 5, at 10:30 a.m. When the alarm sounds, employees should save their work, leave their belongings, and proceed calmly to the nearest exit. Please do not use elevators during the drill. Assembly points are marked on the parking lot side of the building. Floor wardens will conduct a headcount at each assembly point. This drill is required by city regulations, and participation is mandatory for all staff, including visitors who are on site at that time."
+   }
   ],
   "questions": [
-   {"id": "p7-14-1", "type": "세부 정보", "difficulty": 1, "q": "What should employees do when the alarm sounds?", "c": ["Save their work and leave calmly", "Take the elevator to the ground floor", "Remain at their desks until instructed", "Gather their belongings from the lobby"], "a": 0, "ex": "지문은 알람이 울리면 작업을 저장하고 소지품을 두고 차분히 가장 가까운 출구로 가라고 말합니다."},
-   {"id": "p7-14-2", "type": "추론", "difficulty": 2, "q": "Why is the drill required?", "c": ["City regulations require it", "The company is moving offices", "A fire recently occurred", "Staff requested extra training"], "a": 0, "ex": "지문은 이 훈련이 시 규정에 따라 필요하다고 말합니다."},
-   {"id": "p7-14-3", "type": "NOT 문제", "difficulty": 2, "q": "What is NOT mentioned about the drill?", "c": ["Elevators must not be used.", "Visitors on site must participate.", "Assembly points are on the parking lot side.", "The drill will last two hours."], "a": 3, "ex": "NOT 문제: 엘리베이터 금지, 방문객 참여, 집합 장소 위치는 언급됩니다. 훈련 시간이 두 시간이라는 내용은 없습니다."}
+   {
+    "id": "p7-14-1",
+    "type": "세부 정보",
+    "difficulty": 1,
+    "q": "What should employees do when the alarm sounds?",
+    "c": [
+     "Gather their belongings from the lobby",
+     "Save their work and leave calmly",
+     "Remain at their desks until instructed",
+     "Take the elevator to the ground floor"
+    ],
+    "a": 1,
+    "ex": "지문은 알람이 울리면 작업을 저장하고 소지품을 두고 차분히 가장 가까운 출구로 가라고 말합니다."
+   },
+   {
+    "id": "p7-14-2",
+    "type": "추론",
+    "difficulty": 2,
+    "q": "Why is the drill required?",
+    "c": [
+     "Staff requested extra training",
+     "A fire recently occurred",
+     "The company is moving offices",
+     "City regulations require it"
+    ],
+    "a": 3,
+    "ex": "지문은 이 훈련이 시 규정에 따라 필요하다고 말합니다."
+   },
+   {
+    "id": "p7-14-3",
+    "type": "NOT 문제",
+    "difficulty": 2,
+    "q": "What is NOT mentioned about the drill?",
+    "c": [
+     "Elevators must not be used.",
+     "Visitors on site must participate.",
+     "The drill will last two hours.",
+     "Assembly points are on the parking lot side."
+    ],
+    "a": 2,
+    "ex": "NOT 문제: 엘리베이터 금지, 방문객 참여, 집합 장소 위치는 언급됩니다. 훈련 시간이 두 시간이라는 내용은 없습니다."
+   }
   ]
  },
  {
@@ -82,12 +340,55 @@
   "setType": "single",
   "title": "Letter about a returned product",
   "docs": [
-   {"kind": "letter", "title": "Letter to a customer", "body": "Dear Ms. Cho,\n\nThank you for returning the desk lamp you purchased on March 2. We have inspected the item and found that the base was cracked during shipping, not because of misuse. As a result, we are pleased to offer a full refund to your original payment method. The refund should appear on your statement within five business days. If you would prefer a replacement instead, please reply to this letter, and we will send a new lamp with free express shipping. We are sorry for the trouble and appreciate your patience.\n\nSincerely,\nRaymond Adams\nCustomer Care Department"}
+   {
+    "kind": "letter",
+    "title": "Letter to a customer",
+    "body": "Dear Ms. Cho,\n\nThank you for returning the desk lamp you purchased on March 2. We have inspected the item and found that the base was cracked during shipping, not because of misuse. As a result, we are pleased to offer a full refund to your original payment method. The refund should appear on your statement within five business days. If you would prefer a replacement instead, please reply to this letter, and we will send a new lamp with free express shipping. We are sorry for the trouble and appreciate your patience.\n\nSincerely,\nRaymond Adams\nCustomer Care Department"
+   }
   ],
   "questions": [
-   {"id": "p7-15-1", "type": "세부 정보", "difficulty": 1, "q": "Why was the lamp returned?", "c": ["The base was cracked during shipping.", "The bulb did not work.", "It was the wrong color.", "It was too large for the desk."], "a": 0, "ex": "편지는 배송 중 받침대가 금이 갔다고 확인했다고 말합니다."},
-   {"id": "p7-15-2", "type": "세부 정보", "difficulty": 2, "q": "What option does the company offer if Ms. Cho prefers it?", "c": ["A replacement lamp with express shipping", "A discount on her next purchase", "A repair service at her home", "A store credit of double the price"], "a": 0, "ex": "교체를 원하면 답장하면 무료 특급 배송으로 새 램프를 보내 준다고 나옵니다."},
-   {"id": "p7-15-3", "type": "추론", "difficulty": 3, "q": "What can be inferred from the letter?", "c": ["The company believes the damage was not Ms. Cho's fault.", "Ms. Cho must pay a restocking fee.", "The refund will take several weeks.", "The lamp was purchased from a third-party seller."], "a": 0, "ex": "편지는 손상이 고객의 잘못이 아니라 배송 중 발생했다고 확인했고 전액 환불을 제공하므로, 회사가 고객의 책임이 아니라고 본다고 추론할 수 있습니다."}
+   {
+    "id": "p7-15-1",
+    "type": "세부 정보",
+    "difficulty": 1,
+    "q": "Why was the lamp returned?",
+    "c": [
+     "The base was cracked during shipping.",
+     "It was too large for the desk.",
+     "It was the wrong color.",
+     "The bulb did not work."
+    ],
+    "a": 0,
+    "ex": "편지는 배송 중 받침대가 금이 갔다고 확인했다고 말합니다."
+   },
+   {
+    "id": "p7-15-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What option does the company offer if Ms. Cho prefers it?",
+    "c": [
+     "A store credit of double the price",
+     "A discount on her next purchase",
+     "A replacement lamp with express shipping",
+     "A repair service at her home"
+    ],
+    "a": 2,
+    "ex": "교체를 원하면 답장하면 무료 특급 배송으로 새 램프를 보내 준다고 나옵니다."
+   },
+   {
+    "id": "p7-15-3",
+    "type": "추론",
+    "difficulty": 3,
+    "q": "What can be inferred from the letter?",
+    "c": [
+     "Ms. Cho must pay a restocking fee.",
+     "The company believes the damage was not Ms. Cho's fault.",
+     "The refund will take several weeks.",
+     "The lamp was purchased from a third-party seller."
+    ],
+    "a": 1,
+    "ex": "편지는 손상이 고객의 잘못이 아니라 배송 중 발생했다고 확인했고 전액 환불을 제공하므로, 회사가 고객의 책임이 아니라고 본다고 추론할 수 있습니다."
+   }
   ]
  }
 ]

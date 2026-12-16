@@ -11,7 +11,7 @@
   "n",
   "내과 의사",
   "The physician recommended more rest.",
-  3
+  2
  ],
  [
   "nurse",
@@ -60,7 +60,7 @@
   "n",
   "수술",
   "She had surgery on her knee last spring.",
-  1
+  2
  ],
  [
   "operation",
@@ -81,14 +81,14 @@
   "n",
   "구급차",
   "An ambulance arrived within five minutes.",
-  1
+  2
  ],
  [
   "hospital stay",
   "n",
   "입원 기간",
   "The hospital stay lasted three days.",
-  3
+  2
  ],
  [
   "dosage",
@@ -137,7 +137,7 @@
   "n",
   "예방 접종",
   "The vaccination clinic opens on Monday.",
-  3
+  2
  ],
  [
   "injury",
@@ -158,7 +158,7 @@
   "n",
   "멍",
   "The bruise on her arm faded in a week.",
-  2
+  3
  ],
  [
   "fever",
@@ -186,21 +186,21 @@
   "n",
   "알레르기 반응",
   "He had an allergic reaction to the medicine.",
-  3
+  2
  ],
  [
   "immune system",
   "n",
   "면역 체계",
   "Sleep helps the immune system work well.",
-  3
+  2
  ],
  [
   "infection",
   "n",
   "감염",
   "The wound was treated to prevent infection.",
-  3
+  2
  ],
  [
   "contagious",
@@ -249,7 +249,7 @@
   "n",
   "웰빙, 복지",
   "Staff well-being is a company priority.",
-  3
+  2
  ],
  [
   "nutrition",
@@ -270,7 +270,7 @@
   "n",
   "건강 보조제",
   "The supplement is sold without a prescription.",
-  3
+  2
  ],
  [
   "diet",
@@ -354,7 +354,7 @@
   "n",
   "보험 청구",
   "Submit an insurance claim with the receipts.",
-  3
+  2
  ],
  [
   "copayment",
@@ -550,7 +550,7 @@
   "n",
   "붕대, 반창고",
   "Cover the cut with a clean bandage.",
-  1
+  2
  ],
  [
   "wheelchair",
@@ -564,7 +564,7 @@
   "n",
   "목발",
   "He walked with crutches for a month.",
-  2
+  3
  ],
  [
   "blood test",
@@ -581,13 +581,6 @@
   2
  ],
  [
-  "check-up",
-  "n",
-  "검진",
-  "Schedule a check-up every year.",
-  1
- ],
- [
   "hygiene standard",
   "n",
   "위생 기준",
@@ -597,7 +590,7 @@
  [
   "sanitizer",
   "n",
-  "살균제",
+  "손 소독제",
   "Use hand sanitizer before entering the room.",
   2
  ],
@@ -642,13 +635,6 @@
   "장비가 잘 갖춰진",
   "The hospital is well-equipped for surgery.",
   3
- ],
- [
-  "healthy diet",
-  "n",
-  "건강한 식단",
-  "A healthy diet includes fruit and fish.",
-  2
  ],
  [
   "sports injury",
@@ -704,20 +690,6 @@
   "n",
   "약물",
   "Keep all medication out of reach of children.",
-  2
- ],
- [
-  "prescription drug",
-  "n",
-  "처방약",
-  "This prescription drug must be taken with food.",
-  3
- ],
- [
-  "clinic visit",
-  "n",
-  "병원 방문",
-  "A clinic visit takes about thirty minutes.",
   2
  ]
 ]

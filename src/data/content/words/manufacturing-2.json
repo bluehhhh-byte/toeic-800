@@ -298,7 +298,7 @@
   "n",
   "대량 생산",
   "Mass production lowered the unit cost.",
-  3
+  2
  ],
  [
   "batch",
@@ -515,7 +515,7 @@
   "n",
   "사고 보고서",
   "Write an incident report after any injury.",
-  3
+  2
  ],
  [
   "waste",
@@ -550,7 +550,7 @@
   "n",
   "에너지 효율",
   "Energy efficiency improved after the upgrade.",
-  3
+  2
  ],
  [
   "fuel",
@@ -578,21 +578,21 @@
   "n",
   "재고 관리",
   "Inventory control reduced waste by ten percent.",
-  3
+  2
  ],
  [
   "stock level",
   "n",
   "재고 수준",
   "Keep stock levels high before the holidays.",
-  3
+  2
  ],
  [
   "reorder",
   "v",
   "재주문하다",
   "Reorder parts when stock falls below fifty.",
-  3
+  2
  ],
  [
   "lead time",
@@ -627,7 +627,7 @@
   "n",
   "물류 센터",
   "The distribution center ships orders overnight.",
-  3
+  2
  ],
  [
   "freight",
@@ -690,7 +690,7 @@
   "adj",
   "중장비용의",
   "Heavy-duty gloves protect your hands.",
-  3
+  2
  ],
  [
   "automated",
@@ -725,14 +725,14 @@
   "n",
   "생산 원가",
   "Production cost fell after the redesign.",
-  3
+  2
  ],
  [
   "unit price",
   "n",
   "단가",
   "The unit price drops for orders above one thousand.",
-  3
+  2
  ],
  [
   "bulk order",
@@ -767,7 +767,7 @@
   "n",
   "로트 번호",
   "Write the batch number on the report.",
-  3
+  2
  ],
  [
   "certification",
@@ -817,13 +817,6 @@
   "공장장",
   "The plant manager reviewed the monthly output.",
   2
- ],
- [
-  "manufacturing cost",
-  "n",
-  "제조 비용",
-  "Manufacturing cost includes labor and materials.",
-  3
  ],
  [
   "precision tool",

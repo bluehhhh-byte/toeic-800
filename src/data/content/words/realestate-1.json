@@ -18,7 +18,7 @@
   "n",
   "임대차 계약",
   "The lease lasts for two years.",
-  1
+  2
  ],
  [
   "landlord",
@@ -32,35 +32,35 @@
   "n",
   "세입자",
   "The tenant must pay rent by the first day.",
-  1
+  2
  ],
  [
   "furniture",
   "n",
   "가구",
   "The furniture in this room is very old.",
-  2
+  1
  ],
  [
   "laundry",
   "n",
   "세탁물, 빨래",
   "I left my laundry at the cleaners.",
-  2
+  1
  ],
  [
   "apartment",
   "n",
   "아파트",
   "Our new apartment has two bedrooms.",
-  2
+  1
  ],
  [
   "neighborhood",
   "n",
   "동네, 이웃",
   "The neighborhood is quiet at night.",
-  3
+  2
  ],
  [
   "household",
@@ -88,6 +88,6 @@
   "n",
   "주차",
   "Parking is free for customers.",
-  2
+  1
  ]
 ]

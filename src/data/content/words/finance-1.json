@@ -11,14 +11,14 @@
   "n",
   "투자",
   "This investment will pay off in five years.",
-  3
+  2
  ],
  [
   "fund",
   "n",
   "기금, 자금",
   "The company set up a fund for research.",
-  1
+  2
  ],
  [
   "loan",
@@ -53,21 +53,21 @@
   "n",
   "저축",
   "I put part of my salary into my savings account.",
-  2
+  1
  ],
  [
   "account",
   "n",
   "계좌, 계정",
   "Please open an account with our bank.",
-  2
+  1
  ],
  [
   "payment",
   "n",
   "지불, 결제",
   "Payment is due within thirty days.",
-  2
+  1
  ],
  [
   "cash",
@@ -88,7 +88,7 @@
   "n",
   "부채",
   "The company paid off its debt last year.",
-  1
+  2
  ],
  [
   "bonus",
@@ -158,7 +158,7 @@
   "n",
   "주식, 재고",
   "The stock price rose after the announcement.",
-  1
+  2
  ],
  [
   "share",
@@ -172,14 +172,14 @@
   "n",
   "합병",
   "The merger will create the largest firm in the city.",
-  1
+  3
  ],
  [
   "partner",
   "n",
   "동업자, 파트너",
   "Our partner company is based in Japan.",
-  2
+  1
  ],
  [
   "branch",
@@ -193,14 +193,14 @@
   "n",
   "본사",
   "The headquarters is located in Seoul.",
-  3
+  2
  ],
  [
   "sector",
   "n",
   "부문, 분야",
   "The technology sector is growing fast.",
-  1
+  2
  ],
  [
   "industry",
@@ -214,48 +214,13 @@
   "n",
   "제품",
   "This product is our best seller.",
-  2
+  1
  ],
  [
   "service",
   "n",
   "서비스",
   "The hotel service was excellent.",
-  2
- ],
- [
-  "brand",
-  "n",
-  "브랜드",
-  "Our brand is known for high quality.",
-  1
- ],
- [
-  "campaign",
-  "n",
-  "캠페인, 운동",
-  "The advertising campaign starts next month.",
-  2
- ],
- [
-  "advertise",
-  "v",
-  "광고하다",
-  "We advertise our products on social media.",
-  2
- ],
- [
-  "advertisement",
-  "n",
-  "광고",
-  "The advertisement appeared in the newspaper.",
-  3
- ],
- [
-  "launch",
-  "v",
-  "출시하다, 시작하다",
-  "The company will launch a new phone in June.",
   1
  ],
  [
@@ -263,7 +228,7 @@
   "v",
   "확장하다",
   "The store plans to expand into two more cities.",
-  1
+  2
  ],
  [
   "strategy",
@@ -284,14 +249,14 @@
   "adj",
   "수익성 있는",
   "The new product line is very profitable.",
-  3
+  2
  ],
  [
   "afford",
   "v",
   "감당하다, 여유가 있다",
   "We cannot afford a bigger office.",
-  1
+  2
  ],
  [
   "price",
@@ -312,7 +277,7 @@
   "adj",
   "비싼",
   "Hotels in the city center are expensive.",
-  2
+  1
  ],
  [
   "cheap",

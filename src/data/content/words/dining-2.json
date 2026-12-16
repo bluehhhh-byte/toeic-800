@@ -11,7 +11,7 @@
   "n",
   "네 명 일행",
   "A table for a party of four is ready.",
-  2
+  1
  ],
  [
   "waiter",
@@ -32,7 +32,7 @@
   "n",
   "서빙 직원",
   "Our server explained the daily specials.",
-  2
+  1
  ],
  [
   "host",
@@ -53,7 +53,7 @@
   "n",
   "주방 직원",
   "The kitchen staff prepare orders quickly.",
-  2
+  1
  ],
  [
   "menu",
@@ -95,7 +95,7 @@
   "n",
   "곁들임 음식",
   "The side dish is served with grilled fish.",
-  2
+  1
  ],
  [
   "special",
@@ -109,7 +109,7 @@
   "n",
   "세트 메뉴",
   "The set menu includes soup and dessert.",
-  2
+  1
  ],
  [
   "buffet",
@@ -123,7 +123,7 @@
   "n",
   "출장 음식 서비스",
   "The catering service will cover the company dinner.",
-  3
+  2
  ],
  [
   "caterer",
@@ -144,7 +144,7 @@
   "n",
   "배달 주문",
   "The delivery order arrived in thirty minutes.",
-  2
+  1
  ],
  [
   "tip",
@@ -207,7 +207,7 @@
   "n",
   "알레르기",
   "Please tell the server about any food allergy.",
-  1
+  2
  ],
  [
   "allergen",
@@ -403,7 +403,7 @@
   "n",
   "요리사",
   "The cook prepares the sauce every morning.",
-  2
+  1
  ],
  [
   "bakery",
@@ -417,14 +417,14 @@
   "n",
   "구내식당",
   "The cafeteria serves lunch from eleven to two.",
-  1
+  2
  ],
  [
   "food court",
   "n",
   "푸드코트",
   "The food court is on the basement floor.",
-  2
+  1
  ],
  [
   "canteen",
@@ -438,7 +438,7 @@
   "n",
   "간이 매점",
   "The snack bar sells coffee and sandwiches.",
-  2
+  1
  ],
  [
   "coffee shop",
@@ -452,14 +452,14 @@
   "n",
   "음료 메뉴",
   "The beverage menu includes herbal tea.",
-  2
+  1
  ],
  [
   "wine list",
   "n",
   "와인 목록",
   "The sommelier helped us pick a wine from the list.",
-  3
+  2
  ],
  [
   "sommelier",
@@ -487,14 +487,14 @@
   "n",
   "대기 명단",
   "We were put on the waiting list for an hour.",
-  2
+  1
  ],
  [
   "seating",
   "n",
   "좌석",
   "Outdoor seating is available in the garden.",
-  2
+  1
  ],
  [
   "table for two",
@@ -550,7 +550,7 @@
   "n",
   "남은 음식",
   "Take the leftovers home in a box.",
-  1
+  2
  ],
  [
   "doggy bag",
@@ -564,7 +564,7 @@
   "n",
   "식품 안전",
   "Food safety inspections are held twice a year.",
-  3
+  2
  ],
  [
   "hygienic",
@@ -585,7 +585,7 @@
   "n",
   "출장 메뉴",
   "The catering menu lists options for fifty people.",
-  3
+  2
  ],
  [
   "banquet",
@@ -599,21 +599,21 @@
   "n",
   "결혼 피로연",
   "The wedding reception starts at six.",
-  2
+  1
  ],
  [
   "taste test",
   "n",
-  "맛 시식",
+  "시식 평가",
   "The taste test helped choose the new flavor.",
-  3
+  2
  ],
  [
   "signature dish",
   "n",
   "대표 요리",
   "The signature dish is slow-cooked beef.",
-  3
+  2
  ],
  [
   "ingredient supplier",

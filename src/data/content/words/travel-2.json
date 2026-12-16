@@ -18,7 +18,7 @@
   "n",
   "경유 대기 시간",
   "Our layover in Tokyo lasted four hours.",
-  2
+  3
  ],
  [
   "nonstop",
@@ -32,7 +32,7 @@
   "n",
   "편도 표",
   "A one-way ticket costs less than a round trip.",
-  2
+  1
  ],
  [
   "round trip",
@@ -46,14 +46,14 @@
   "n",
   "일반석",
   "We booked economy class for the group.",
-  2
+  1
  ],
  [
   "business class",
   "n",
   "비즈니스석",
   "The executives flew business class.",
-  2
+  1
  ],
  [
   "window seat",
@@ -74,7 +74,7 @@
   "n",
   "시차 피로",
   "Jet lag made it hard to sleep the first night.",
-  3
+  2
  ],
  [
   "flight number",
@@ -88,7 +88,7 @@
   "n",
   "출발 게이트",
   "The departure gate has changed to B12.",
-  2
+  1
  ],
  [
   "arrival hall",
@@ -109,14 +109,14 @@
   "n",
   "분실 수하물",
   "Report lost luggage at the airline counter.",
-  2
+  1
  ],
  [
   "overweight baggage",
   "n",
   "초과 수하물",
   "Overweight baggage costs extra.",
-  3
+  2
  ],
  [
   "security check",
@@ -151,14 +151,14 @@
   "n",
   "여행사",
   "The travel agency arranged the hotels.",
-  2
+  1
  ],
  [
   "travel agent",
   "n",
   "여행 상담원",
   "A travel agent booked our cruise.",
-  2
+  1
  ],
  [
   "package tour",
@@ -172,14 +172,14 @@
   "n",
   "가이드 투어",
   "The guided tour visited three museums.",
-  2
+  1
  ],
  [
   "walking tour",
   "n",
   "도보 투어",
   "The walking tour starts at the old square.",
-  2
+  1
  ],
  [
   "excursion",
@@ -193,7 +193,7 @@
   "n",
   "관광 버스",
   "We took the sightseeing bus around the city.",
-  2
+  1
  ],
  [
   "tourist attraction",
@@ -214,21 +214,21 @@
   "adj",
   "경치가 좋은",
   "The train ride is very scenic.",
-  3
+  2
  ],
  [
   "itinerary change",
   "n",
   "일정 변경",
   "An itinerary change moved our tour to Monday.",
-  3
+  2
  ],
  [
   "booking",
   "n",
   "예약",
   "Your booking includes breakfast.",
-  2
+  1
  ],
  [
   "book",
@@ -242,7 +242,7 @@
   "n",
   "취소 수수료",
   "There is a cancellation fee after 48 hours.",
-  3
+  2
  ],
  [
   "refundable",
@@ -263,7 +263,7 @@
   "n",
   "룸서비스",
   "Room service is available until midnight.",
-  2
+  1
  ],
  [
   "front desk",
@@ -284,28 +284,28 @@
   "n",
   "스위트룸",
   "We upgraded to a suite for the anniversary.",
-  3
+  2
  ],
  [
   "single room",
   "n",
   "1인실",
   "A single room costs less than a double.",
-  2
+  1
  ],
  [
   "double room",
   "n",
   "2인실",
   "The double room has a large balcony.",
-  2
+  1
  ],
  [
   "king-size bed",
   "n",
   "킹사이즈 침대",
   "The room has a king-size bed.",
-  2
+  1
  ],
  [
   "housekeeping",
@@ -319,7 +319,7 @@
   "n",
   "미니바",
   "The minibar charges are added to the bill.",
-  3
+  2
  ],
  [
   "checkout time",
@@ -354,7 +354,7 @@
   "n",
   "조식 제공 민박",
   "We stayed at a small bed and breakfast.",
-  3
+  2
  ],
  [
   "lodging",
@@ -389,7 +389,7 @@
   "n",
   "철도 패스",
   "A rail pass lets you ride any train.",
-  3
+  2
  ],
  [
   "bus stop",
@@ -403,7 +403,7 @@
   "n",
   "기차역",
   "The railway station is a ten-minute walk away.",
-  2
+  1
  ],
  [
   "platform",
@@ -438,7 +438,7 @@
   "n",
   "도로 통제",
   "The road closure affects buses downtown.",
-  3
+  2
  ],
  [
   "detour",
@@ -452,14 +452,14 @@
   "n",
   "차량 대여",
   "Car rental prices are higher on weekends.",
-  2
+  1
  ],
  [
   "driver's license",
   "n",
   "운전면허증",
   "Bring your driver's license to pick up the car.",
-  2
+  1
  ],
  [
   "parking garage",
@@ -487,14 +487,14 @@
   "v",
   "지도로 나타내다",
   "The app maps every stop on the trip.",
-  3
+  2
  ],
  [
   "reservation desk",
   "n",
   "예약 창구",
   "Go to the reservation desk to change your seat.",
-  3
+  2
  ],
  [
   "tourist information",
@@ -508,7 +508,7 @@
   "n",
   "현지 관습",
   "Learn the local customs before visiting.",
-  3
+  2
  ],
  [
   "souvenir shop",
@@ -532,13 +532,6 @@
   2
  ],
  [
-  "itinerary planner",
-  "n",
-  "여행 일정 계획표",
-  "Use the itinerary planner app to organize your trip.",
-  3
- ],
- [
   "destination wedding",
   "n",
   "해외 웨딩",
@@ -557,7 +550,7 @@
   "n",
   "회의 참가자",
   "Each conference attendee receives a badge.",
-  3
+  2
  ],
  [
   "trip expense",
@@ -578,14 +571,7 @@
   "n",
   "탑승구",
   "The boarding gate is at the end of the hall.",
-  2
- ],
- [
-  "layover city",
-  "n",
-  "경유 도시",
-  "Our layover city has a famous market.",
-  3
+  1
  ],
  [
   "delayed",
@@ -599,7 +585,7 @@
   "adj",
   "취소된",
   "The canceled flight was rebooked for the next day.",
-  2
+  1
  ],
  [
   "overbooked",
@@ -630,13 +616,6 @@
   2
  ],
  [
-  "sightseer",
-  "n",
-  "관광객",
-  "Sightseers gathered at the viewpoint.",
-  3
- ],
- [
   "passenger",
   "n",
   "승객",
@@ -661,7 +640,7 @@
   "traveler's check",
   "n",
   "여행자 수표",
-  "Travelers' checks are rarely used now.",
+  "Traveler's checks are rarely used now.",
   3
  ],
  [
@@ -672,18 +651,11 @@
   2
  ],
  [
-  "itinerary item",
-  "n",
-  "일정 항목",
-  "Each itinerary item includes a time and place.",
-  3
- ],
- [
   "trip cancellation",
   "n",
   "여행 취소",
   "Trip cancellation insurance covers illness.",
-  3
+  2
  ],
  [
   "road trip",
@@ -704,14 +676,14 @@
   "n",
   "국립 공원",
   "The national park is famous for its waterfalls.",
-  2
+  1
  ],
  [
   "camping site",
   "n",
   "캠핑장",
   "The camping site has showers and a shop.",
-  2
+  1
  ],
  [
   "tour operator",
@@ -732,21 +704,21 @@
   "n",
   "호텔 바우처",
   "Show the hotel voucher at check-in.",
-  3
+  2
  ],
  [
   "tourist visa",
   "n",
   "관광 비자",
   "A tourist visa allows a stay of ninety days.",
-  3
+  2
  ],
  [
   "transit card",
   "n",
   "교통 카드",
   "Buy a transit card at the station.",
-  2
+  1
  ],
  [
   "on board",
@@ -754,12 +726,5 @@
   "탑승한",
   "All passengers are on board.",
   2
- ],
- [
-  "check the weather",
-  "v",
-  "날씨를 확인하다",
-  "Always check the weather before a hike.",
-  1
  ]
 ]

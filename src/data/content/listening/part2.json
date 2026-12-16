@@ -1,32 +1,422 @@
 [
- {"id":"lc2-01","part":"2","type":"Who 의문문","difficulty":1,"q":"Who is leading the training session this afternoon?","c":["In the main conference room.","Ms. Kim from the HR team.","Around two o'clock."],"a":1,"ex":"Who 질문에는 사람 이름이나 직책으로 답해야 합니다. Ms. Kim from the HR team이 정답입니다. In the main conference room은 Where, Around two o'clock은 When에 대한 답입니다."},
- {"id":"lc2-02","part":"2","type":"When 의문문","difficulty":1,"q":"When does the new branch open?","c":["Next Monday morning.","At the corner of Main Street.","It is a very large branch."],"a":0,"ex":"When 질문에는 시간 표현으로 답합니다. Next Monday morning이 정답입니다. 두 번째는 Where에 대한 답입니다."},
- {"id":"lc2-03","part":"2","type":"Where 의문문","difficulty":1,"q":"Where did you put the printer cartridges?","c":["In the supply cabinet by the copier.","Yes, I printed them yesterday.","They cost about fifty dollars."],"a":0,"ex":"Where 질문에는 장소로 답합니다. In the supply cabinet by the copier가 정답입니다. Yes는 Yes/No 질문에 맞고, 가격은 How much에 대한 답입니다."},
- {"id":"lc2-04","part":"2","type":"What 의문문","difficulty":1,"q":"What time is the staff meeting scheduled for?","c":["It is scheduled for nine thirty.","The meeting room on the third floor.","Yes, we have a staff directory."],"a":0,"ex":"What time은 시각을 묻는 질문입니다. 'It is scheduled for nine thirty'가 시간으로 답했으므로 정답입니다."},
- {"id":"lc2-05","part":"2","type":"Why 의문문","difficulty":2,"q":"Why was the shipment delayed?","c":["Because the truck broke down on the highway.","It arrived on Thursday afternoon.","A new delivery address."],"a":0,"ex":"Why 질문에는 because나 이유 표현으로 답합니다. 트럭 고장이라는 이유가 정답입니다."},
- {"id":"lc2-06","part":"2","type":"How 의문문","difficulty":2,"q":"How did the workshop go?","c":["It went really well, and everyone learned a lot.","The workshop is on the second floor.","I will go on Friday."],"a":0,"ex":"How 질문에는 상태나 평가로 답합니다. 워크숍이 잘 진행되었다는 평가가 정답입니다."},
- {"id":"lc2-07","part":"2","type":"Yes/No 의문문","difficulty":1,"q":"Did you finish the report?","c":["Yes, I sent it this morning.","The report is on the desk.","Next week, I think."],"a":0,"ex":"Yes/No 질문에는 Yes나 No로 시작하거나 그에 준하는 답을 해야 합니다. 보고서를 오늘 아침에 보냈다는 답이 정답입니다."},
- {"id":"lc2-08","part":"2","type":"Yes/No 의문문","difficulty":2,"q":"Is the new lounge open to visitors?","c":["No, only employees can use it.","Visitors are welcome on Tuesday.","The lounge has a nice view."],"a":0,"ex":"No로 답하고 직원만 사용 가능하다는 부연 설명이 질문에 맞는 답입니다. 나머지는 질문과 직접 연결되지 않습니다."},
- {"id":"lc2-09","part":"2","type":"제안·요청 (Could you...?)","difficulty":2,"q":"Could you send me the updated figures by noon?","c":["Sure, I will email them before eleven.","The figures are from last year.","No, the figures are too high."],"a": 0,"ex":"Could you ~? 요청에 긍정하며 기한을 맞추겠다고 답하는 첫 번째 보기가 자연스러운 응답입니다. 나머지는 요청에 대한 답이 아닙니다."},
- {"id":"lc2-10","part":"2","type":"제안 (Why don't we...?)","difficulty":2,"q":"Why don't we meet at the cafe to discuss the proposal?","c":["That sounds like a good idea.","The proposal has four sections.","We met there last year."],"a":0,"ex":"Why don't we ~? 제안에는 동의하거나 거절하는 응답이 맞습니다. That sounds like a good idea가 정답입니다."},
- {"id":"lc2-11","part":"2","type":"부가 의문문 (tag question)","difficulty":2,"q":"The meeting room is booked for two o'clock, isn't it?","c":["Yes, I reserved it this morning.","It is a large room with a projector.","Please use the other door."],"a":0,"ex":"부가 의문문은 Yes/No 형태로 답합니다. 오늘 아침에 예약했다는 Yes 응답이 정답입니다."},
- {"id":"lc2-12","part":"2","type":"선택 의문문 (A or B)","difficulty":2,"q":"Would you like coffee or tea?","c":["Tea, please.","Yes, I would like some.","In the kitchen."],"a":0,"ex":"A or B 선택 의문문에는 둘 중 하나로 답해야 합니다. Tea, please가 정답입니다. Yes는 선택 의문문에 맞지 않습니다."},
- {"id":"lc2-13","part":"2","type":"우회 응답 (indirect)","difficulty":3,"q":"Have you seen the new software demonstration?","c":["I was out of the office all last week.","Yes, it was in the lounge.","The demonstration is at ten."],"a":0,"ex":"우회 응답입니다. 직접 본 적이 없다는 답 대신 출장으로 자리를 비웠다는 설명이 질문에 적절합니다. 'Yes, it was in the lounge'는 질문 내용과 맞지 않는 연결입니다."},
- {"id":"lc2-14","part":"2","type":"What 의문문 (추천 요청)","difficulty":2,"q":"What do you recommend for lunch near the office?","c":["The noodle place on Elm Street is quick and good.","I recommend that you bring your lunch.","We ate lunch at noon."],"a":0,"ex":"추천을 요청하는 질문에 구체적인 장소를 제시한 첫 번째 보기가 정답입니다. 세 번째는 시제와 질문 내용이 맞지 않습니다."},
- {"id":"lc2-15","part":"2","type":"Who 의문문 (소유)","difficulty":2,"q":"Whose umbrella is this by the front door?","c":["I think it belongs to Mr. Choi.","It is raining outside.","The door is open."],"a":0,"ex":"Whose는 소유자를 묻는 질문입니다. 최 씨의 것 같다는 답이 정답입니다."},
- {"id":"lc2-16","part":"2","type":"Where 의문문 (위치)","difficulty":2,"q":"Where can I find the extra chairs?","c":["They are stored in the room behind the kitchen.","Yes, we have enough chairs for everyone.","Chairs are useful for sitting."],"a":0,"ex":"Where 질문에 장소로 답한 첫 번째 보기가 정답입니다. 두 번째는 Yes/No 응답, 세 번째는 질문과 무관합니다."},
- {"id":"lc2-17","part":"2","type":"When 의문문 (예정)","difficulty":2,"q":"When will the new software be installed?","c":["Some time next week, I think.","It was installed by the IT team.","Yes, it will be installed on all computers."],"a":0,"ex":"When 질문에 next week라는 시간 표현으로 답한 첫 번째 보기가 정답입니다. 두 번째는 과거 시제로 미래 질문과 맞지 않습니다."},
- {"id":"lc2-18","part":"2","type":"How 의문문 (수량)","difficulty":2,"q":"How many applicants did we receive for the marketing position?","c":["About forty, I believe.","The position was posted last week.","Yes, the marketing team is hiring."],"a":0,"ex":"How many은 수량을 묻는 질문입니다. About forty가 정답입니다."},
- {"id":"lc2-19","part":"2","type":"How 의문문 (방법)","difficulty":3,"q":"How do I get to the airport from here?","c":["The airport shuttle leaves from the hotel lobby every hour.","I got here by train.","The airport is very busy at this time."],"a":0,"ex":"How do I get to ~는 방법을 묻는 질문입니다. 셔틀을 이용한다는 방법 설명이 정답입니다."},
- {"id":"lc2-20","part":"2","type":"Yes/No 의문문 (부정)","difficulty":2,"q":"Haven't you finished the budget review yet?","c":["Not yet, but I should be done by tomorrow.","The budget is in the spreadsheet.","I did not know about the review."],"a":0,"ex":"부정 의문문에도 Yes/No로 답합니다. 아직 끝나지 않았다는 No 응답이 정답입니다. 두 번째는 질문 내용과 직접 관계가 적습니다."},
- {"id":"lc2-21","part":"2","type":"제안 (Let's...)","difficulty":2,"q":"Let's review the contract before we call the client.","c":["Good idea. I have a copy on my desk.","The client called yesterday.","The contract was signed in May."],"a":0,"ex":"Let's ~ 제안에는 동의하는 응답이 맞습니다. 좋은 생각이고 계약서 사본을 책상에 가지고 있다는 응답이 정답입니다."},
- {"id":"lc2-22","part":"2","type":"What 의문문 (요청)","difficulty":2,"q":"What should I bring to the interview?","c":["Your ID and a copy of your résumé.","The interview is on Thursday.","Yes, bring the interview questions."],"a":0,"ex":"What should I bring은 준비물을 묻는 질문입니다. 신분증과 이력서 사본이라는 답이 정답입니다."},
- {"id":"lc2-23","part":"2","type":"Who 의문문 (담당자)","difficulty":2,"q":"Who handles customer refunds in this department?","c":["Ms. Lopez takes care of them.","The refund policy changed last month.","Customers can get refunds online."],"a":0,"ex":"Who는 담당자 이름으로 답합니다. Ms. Lopez takes care of them이 정답입니다. 나머지는 담당자를 말하지 않습니다."},
- {"id":"lc2-24","part":"2","type":"평서문 응답 (statement)","difficulty":3,"q":"I think we're running out of paper in the copy room.","c":["I'll order more from the supply office today.","The copy room is down the hall.","Paper is recycled in the blue bin."],"a":0,"ex":"평서문에 대한 응답은 상황에 맞춘 행동이나 반응이 자연스럽습니다. 오늘 문구 사무실에 주문하겠다는 답이 정답입니다."},
- {"id":"lc2-25","part":"2","type":"Yes/No 의문문 (가능 여부)","difficulty":2,"q":"Can you attend the lunch meeting on Thursday?","c":["Sorry, I have a dentist appointment then.","The lunch menu looks good.","Thursday is the day after Wednesday."],"a":0,"ex":"Can you ~?에 대해 Sorry로 거절하고 이유를 덧붙인 응답이 정답입니다. 가능 여부에 직접 답하는 구조입니다."},
- {"id":"lc2-26","part":"2","type":"What 의문문 (상태)","difficulty":2,"q":"What's wrong with the air conditioner in room 4?","c":["It's making a loud noise.","It is in room 4 on the fourth floor.","The air conditioner was purchased last year."],"a":0,"ex":"What's wrong with는 문제 상태를 묻습니다. 큰 소리가 난다는 답이 정답입니다."},
- {"id":"lc2-27","part":"2","type":"When 의문문 (기한)","difficulty":3,"q":"When do you need the revised proposal by?","c":["Friday would be ideal, if that's possible.","The revision took two hours.","The proposal was written by the design team."],"a":0,"ex":"When ~ by? 기한을 묻는 질문에 날짜로 답하는 첫 번째 보기가 정답입니다. 두 번째와 세 번째는 과거 시제 설명으로 기한을 말하지 않습니다."},
- {"id":"lc2-28","part":"2","type":"Where 의문문 (사무용품)","difficulty":2,"q":"Where do I return the badge after the training?","c":["At the reception desk on the first floor.","The training lasted three hours.","You will receive a badge tomorrow."],"a":0,"ex":"Where는 장소로 답합니다. 1층 안내 데스크가 정답입니다."},
- {"id":"lc2-29","part":"2","type":"Why 의문문 (원인)","difficulty":3,"q":"Why is the parking lot closed today?","c":["They're repaving the surface this week.","The lot is near the main entrance.","I parked there yesterday."],"a":0,"ex":"Why 질문에 이유를 설명한 첫 번째 보기가 정답입니다. 포장 공사라는 이유로 주차장이 닫혔다는 뜻입니다."},
- {"id":"lc2-30","part":"2","type":"Who 의문문 (안내)","difficulty":2,"q":"Who should I talk to about changing my vacation dates?","c":["Your team leader or the HR office.","Vacation dates are in the summer.","I changed my plans last week."],"a":0,"ex":"Who should I talk to는 담당자를 묻는 질문입니다. 팀장이나 인사팀이라는 답이 정답입니다."}
+ {
+  "id": "lc2-01",
+  "part": "2",
+  "type": "Who 의문문",
+  "difficulty": 1,
+  "q": "Who is leading the training session this afternoon?",
+  "c": [
+   "Around two o'clock.",
+   "Ms. Kim from the HR team.",
+   "In the main conference room."
+  ],
+  "a": 1,
+  "ex": "Who 질문에는 사람 이름이나 직책으로 답해야 합니다. Ms. Kim from the HR team이 정답입니다. In the main conference room은 Where, Around two o'clock은 When에 대한 답입니다."
+ },
+ {
+  "id": "lc2-02",
+  "part": "2",
+  "type": "When 의문문",
+  "difficulty": 1,
+  "q": "When does the new branch open?",
+  "c": [
+   "It is a very large branch.",
+   "At the corner of Main Street.",
+   "Next Monday morning."
+  ],
+  "a": 2,
+  "ex": "When 질문에는 시간 표현으로 답합니다. Next Monday morning이 정답입니다. 두 번째는 Where에 대한 답입니다."
+ },
+ {
+  "id": "lc2-03",
+  "part": "2",
+  "type": "Where 의문문",
+  "difficulty": 1,
+  "q": "Where did you put the printer cartridges?",
+  "c": [
+   "Yes, I printed them yesterday.",
+   "In the supply cabinet by the copier.",
+   "They cost about fifty dollars."
+  ],
+  "a": 1,
+  "ex": "Where 질문에는 장소로 답합니다. In the supply cabinet by the copier가 정답입니다. Yes는 Yes/No 질문에 맞고, 가격은 How much에 대한 답입니다."
+ },
+ {
+  "id": "lc2-04",
+  "part": "2",
+  "type": "What 의문문",
+  "difficulty": 1,
+  "q": "What time is the staff meeting scheduled for?",
+  "c": [
+   "The meeting room on the third floor.",
+   "Yes, we have a staff directory.",
+   "It is scheduled for nine thirty."
+  ],
+  "a": 2,
+  "ex": "What time은 시각을 묻는 질문입니다. 'It is scheduled for nine thirty'가 시간으로 답했으므로 정답입니다."
+ },
+ {
+  "id": "lc2-05",
+  "part": "2",
+  "type": "Why 의문문",
+  "difficulty": 2,
+  "q": "Why was the shipment delayed?",
+  "c": [
+   "It arrived on Thursday afternoon.",
+   "A new delivery address.",
+   "Because the truck broke down on the highway."
+  ],
+  "a": 2,
+  "ex": "Why 질문에는 because나 이유 표현으로 답합니다. 트럭 고장이라는 이유가 정답입니다."
+ },
+ {
+  "id": "lc2-06",
+  "part": "2",
+  "type": "How 의문문",
+  "difficulty": 2,
+  "q": "How did the workshop go?",
+  "c": [
+   "It went really well, and everyone learned a lot.",
+   "The workshop is on the second floor.",
+   "I will go on Friday."
+  ],
+  "a": 0,
+  "ex": "How 질문에는 상태나 평가로 답합니다. 워크숍이 잘 진행되었다는 평가가 정답입니다."
+ },
+ {
+  "id": "lc2-07",
+  "part": "2",
+  "type": "Yes/No 의문문",
+  "difficulty": 1,
+  "q": "Did you finish the report?",
+  "c": [
+   "At the finance office.",
+   "Yes, I sent it this morning.",
+   "The report is on the desk."
+  ],
+  "a": 1,
+  "ex": "Yes/No 질문에는 Yes나 No로 시작하거나 그에 준하는 답을 해야 합니다. 보고서를 오늘 아침에 보냈다는 답이 정답입니다."
+ },
+ {
+  "id": "lc2-08",
+  "part": "2",
+  "type": "Yes/No 의문문",
+  "difficulty": 2,
+  "q": "Is the new lounge open to visitors?",
+  "c": [
+   "No, only employees can use it.",
+   "The cafeteria is on the second floor.",
+   "The lounge has a nice view."
+  ],
+  "a": 0,
+  "ex": "No로 답하고 직원만 사용 가능하다는 부연 설명이 질문에 맞는 답입니다. 나머지는 질문과 직접 연결되지 않습니다."
+ },
+ {
+  "id": "lc2-09",
+  "part": "2",
+  "type": "제안·요청 (Could you...?)",
+  "difficulty": 2,
+  "q": "Could you send me the updated figures by noon?",
+  "c": [
+   "The figures are from last year.",
+   "No, the figures are too high.",
+   "Sure, I will email them before eleven."
+  ],
+  "a": 2,
+  "ex": "Could you ~? 요청에 긍정하며 기한을 맞추겠다고 답하는 첫 번째 보기가 자연스러운 응답입니다. 나머지는 요청에 대한 답이 아닙니다."
+ },
+ {
+  "id": "lc2-10",
+  "part": "2",
+  "type": "제안 (Why don't we...?)",
+  "difficulty": 2,
+  "q": "Why don't we meet at the cafe to discuss the proposal?",
+  "c": [
+   "We met there last year.",
+   "That sounds like a good idea.",
+   "The proposal has four sections."
+  ],
+  "a": 1,
+  "ex": "Why don't we ~? 제안에는 동의하거나 거절하는 응답이 맞습니다. That sounds like a good idea가 정답입니다."
+ },
+ {
+  "id": "lc2-11",
+  "part": "2",
+  "type": "부가 의문문 (tag question)",
+  "difficulty": 2,
+  "q": "The meeting room is booked for two o'clock, isn't it?",
+  "c": [
+   "Please use the other door.",
+   "It is a large room with a projector.",
+   "Yes, I reserved it this morning."
+  ],
+  "a": 2,
+  "ex": "부가 의문문은 Yes/No 형태로 답합니다. 오늘 아침에 예약했다는 Yes 응답이 정답입니다."
+ },
+ {
+  "id": "lc2-12",
+  "part": "2",
+  "type": "선택 의문문 (A or B)",
+  "difficulty": 2,
+  "q": "Would you like coffee or tea?",
+  "c": [
+   "Yes, I would like some.",
+   "In the kitchen.",
+   "Tea, please."
+  ],
+  "a": 2,
+  "ex": "A or B 선택 의문문에는 둘 중 하나로 답해야 합니다. Tea, please가 정답입니다. Yes는 선택 의문문에 맞지 않습니다."
+ },
+ {
+  "id": "lc2-13",
+  "part": "2",
+  "type": "우회 응답 (indirect)",
+  "difficulty": 3,
+  "q": "Have you seen the new software demonstration?",
+  "c": [
+   "The lounge is on the second floor.",
+   "I was out of the office all last week.",
+   "It costs about two hundred dollars."
+  ],
+  "a": 1,
+  "ex": "우회 응답입니다. 직접 본 적이 있는지에 대해 \"지난주 내내 출장으로 자리를 비웠다\"고 답해 아직 못 봤음을 암시하는 첫 번째 보기가 정답입니다. 나머지는 질문과 관계없는 정보입니다."
+ },
+ {
+  "id": "lc2-14",
+  "part": "2",
+  "type": "What 의문문 (추천 요청)",
+  "difficulty": 2,
+  "q": "What do you recommend for lunch near the office?",
+  "c": [
+   "We ate lunch at noon.",
+   "The office is on Elm Street.",
+   "The noodle place on Elm Street is quick and good."
+  ],
+  "a": 2,
+  "ex": "추천을 요청하는 질문에 구체적인 장소를 제시한 첫 번째 보기가 정답입니다. 세 번째는 시제와 질문 내용이 맞지 않습니다."
+ },
+ {
+  "id": "lc2-15",
+  "part": "2",
+  "type": "Who 의문문 (소유)",
+  "difficulty": 2,
+  "q": "Whose umbrella is this by the front door?",
+  "c": [
+   "I think it belongs to Mr. Choi.",
+   "It is raining outside.",
+   "The door is open."
+  ],
+  "a": 0,
+  "ex": "Whose는 소유자를 묻는 질문입니다. 최 씨의 것 같다는 답이 정답입니다."
+ },
+ {
+  "id": "lc2-16",
+  "part": "2",
+  "type": "Where 의문문 (위치)",
+  "difficulty": 2,
+  "q": "Where can I find the extra chairs?",
+  "c": [
+   "Chairs are useful for sitting.",
+   "They are stored in the room behind the kitchen.",
+   "Yes, we have enough chairs for everyone."
+  ],
+  "a": 1,
+  "ex": "Where 질문에 장소로 답한 첫 번째 보기가 정답입니다. 두 번째는 Yes/No 응답, 세 번째는 질문과 무관합니다."
+ },
+ {
+  "id": "lc2-17",
+  "part": "2",
+  "type": "When 의문문 (예정)",
+  "difficulty": 2,
+  "q": "When will the new software be installed?",
+  "c": [
+   "Yes, it will be installed on all computers.",
+   "Some time next week, I think.",
+   "It was installed by the IT team."
+  ],
+  "a": 1,
+  "ex": "When 질문에 next week라는 시간 표현으로 답한 첫 번째 보기가 정답입니다. 두 번째는 과거 시제로 미래 질문과 맞지 않습니다."
+ },
+ {
+  "id": "lc2-18",
+  "part": "2",
+  "type": "How 의문문 (수량)",
+  "difficulty": 2,
+  "q": "How many applicants did we receive for the marketing position?",
+  "c": [
+   "About forty, I believe.",
+   "The position was posted last week.",
+   "Yes, the marketing team is hiring."
+  ],
+  "a": 0,
+  "ex": "How many은 수량을 묻는 질문입니다. About forty가 정답입니다."
+ },
+ {
+  "id": "lc2-19",
+  "part": "2",
+  "type": "How 의문문 (방법)",
+  "difficulty": 3,
+  "q": "How do I get to the airport from here?",
+  "c": [
+   "I got here by train.",
+   "The airport shuttle leaves from the hotel lobby every hour.",
+   "The airport is very busy at this time."
+  ],
+  "a": 1,
+  "ex": "How do I get to ~는 방법을 묻는 질문입니다. 셔틀을 이용한다는 방법 설명이 정답입니다."
+ },
+ {
+  "id": "lc2-20",
+  "part": "2",
+  "type": "Yes/No 의문문 (부정)",
+  "difficulty": 2,
+  "q": "Haven't you finished the budget review yet?",
+  "c": [
+   "Not yet, but I should be done by tomorrow.",
+   "The review is on the third floor.",
+   "The budget is in the spreadsheet."
+  ],
+  "a": 0,
+  "ex": "부정 의문문에도 Yes/No로 답합니다. 아직 끝나지 않았다는 No 응답이 정답입니다. 두 번째는 질문 내용과 직접 관계가 적습니다."
+ },
+ {
+  "id": "lc2-21",
+  "part": "2",
+  "type": "제안 (Let's...)",
+  "difficulty": 2,
+  "q": "Let's review the contract before we call the client.",
+  "c": [
+   "The contract was signed in May.",
+   "The client called yesterday.",
+   "Good idea. I have a copy on my desk."
+  ],
+  "a": 2,
+  "ex": "Let's ~ 제안에는 동의하는 응답이 맞습니다. 좋은 생각이고 계약서 사본을 책상에 가지고 있다는 응답이 정답입니다."
+ },
+ {
+  "id": "lc2-22",
+  "part": "2",
+  "type": "What 의문문 (요청)",
+  "difficulty": 2,
+  "q": "What should I bring to the interview?",
+  "c": [
+   "The interview is on Thursday.",
+   "Yes, bring the interview questions.",
+   "Your ID and a copy of your résumé."
+  ],
+  "a": 2,
+  "ex": "What should I bring은 준비물을 묻는 질문입니다. 신분증과 이력서 사본이라는 답이 정답입니다."
+ },
+ {
+  "id": "lc2-23",
+  "part": "2",
+  "type": "Who 의문문 (담당자)",
+  "difficulty": 2,
+  "q": "Who handles customer refunds in this department?",
+  "c": [
+   "Ms. Lopez takes care of them.",
+   "The refund policy changed last month.",
+   "Customers can get refunds online."
+  ],
+  "a": 0,
+  "ex": "Who는 담당자 이름으로 답합니다. Ms. Lopez takes care of them이 정답입니다. 나머지는 담당자를 말하지 않습니다."
+ },
+ {
+  "id": "lc2-24",
+  "part": "2",
+  "type": "평서문 응답 (statement)",
+  "difficulty": 3,
+  "q": "I think we're running out of paper in the copy room.",
+  "c": [
+   "I'll order more from the supply office today.",
+   "Paper is recycled in the blue bin.",
+   "The copy room is down the hall."
+  ],
+  "a": 0,
+  "ex": "평서문에 대한 응답은 상황에 맞춘 행동이나 반응이 자연스럽습니다. 오늘 문구 사무실에 주문하겠다는 답이 정답입니다."
+ },
+ {
+  "id": "lc2-25",
+  "part": "2",
+  "type": "Yes/No 의문문 (가능 여부)",
+  "difficulty": 2,
+  "q": "Can you attend the lunch meeting on Thursday?",
+  "c": [
+   "Sorry, I have a dentist appointment then.",
+   "The lunch menu looks good.",
+   "Thursday is the day after Wednesday."
+  ],
+  "a": 0,
+  "ex": "Can you ~?에 대해 Sorry로 거절하고 이유를 덧붙인 응답이 정답입니다. 가능 여부에 직접 답하는 구조입니다."
+ },
+ {
+  "id": "lc2-26",
+  "part": "2",
+  "type": "What 의문문 (상태)",
+  "difficulty": 2,
+  "q": "What's wrong with the air conditioner in room 4?",
+  "c": [
+   "It's making a loud noise.",
+   "It is in room 4 on the fourth floor.",
+   "The air conditioner was purchased last year."
+  ],
+  "a": 0,
+  "ex": "What's wrong with는 문제 상태를 묻습니다. 큰 소리가 난다는 답이 정답입니다."
+ },
+ {
+  "id": "lc2-27",
+  "part": "2",
+  "type": "When 의문문 (기한)",
+  "difficulty": 3,
+  "q": "When do you need the revised proposal by?",
+  "c": [
+   "The proposal was written by the design team.",
+   "The revision took two hours.",
+   "Friday would be ideal, if that's possible."
+  ],
+  "a": 2,
+  "ex": "When ~ by? 기한을 묻는 질문에 날짜로 답하는 첫 번째 보기가 정답입니다. 두 번째와 세 번째는 과거 시제 설명으로 기한을 말하지 않습니다."
+ },
+ {
+  "id": "lc2-28",
+  "part": "2",
+  "type": "Where 의문문 (사무용품)",
+  "difficulty": 2,
+  "q": "Where do I return the badge after the training?",
+  "c": [
+   "You will receive a badge tomorrow.",
+   "At the reception desk on the first floor.",
+   "The training lasted three hours."
+  ],
+  "a": 1,
+  "ex": "Where는 장소로 답합니다. 1층 안내 데스크가 정답입니다."
+ },
+ {
+  "id": "lc2-29",
+  "part": "2",
+  "type": "Why 의문문 (원인)",
+  "difficulty": 3,
+  "q": "Why is the parking lot closed today?",
+  "c": [
+   "I parked there yesterday.",
+   "They're repaving the surface this week.",
+   "The lot is near the main entrance."
+  ],
+  "a": 1,
+  "ex": "Why 질문에 이유를 설명한 첫 번째 보기가 정답입니다. 포장 공사라는 이유로 주차장이 닫혔다는 뜻입니다."
+ },
+ {
+  "id": "lc2-30",
+  "part": "2",
+  "type": "Who 의문문 (안내)",
+  "difficulty": 2,
+  "q": "Who should I talk to about changing my vacation dates?",
+  "c": [
+   "Your team leader or the HR office.",
+   "I changed my plans last week.",
+   "Vacation dates are in the summer."
+  ],
+  "a": 0,
+  "ex": "Who should I talk to는 담당자를 묻는 질문입니다. 팀장이나 인사팀이라는 답이 정답입니다."
+ }
 ]

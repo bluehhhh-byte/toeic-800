@@ -32,14 +32,14 @@
   "n",
   "소비 트렌드",
   "Consumer trends change quickly in fashion.",
-  3
+  2
  ],
  [
   "brand awareness",
   "n",
   "브랜드 인지도",
   "The campaign increased brand awareness.",
-  3
+  2
  ],
  [
   "brand loyalty",
@@ -53,7 +53,7 @@
   "n",
   "브랜드 이미지",
   "A clean design improves our brand image.",
-  3
+  2
  ],
  [
   "slogan",
@@ -88,7 +88,7 @@
   "n",
   "판촉 행사",
   "The promotional offer ends on Sunday.",
-  3
+  2
  ],
  [
   "special offer",
@@ -102,7 +102,7 @@
   "n",
   "전단지",
   "We handed out flyers at the station.",
-  1
+  2
  ],
  [
   "brochure",
@@ -130,7 +130,7 @@
   "v",
   "후원하다",
   "The company sponsors the youth soccer team.",
-  3
+  2
  ],
  [
   "sponsorship",
@@ -179,7 +179,7 @@
   "n",
   "배너 광고",
   "The banner ad appears at the top of the page.",
-  3
+  2
  ],
  [
   "pop-up",
@@ -193,7 +193,7 @@
   "n",
   "검색 엔진",
   "Our site ranks high on the search engine.",
-  2
+  1
  ],
  [
   "keyword",
@@ -207,7 +207,7 @@
   "n",
   "웹 방문량",
   "Web traffic doubled after the launch.",
-  3
+  2
  ],
  [
   "conversion rate",
@@ -228,14 +228,14 @@
   "n",
   "고객층",
   "We expanded our customer base to Asia.",
-  3
+  2
  ],
  [
   "loyal customer",
   "n",
   "충성 고객",
   "Loyal customers receive early access.",
-  2
+  1
  ],
  [
   "repeat customer",
@@ -270,7 +270,7 @@
   "n",
   "영업 발표",
   "The sales pitch focused on price.",
-  3
+  2
  ],
  [
   "sales target",
@@ -284,7 +284,7 @@
   "n",
   "영업 사원",
   "A sales representative will visit your office.",
-  2
+  1
  ],
  [
   "sales figures",
@@ -326,7 +326,7 @@
   "n",
   "포커스 그룹",
   "A focus group tested the new flavor.",
-  3
+  2
  ],
  [
   "customer feedback",
@@ -408,7 +408,7 @@
  [
   "rebrand",
   "v",
-  "브랜드를 새로 정하다",
+  "브랜드를 새롭게 바꾸다",
   "The store decided to rebrand after the merger.",
   3
  ],
@@ -424,7 +424,7 @@
   "n",
   "도매",
   "The wholesale price is lower for large orders.",
-  3
+  2
  ],
  [
   "merchandise",
@@ -473,7 +473,7 @@
   "n",
   "적립 포인트",
   "You earn reward points on every purchase.",
-  2
+  1
  ],
  [
   "gift card",
@@ -487,7 +487,7 @@
   "n",
   "베스트셀러",
   "This snack is our bestseller.",
-  2
+  1
  ],
  [
   "best-selling",
@@ -515,7 +515,7 @@
   "adj",
   "저렴한",
   "We offer budget-friendly options for families.",
-  3
+  2
  ],
  [
   "exclusive",
@@ -550,7 +550,7 @@
   "n",
   "확장",
   "The expansion into new markets is planned for next year.",
-  3
+  2
  ],
  [
   "penetrate",
@@ -585,7 +585,7 @@
   "v",
   "설득하다",
   "The ad persuades buyers to try the product.",
-  3
+  2
  ],
  [
   "convince",
@@ -599,20 +599,13 @@
   "v",
   "호소력이 있다",
   "The design appeals to older customers.",
-  3
+  2
  ],
  [
   "engage",
   "v",
   "관심을 끌다",
   "Interactive ads engage viewers.",
-  3
- ],
- [
-  "launch campaign",
-  "n",
-  "출시 캠페인",
-  "The launch campaign runs for six weeks.",
   3
  ],
  [
@@ -655,27 +648,20 @@
   "n",
   "인터뷰 요청",
   "A magazine sent an interview request.",
-  3
+  2
  ],
  [
   "public relations",
   "n",
   "홍보 업무",
   "The public relations team handles media questions.",
-  3
+  2
  ],
  [
   "crisis management",
   "n",
   "위기 관리",
   "Crisis management is important for brands.",
-  3
- ],
- [
-  "campaign budget",
-  "n",
-  "캠페인 예산",
-  "The campaign budget was approved on Monday.",
   3
  ],
  [
@@ -704,21 +690,21 @@
   "n",
   "사후 서비스",
   "After-sales service includes free repairs.",
-  3
+  2
  ],
  [
   "sales promotion",
   "n",
   "판매 촉진",
   "Sales promotion boosted revenue this month.",
-  3
+  2
  ],
  [
   "discount coupon",
   "n",
   "할인 쿠폰",
   "Use the discount coupon at checkout.",
-  2
+  1
  ],
  [
   "flash sale",
@@ -746,7 +732,7 @@
   "n",
   "가격 경쟁",
   "A price war hurt profits across the industry.",
-  3
+  2
  ],
  [
   "brand extension",
@@ -788,7 +774,7 @@
   "adj",
   "표적화된",
   "The ad is a targeted message for students.",
-  3
+  2
  ],
  [
   "impulse buying",
@@ -802,14 +788,14 @@
   "n",
   "소비자 행동",
   "Consumer behavior changes with income.",
-  3
+  2
  ],
  [
   "buying power",
   "n",
   "구매력",
   "Buying power fell during the recession.",
-  3
+  2
  ],
  [
   "price sensitivity",
@@ -830,7 +816,7 @@
   "n",
   "판매 채널",
   "Online is our fastest-growing sales channel.",
-  3
+  2
  ],
  [
   "distribution channel",
@@ -844,7 +830,7 @@
   "n",
   "매출 예측",
   "The sales forecast was revised after the holiday.",
-  3
+  2
  ],
  [
   "market leader",
@@ -931,13 +917,6 @@
   1
  ],
  [
-  "campaign slogan",
-  "n",
-  "캠페인 문구",
-  "The campaign slogan appears on posters.",
-  3
- ],
- [
   "promo code",
   "n",
   "할인 코드",
@@ -963,14 +942,14 @@
   "n",
   "이메일 캠페인",
   "The email campaign reached five thousand readers.",
-  3
+  2
  ],
  [
   "direct mail",
   "n",
   "우편 광고",
   "Direct mail still works for local shops.",
-  3
+  2
  ],
  [
   "free sample",
@@ -984,7 +963,7 @@
   "n",
   "무역 박람회",
   "We will exhibit at the trade show in Berlin.",
-  3
+  2
  ],
  [
   "exhibition",
@@ -1005,7 +984,7 @@
   "n",
   "브랜드 홍보대사",
   "The brand ambassador appears in the video.",
-  3
+  2
  ],
  [
   "market intelligence",
@@ -1019,13 +998,69 @@
   "n",
   "영업 주기",
   "Our sales cycle takes about three months.",
-  3
+  2
  ],
  [
   "pricing strategy",
   "n",
   "가격 전략",
   "The pricing strategy focuses on bundles.",
+  2
+ ],
+ [
+  "membership",
+  "n",
+  "회원 자격",
+  "Your gym membership expires next month.",
+  2
+ ],
+ [
+  "subscription",
+  "n",
+  "구독",
+  "I canceled my magazine subscription.",
   3
+ ],
+ [
+  "warranty",
+  "n",
+  "품질 보증",
+  "The laptop has a two-year warranty.",
+  3
+ ],
+ [
+  "brand",
+  "n",
+  "브랜드",
+  "Our brand is known for high quality.",
+  1
+ ],
+ [
+  "campaign",
+  "n",
+  "캠페인, 운동",
+  "The advertising campaign starts next month.",
+  2
+ ],
+ [
+  "advertise",
+  "v",
+  "광고하다",
+  "We advertise our products on social media.",
+  2
+ ],
+ [
+  "advertisement",
+  "n",
+  "광고",
+  "The advertisement appeared in the newspaper.",
+  2
+ ],
+ [
+  "launch",
+  "v",
+  "출시하다, 시작하다",
+  "The company will launch a new phone in June.",
+  2
  ]
 ]

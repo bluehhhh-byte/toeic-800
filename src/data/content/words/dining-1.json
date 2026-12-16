@@ -4,34 +4,13 @@
   "n",
   "식료품",
   "We buy our groceries at the market on Sundays.",
-  2
+  1
  ],
  [
   "cashier",
   "n",
   "계산원",
   "The cashier gave me the wrong change.",
-  2
- ],
- [
-  "membership",
-  "n",
-  "회원 자격",
-  "Your gym membership expires next month.",
-  3
- ],
- [
-  "subscription",
-  "n",
-  "구독",
-  "I canceled my magazine subscription.",
-  3
- ],
- [
-  "warranty",
-  "n",
-  "품질 보증",
-  "The laptop has a two-year warranty.",
   2
  ]
 ]

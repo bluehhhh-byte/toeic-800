@@ -1,436 +1,436 @@
 [
-  {
-    "id": "p7-01",
-    "setType": "single",
-    "title": "Notice about a building closure",
-    "docs": [
-      {
-        "kind": "notice",
-        "title": "Notice to Tenants",
-        "body": "The Harbor Street parking garage will be closed from Monday, March 9, through Friday, March 13, so that engineers can inspect the support beams. During this time, tenants may park in the lot across from the post office. Spaces in that lot are limited, so we encourage carpooling or public transportation. The garage will reopen on Monday, March 16. We apologize for the inconvenience and thank you for your patience. — Harbor Street Property Office"
-      }
+ {
+  "id": "p7-01",
+  "setType": "single",
+  "title": "Notice about a building closure",
+  "docs": [
+   {
+    "kind": "notice",
+    "title": "Notice to Tenants",
+    "body": "The Harbor Street parking garage will be closed from Monday, March 9, through Friday, March 13, so that engineers can inspect the support beams. During this time, tenants may park in the lot across from the post office. Spaces in that lot are limited, so we encourage carpooling or public transportation. The garage will reopen on Monday, March 16. We apologize for the inconvenience and thank you for your patience. — Harbor Street Property Office"
+   }
+  ],
+  "questions": [
+   {
+    "id": "p7-01-1",
+    "type": "주제·목적",
+    "difficulty": 1,
+    "q": "What is the purpose of the notice?",
+    "c": [
+     "To request a rent increase",
+     "To advertise a new parking garage",
+     "To invite tenants to a meeting",
+     "To announce a temporary parking change"
     ],
-    "questions": [
-      {
-        "id": "p7-01-1",
-        "type": "주제·목적",
-        "difficulty": 1,
-        "q": "What is the purpose of the notice?",
-        "c": [
-          "To announce a temporary parking change",
-          "To request a rent increase",
-          "To invite tenants to a meeting",
-          "To advertise a new parking garage"
-        ],
-        "a": 0,
-        "ex": "공지의 핵심은 주차장이 임시로 폐쇄되어 대체 주차 장소를 안내하는 것입니다. 따라서 임시 주차 변경 안내가 정답입니다."
-      },
-      {
-        "id": "p7-01-2",
-        "type": "세부 정보",
-        "difficulty": 1,
-        "q": "Why is the parking garage closed?",
-        "c": [
-          "Engineers need to inspect it",
-          "It is being painted",
-          "A new elevator is being installed",
-          "There was a flood"
-        ],
-        "a": 0,
-        "ex": "지문에서 엔지니어가 지지 기둥을 점검하기 위해 폐쇄한다고 했습니다(so that engineers can inspect the support beams)."
-      }
-    ]
-  },
-  {
-    "id": "p7-02",
-    "setType": "single",
-    "title": "Email about a conference registration",
-    "docs": [
-      {
-        "kind": "email",
-        "title": "Registration Confirmation",
-        "body": "From: Jessica Wong\nTo: Daniel Ortiz\nSubject: Your registration for the Global Supply Summit\n\nDear Mr. Ortiz,\n\nThank you for registering for the Global Supply Summit, which will take place at the Crown Hotel from October 4 to 6. Your registration includes access to all keynote sessions and the Thursday networking dinner. If you would like to attend the Friday workshop on inventory software, please let us know by September 20, as places are limited to thirty participants.\n\nName badges can be collected at the registration desk on the first day. Please bring a copy of this email for verification.\n\nRegards,\nJessica Wong, Events Coordinator"
-      }
+    "a": 3,
+    "ex": "공지의 핵심은 주차장이 임시로 폐쇄되어 대체 주차 장소를 안내하는 것입니다. 따라서 임시 주차 변경 안내가 정답입니다."
+   },
+   {
+    "id": "p7-01-2",
+    "type": "세부 정보",
+    "difficulty": 1,
+    "q": "Why is the parking garage closed?",
+    "c": [
+     "A new elevator is being installed",
+     "It is being painted",
+     "There was a flood",
+     "Engineers need to inspect it"
     ],
-    "questions": [
-      {
-        "id": "p7-02-1",
-        "type": "세부 정보",
-        "difficulty": 1,
-        "q": "What is included in Mr. Ortiz's registration?",
-        "c": [
-          "Access to keynote sessions and a networking dinner",
-          "Hotel accommodation for three nights",
-          "A round-trip airport shuttle",
-          "Priority seating at the Friday workshop"
-        ],
-        "a": 0,
-        "ex": "지문은 기조 연설 세션 접근권과 목요일 네트워킹 저녁 식사가 등록에 포함된다고 말합니다."
-      },
-      {
-        "id": "p7-02-2",
-        "type": "세부 정보",
-        "difficulty": 2,
-        "q": "What must Mr. Ortiz do to attend the workshop?",
-        "c": [
-          "Notify the coordinator by September 20",
-          "Pay an additional fee at the hotel",
-          "Register on the summit website",
-          "Bring a signed letter from his manager"
-        ],
-        "a": 0,
-        "ex": "워크숍 참여 의사를 9월 20일까지 알려야 한다고 명시되어 있습니다."
-      },
-      {
-        "id": "p7-02-3",
-        "type": "추론",
-        "difficulty": 3,
-        "q": "What is most likely true about the Friday workshop?",
-        "c": [
-          "It has a limited number of seats.",
-          "It is open to the public.",
-          "It will be held at a different hotel.",
-          "It is cancelled if fewer than ten people sign up."
-        ],
-        "a": 0,
-        "ex": "지문에서 참가 인원이 30명으로 제한된다고 했으므로 좌석이 한정되어 있다는 추론이 가장 적절합니다."
-      }
-    ]
-  },
-  {
-    "id": "p7-03",
-    "setType": "single",
-    "title": "Advertisement for an office furniture sale",
-    "docs": [
-      {
-        "kind": "advertisement",
-        "title": "Annual Clearance Sale",
-        "body": "Make room for the new year at Kessler Office Furniture! For one weekend only, all floor models of desks, chairs, and filing cabinets are reduced by up to forty percent. Stock is limited, and items sell out quickly, so we recommend arriving early. Free delivery is available within the city for orders over three hundred dollars. Customers who purchase before noon on Saturday will also receive a complimentary set of desk organizers. The sale runs from January 18 to January 19 at our Central Avenue showroom."
-      }
+    "a": 3,
+    "ex": "지문에서 엔지니어가 지지 기둥을 점검하기 위해 폐쇄한다고 했습니다(so that engineers can inspect the support beams)."
+   }
+  ]
+ },
+ {
+  "id": "p7-02",
+  "setType": "single",
+  "title": "Email about a conference registration",
+  "docs": [
+   {
+    "kind": "email",
+    "title": "Registration Confirmation",
+    "body": "From: Jessica Wong\nTo: Daniel Ortiz\nSubject: Your registration for the Global Supply Summit\n\nDear Mr. Ortiz,\n\nThank you for registering for the Global Supply Summit, which will take place at the Crown Hotel from October 4 to 6. Your registration includes access to all keynote sessions and the Thursday networking dinner. If you would like to attend the Friday workshop on inventory software, please let us know by September 20, as places are limited to thirty participants.\n\nName badges can be collected at the registration desk on the first day. Please bring a copy of this email for verification.\n\nRegards,\nJessica Wong, Events Coordinator"
+   }
+  ],
+  "questions": [
+   {
+    "id": "p7-02-1",
+    "type": "세부 정보",
+    "difficulty": 1,
+    "q": "What is included in Mr. Ortiz's registration?",
+    "c": [
+     "Hotel accommodation for three nights",
+     "Access to keynote sessions and a networking dinner",
+     "A round-trip airport shuttle",
+     "Priority seating at the Friday workshop"
     ],
-    "questions": [
-      {
-        "id": "p7-03-1",
-        "type": "세부 정보",
-        "difficulty": 1,
-        "q": "What is being sold at the discount?",
-        "c": [
-          "Floor models of office furniture",
-          "Brand-new computers",
-          "Warehouse equipment",
-          "Kitchen appliances"
-        ],
-        "a": 0,
-        "ex": "광고는 데스크, 의자, 서류함 등 매장의 전시용 가구(floor models)를 할인한다고 말합니다."
-      },
-      {
-        "id": "p7-03-2",
-        "type": "세부 정보",
-        "difficulty": 2,
-        "q": "How can a customer get free delivery?",
-        "c": [
-          "By spending more than three hundred dollars",
-          "By buying before noon on Saturday",
-          "By visiting the showroom on Sunday",
-          "By joining the store's membership program"
-        ],
-        "a": 0,
-        "ex": "300달러 이상 주문 시 도시 내 무료 배송이 된다고 명시되어 있습니다. 토요일 정오 전 구매 혜택은 정리함에 대한 것입니다."
-      },
-      {
-        "id": "p7-03-3",
-        "type": "의도 파악",
-        "difficulty": 2,
-        "q": "Why does the advertisement say, \"Items sell out quickly\"?",
-        "c": [
-          "To encourage customers to shop early",
-          "To explain why the sale was canceled",
-          "To warn that prices will rise",
-          "To complain about delivery delays"
-        ],
-        "a": 0,
-        "ex": "재고가 제한적이고 빨리 팔린다는 문장은 고객에게 일찍 방문하도록 권하려는 의도입니다. 'we recommend arriving early'와 연결됩니다."
-      }
-    ]
-  },
-  {
-    "id": "p7-04",
-    "setType": "single",
-    "title": "Notice about a company picnic",
-    "docs": [
-      {
-        "kind": "notice",
-        "title": "Annual Staff Picnic",
-        "body": "The annual staff picnic will be held at Willow Creek Park on Saturday, June 14, from 11:00 a.m. to 4:00 p.m. Food and drinks will be provided, and children are welcome. Employees who wish to bring guests should submit the guest list to the administration office by June 7. Because the park has limited parking, we encourage staff to share rides. In case of rain, the picnic will be moved to the community hall next to the park, and an announcement will be made on the company intranet by 8:00 a.m. that day."
-      }
+    "a": 1,
+    "ex": "지문은 기조 연설 세션 접근권과 목요일 네트워킹 저녁 식사가 등록에 포함된다고 말합니다."
+   },
+   {
+    "id": "p7-02-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What must Mr. Ortiz do to attend the workshop?",
+    "c": [
+     "Bring a signed letter from his manager",
+     "Register on the summit website",
+     "Notify the coordinator by September 20",
+     "Pay an additional fee at the hotel"
     ],
-    "questions": [
-      {
-        "id": "p7-04-1",
-        "type": "세부 정보",
-        "difficulty": 1,
-        "q": "According to the notice, what should employees do to bring guests?",
-        "c": [
-          "Send a guest list to the administration office",
-          "Pay a separate entrance fee",
-          "Register at the park entrance",
-          "Ask the manager for permission in person"
-        ],
-        "a": 0,
-        "ex": "지문은 게스트 목록을 6월 7일까지 행정실에 제출하라고 말합니다."
-      },
-      {
-        "id": "p7-04-2",
-        "type": "세부 정보",
-        "difficulty": 3,
-        "q": "In case of rain, where will the picnic be held?",
-        "c": [
-          "At the community hall next to the park",
-          "At the company headquarters",
-          "At Willow Creek Park's lake shelter",
-          "It will be cancelled entirely"
-        ],
-        "a": 0,
-        "ex": "비가 오면 공원 옆 커뮤니티 홀로 옮긴다고 명시되어 있습니다. 취소된다는 내용은 없습니다."
-      },
-      {
-        "id": "p7-04-3",
-        "type": "NOT 문제",
-        "difficulty": 2,
-        "q": "What is NOT mentioned about the picnic?",
-        "c": [
-          "Food and drinks will be provided.",
-          "Children are welcome.",
-          "Parking space at the park is limited.",
-          "Employees must pay a fee."
-        ],
-        "a": 3,
-        "ex": "NOT 문제: 음식 제공, 아이 동반 허용, 주차 제한은 언급되지만 직원이 비용을 내야 한다는 내용은 없습니다."
-      }
-    ]
-  },
-  {
-    "id": "p7-05",
-    "setType": "single",
-    "title": "Chat conversation about a delayed shipment",
-    "docs": [
-      {
-        "kind": "chat",
-        "title": "Chat between colleagues",
-        "body": "Priya Shah (9:12 a.m.): Hi Tom, have you heard anything about the shipment for the Lee account?\nTom Becker (9:14 a.m.): Yes, the carrier called. The truck broke down outside Daejeon.\nPriya Shah (9:15 a.m.): Oh no. Will it still arrive by Thursday?\nTom Becker (9:17 a.m.): They think it will be a day late. I can ask them to send the tracking details.\nPriya Shah (9:18 a.m.): Please do. The client needs to know before their meeting on Wednesday afternoon.\nTom Becker (9:20 a.m.): Will do. I'll send the update to the client myself so you don't have to.\nPriya Shah (9:21 a.m.): Thanks, Tom. That would be a big help."
-      }
+    "a": 2,
+    "ex": "워크숍 참여 의사를 9월 20일까지 알려야 한다고 명시되어 있습니다."
+   },
+   {
+    "id": "p7-02-3",
+    "type": "추론",
+    "difficulty": 2,
+    "q": "What is most likely true about the Friday workshop?",
+    "c": [
+     "It has a limited number of seats.",
+     "It will be held at a different hotel.",
+     "It is open to the public.",
+     "It is cancelled if fewer than ten people sign up."
     ],
-    "questions": [
-      {
-        "id": "p7-05-1",
-        "type": "세부 정보",
-        "difficulty": 1,
-        "q": "What caused the shipment delay?",
-        "c": [
-          "A truck broke down",
-          "A customs inspection",
-          "A warehouse fire",
-          "A mistake in the order"
-        ],
-        "a": 0,
-        "ex": "Tom이 트럭이 대전 근처에서 고장 났다고 말합니다(The truck broke down outside Daejeon)."
-      },
-      {
-        "id": "p7-05-2",
-        "type": "추론",
-        "difficulty": 2,
-        "q": "What does Priya most likely want Tom to do?",
-        "c": [
-          "Send the tracking details to the client",
-          "Cancel the Wednesday meeting",
-          "Call the carrier to complain",
-          "Prepare a new shipment"
-        ],
-        "a": 0,
-        "ex": "Priya는 고객이 미팅 전에 알아야 한다고 말하고, Tom은 추적 정보를 요청하겠다고 답합니다. 따라서 고객에게 정보를 전달하는 것이 핵심입니다."
-      },
-      {
-        "id": "p7-05-3",
-        "type": "의도 파악",
-        "difficulty": 2,
-        "q": "At 9:20 a.m., what does Tom mean when he says, \"I'll send the update to the client myself\"?",
-        "c": [
-          "He will take responsibility for informing the client.",
-          "He is refusing to help Priya.",
-          "He does not know how to contact the client.",
-          "He wants Priya to write the email."
-        ],
-        "a": 0,
-        "ex": "Tom이 직접 고객에게 알리겠다고 말한 것은 그 업무를 떠맡겠다는 뜻입니다. Priya가 '도움이 될 것'이라고 감사한 맥락과 일치합니다."
-      }
-    ]
-  },
-  {
-    "id": "p7-06",
-    "setType": "single",
-    "title": "Review of a restaurant",
-    "docs": [
-      {
-        "kind": "review",
-        "title": "Customer review",
-        "body": "Posted by Hannah K. on the Bluebird Bistro website\n\nI visited Bluebird Bistro for a team lunch last Thursday, and overall it was a pleasant experience. The restaurant is quiet enough for conversation, and the staff were friendly and attentive. The grilled salmon was excellent, although the portion was smaller than I expected for the price. The dessert menu has a good variety, but the coffee was lukewarm when it arrived. I would recommend reserving a table in advance, since the restaurant filled up quickly after 12:30. Parking is limited, so taking a taxi may be more convenient."
-      }
+    "a": 0,
+    "ex": "지문에서 참가 인원이 30명으로 제한된다고 했으므로 좌석이 한정되어 있다는 추론이 가장 적절합니다."
+   }
+  ]
+ },
+ {
+  "id": "p7-03",
+  "setType": "single",
+  "title": "Advertisement for an office furniture sale",
+  "docs": [
+   {
+    "kind": "advertisement",
+    "title": "Annual Clearance Sale",
+    "body": "Make room for the new year at Kessler Office Furniture! For one weekend only, all floor models of desks, chairs, and filing cabinets are reduced by up to forty percent. Stock is limited, and items sell out quickly, so we recommend arriving early. Free delivery is available within the city for orders over three hundred dollars. Customers who purchase before noon on Saturday will also receive a complimentary set of desk organizers. The sale runs from January 18 to January 19 at our Central Avenue showroom."
+   }
+  ],
+  "questions": [
+   {
+    "id": "p7-03-1",
+    "type": "세부 정보",
+    "difficulty": 1,
+    "q": "What is being sold at the discount?",
+    "c": [
+     "Brand-new computers",
+     "Kitchen appliances",
+     "Warehouse equipment",
+     "Floor models of office furniture"
     ],
-    "questions": [
-      {
-        "id": "p7-06-1",
-        "type": "주제·목적",
-        "difficulty": 1,
-        "q": "What is the main purpose of the review?",
-        "c": [
-          "To describe a dining experience",
-          "To announce a new restaurant opening",
-          "To compare prices with other restaurants",
-          "To request a refund"
-        ],
-        "a": 0,
-        "ex": "후기 전체가 식당 방문 경험을 평가하고 있으므로 정답은 식사 경험 묘사입니다."
-      },
-      {
-        "id": "p7-06-2",
-        "type": "세부 정보",
-        "difficulty": 2,
-        "q": "What complaint does Hannah make about the food?",
-        "c": [
-          "The portion was small for the price",
-          "The salmon was undercooked",
-          "The desserts were too sweet",
-          "The menu had no vegetarian options"
-        ],
-        "a": 0,
-        "ex": "연어 요리는 훌륭했지만 가격에 비해 양이 작았다고 말합니다(the portion was smaller than I expected for the price)."
-      },
-      {
-        "id": "p7-06-3",
-        "type": "추론",
-        "difficulty": 3,
-        "q": "What can be inferred about Bluebird Bistro?",
-        "c": [
-          "It is popular at lunchtime.",
-          "It has its own parking lot for customers.",
-          "It closes early on Thursdays.",
-          "It only accepts reservations by phone."
-        ],
-        "a": 0,
-        "ex": "12시 30분 이후 식당이 빨리 찬다고 했으므로 점심 시간에 인기가 있다고 추론할 수 있습니다. 주차는 제한적이라고 했으므로 전용 주차장이 있다는 추론은 틀립니다."
-      }
-    ]
-  },
-  {
-    "id": "p7-07",
-    "setType": "single",
-    "title": "Article about a software launch",
-    "docs": [
-      {
-        "kind": "article",
-        "title": "Tech Weekly",
-        "body": "Nexa Labs has released version 3.0 of its project management application, which the company describes as its most significant update since launch. The new version includes a redesigned dashboard, automatic deadline reminders, and a feature that allows teams to share files directly from cloud storage services. Early testers praised the faster loading times, although some reported occasional problems syncing data on older mobile devices. Nexa Labs says a fix will be available within two weeks. The update is free for existing subscribers, while new users can choose a monthly plan starting at twelve dollars."
-      }
+    "a": 3,
+    "ex": "광고는 데스크, 의자, 서류함 등 매장의 전시용 가구(floor models)를 할인한다고 말합니다."
+   },
+   {
+    "id": "p7-03-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "How can a customer get free delivery?",
+    "c": [
+     "By buying before noon on Saturday",
+     "By spending more than three hundred dollars",
+     "By visiting the showroom on Sunday",
+     "By joining the store's membership program"
     ],
-    "questions": [
-      {
-        "id": "p7-07-1",
-        "type": "NOT 문제",
-        "difficulty": 2,
-        "q": "Which feature is NOT mentioned as part of the new version?",
-        "c": [
-          "A redesigned dashboard",
-          "Automatic deadline reminders",
-          "Direct file sharing from cloud services",
-          "Offline editing mode"
-        ],
-        "a": 3,
-        "ex": "NOT 문제: 대시보드 재설계, 마감 알림, 클라우드 파일 공유는 지문에 나옵니다. 오프라인 편집 기능은 언급되지 않았습니다."
-      },
-      {
-        "id": "p7-07-2",
-        "type": "세부 정보",
-        "difficulty": 2,
-        "q": "What problem have some testers reported?",
-        "c": [
-          "Data syncing problems on older phones",
-          "Slow loading on desktop computers",
-          "Difficulty signing up for accounts",
-          "Confusing pricing information"
-        ],
-        "a": 0,
-        "ex": "일부 테스터는 오래된 모바일 기기에서 데이터 동기화 문제가 있었다고 보고했습니다."
-      },
-      {
-        "id": "p7-07-3",
-        "type": "세부 정보",
-        "difficulty": 1,
-        "q": "Who will receive the update at no cost?",
-        "c": [
-          "Current subscribers",
-          "New users only",
-          "Testers who reported bugs",
-          "Customers with a business plan"
-        ],
-        "a": 0,
-        "ex": "업데이트는 기존 구독자에게 무료라고 명시되어 있습니다. 신규 사용자는 월 요금제를 선택해야 합니다."
-      }
-    ]
-  },
-  {
-    "id": "p7-08",
-    "setType": "single",
-    "title": "Notice about a library membership",
-    "docs": [
-      {
-        "kind": "notice",
-        "title": "Library Card Renewal",
-        "body": "All library cards must be renewed every two years to keep account information up to date. Renewal is free for residents and can be completed at any branch or online through the library's website. Please bring a current photo identification and proof of address. Cards that have expired will still allow access to the public computers, but patrons will not be able to borrow materials until they renew. Patrons who renew before their card expires will receive a reminder that the new card is ready for pickup within seven days."
-      }
+    "a": 1,
+    "ex": "300달러 이상 주문 시 도시 내 무료 배송이 된다고 명시되어 있습니다. 토요일 정오 전 구매 혜택은 정리함에 대한 것입니다."
+   },
+   {
+    "id": "p7-03-3",
+    "type": "의도 파악",
+    "difficulty": 2,
+    "q": "Why does the advertisement say, \"Items sell out quickly\"?",
+    "c": [
+     "To complain about delivery delays",
+     "To warn that prices will rise",
+     "To encourage customers to shop early",
+     "To explain why the sale was canceled"
     ],
-    "questions": [
-      {
-        "id": "p7-08-1",
-        "type": "세부 정보",
-        "difficulty": 1,
-        "q": "What must a patron bring to renew a card at a branch?",
-        "c": [
-          "A photo ID and proof of address",
-          "A library membership receipt",
-          "A letter from an employer",
-          "Two recent photographs"
-        ],
-        "a": 0,
-        "ex": "지문은 최신 사진 신분증과 주소 증명서를 가져오라고 말합니다."
-      },
-      {
-        "id": "p7-08-2",
-        "type": "추론",
-        "difficulty": 2,
-        "q": "What can be inferred about patrons with expired cards?",
-        "c": [
-          "They can still use the public computers.",
-          "They must pay a fine to renew.",
-          "They cannot enter the library building.",
-          "They will lose their accounts permanently."
-        ],
-        "a": 0,
-        "ex": "지문은 만료된 카드로도 공용 컴퓨터는 사용할 수 있다고 말합니다. 대출만 제한됩니다."
-      },
-      {
-        "id": "p7-08-3",
-        "type": "세부 정보",
-        "difficulty": 3,
-        "q": "What will happen to patrons who renew before their card expires?",
-        "c": [
-          "They will be reminded when the new card is ready.",
-          "Their renewal fee will be waived.",
-          "They will receive a free bookmark.",
-          "They can borrow ten extra books."
-        ],
-        "a": 0,
-        "ex": "조기 갱신자는 새 카드가 준비되면 알림을 받는다고 나옵니다. 나머지 혜택은 지문에 없습니다."
-      }
-    ]
-  }
+    "a": 2,
+    "ex": "재고가 제한적이고 빨리 팔린다는 문장은 고객에게 일찍 방문하도록 권하려는 의도입니다. 'we recommend arriving early'와 연결됩니다."
+   }
+  ]
+ },
+ {
+  "id": "p7-04",
+  "setType": "single",
+  "title": "Notice about a company picnic",
+  "docs": [
+   {
+    "kind": "notice",
+    "title": "Annual Staff Picnic",
+    "body": "The annual staff picnic will be held at Willow Creek Park on Saturday, June 14, from 11:00 a.m. to 4:00 p.m. Food and drinks will be provided, and children are welcome. Employees who wish to bring guests should submit the guest list to the administration office by June 7. Because the park has limited parking, we encourage staff to share rides. In case of rain, the picnic will be moved to the community hall next to the park, and an announcement will be made on the company intranet by 8:00 a.m. that day."
+   }
+  ],
+  "questions": [
+   {
+    "id": "p7-04-1",
+    "type": "세부 정보",
+    "difficulty": 1,
+    "q": "According to the notice, what should employees do to bring guests?",
+    "c": [
+     "Pay a separate entrance fee",
+     "Register at the park entrance",
+     "Send a guest list to the administration office",
+     "Ask the manager for permission in person"
+    ],
+    "a": 2,
+    "ex": "지문은 게스트 목록을 6월 7일까지 행정실에 제출하라고 말합니다."
+   },
+   {
+    "id": "p7-04-2",
+    "type": "세부 정보",
+    "difficulty": 1,
+    "q": "In case of rain, where will the picnic be held?",
+    "c": [
+     "It will be cancelled entirely",
+     "At Willow Creek Park's lake shelter",
+     "At the company headquarters",
+     "At the community hall next to the park"
+    ],
+    "a": 3,
+    "ex": "비가 오면 공원 옆 커뮤니티 홀로 옮긴다고 명시되어 있습니다. 취소된다는 내용은 없습니다."
+   },
+   {
+    "id": "p7-04-3",
+    "type": "NOT 문제",
+    "difficulty": 2,
+    "q": "What is NOT mentioned about the picnic?",
+    "c": [
+     "Employees must pay a fee.",
+     "Parking space at the park is limited.",
+     "Children are welcome.",
+     "Food and drinks will be provided."
+    ],
+    "a": 0,
+    "ex": "NOT 문제: 음식 제공, 아이 동반 허용, 주차 제한은 언급되지만 직원이 비용을 내야 한다는 내용은 없습니다."
+   }
+  ]
+ },
+ {
+  "id": "p7-05",
+  "setType": "single",
+  "title": "Chat conversation about a delayed shipment",
+  "docs": [
+   {
+    "kind": "chat",
+    "title": "Chat between colleagues",
+    "body": "Priya Shah (9:12 a.m.): Hi Tom, have you heard anything about the shipment for the Lee account?\nTom Becker (9:14 a.m.): Yes, the carrier called. The truck broke down outside Daejeon.\nPriya Shah (9:15 a.m.): Oh no. Will it still arrive by Thursday?\nTom Becker (9:17 a.m.): They think it will be a day late. I can ask them to send the tracking details.\nPriya Shah (9:18 a.m.): Please do. The client needs to know before their meeting on Wednesday afternoon.\nTom Becker (9:20 a.m.): Will do. I'll send the update to the client myself so you don't have to.\nPriya Shah (9:21 a.m.): Thanks, Tom. That would be a big help."
+   }
+  ],
+  "questions": [
+   {
+    "id": "p7-05-1",
+    "type": "세부 정보",
+    "difficulty": 1,
+    "q": "What caused the shipment delay?",
+    "c": [
+     "A customs inspection",
+     "A warehouse fire",
+     "A truck broke down",
+     "A mistake in the order"
+    ],
+    "a": 2,
+    "ex": "Tom이 트럭이 대전 근처에서 고장 났다고 말합니다(The truck broke down outside Daejeon)."
+   },
+   {
+    "id": "p7-05-2",
+    "type": "추론",
+    "difficulty": 2,
+    "q": "What does Priya most likely want Tom to do?",
+    "c": [
+     "Ask the carrier for the shipment's tracking details",
+     "Cancel the Wednesday meeting",
+     "Call the carrier to complain",
+     "Prepare a new shipment"
+    ],
+    "a": 0,
+    "ex": "Priya는 고객이 수요일 미팅 전에 상황을 알아야 한다고 말하고, Tom이 제안한 추적 정보 요청에 \"Please do\"라고 답합니다. 따라서 운송사에 추적 정보를 요청해 달라는 것이 핵심입니다."
+   },
+   {
+    "id": "p7-05-3",
+    "type": "의도 파악",
+    "difficulty": 2,
+    "q": "At 9:20 a.m., what does Tom mean when he says, \"I'll send the update to the client myself\"?",
+    "c": [
+     "He is refusing to help Priya.",
+     "He does not know how to contact the client.",
+     "He will take responsibility for informing the client.",
+     "He wants Priya to write the email."
+    ],
+    "a": 2,
+    "ex": "Tom이 직접 고객에게 알리겠다고 말한 것은 그 업무를 떠맡겠다는 뜻입니다. Priya가 '도움이 될 것'이라고 감사한 맥락과 일치합니다."
+   }
+  ]
+ },
+ {
+  "id": "p7-06",
+  "setType": "single",
+  "title": "Review of a restaurant",
+  "docs": [
+   {
+    "kind": "review",
+    "title": "Customer review",
+    "body": "Posted by Hannah K. on the Bluebird Bistro website\n\nI visited Bluebird Bistro for a team lunch last Thursday, and overall it was a pleasant experience. The restaurant is quiet enough for conversation, and the staff were friendly and attentive. The grilled salmon was excellent, although the portion was smaller than I expected for the price. The dessert menu has a good variety, but the coffee was lukewarm when it arrived. I would recommend reserving a table in advance, since the restaurant filled up quickly after 12:30. Parking is limited, so taking a taxi may be more convenient."
+   }
+  ],
+  "questions": [
+   {
+    "id": "p7-06-1",
+    "type": "주제·목적",
+    "difficulty": 1,
+    "q": "What is the main purpose of the review?",
+    "c": [
+     "To compare prices with other restaurants",
+     "To announce a new restaurant opening",
+     "To request a refund",
+     "To describe a dining experience"
+    ],
+    "a": 3,
+    "ex": "후기 전체가 식당 방문 경험을 평가하고 있으므로 정답은 식사 경험 묘사입니다."
+   },
+   {
+    "id": "p7-06-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What complaint does Hannah make about the food?",
+    "c": [
+     "The salmon was undercooked",
+     "The menu had no vegetarian options",
+     "The portion was small for the price",
+     "The desserts were too sweet"
+    ],
+    "a": 2,
+    "ex": "연어 요리는 훌륭했지만 가격에 비해 양이 작았다고 말합니다(the portion was smaller than I expected for the price)."
+   },
+   {
+    "id": "p7-06-3",
+    "type": "추론",
+    "difficulty": 3,
+    "q": "What can be inferred about Bluebird Bistro?",
+    "c": [
+     "It only accepts reservations by phone.",
+     "It has its own parking lot for customers.",
+     "It closes early on Thursdays.",
+     "It is popular at lunchtime."
+    ],
+    "a": 3,
+    "ex": "12시 30분 이후 식당이 빨리 찬다고 했으므로 점심 시간에 인기가 있다고 추론할 수 있습니다. 주차는 제한적이라고 했으므로 전용 주차장이 있다는 추론은 틀립니다."
+   }
+  ]
+ },
+ {
+  "id": "p7-07",
+  "setType": "single",
+  "title": "Article about a software launch",
+  "docs": [
+   {
+    "kind": "article",
+    "title": "Tech Weekly",
+    "body": "Nexa Labs has released version 3.0 of its project management application, which the company describes as its most significant update since launch. The new version includes a redesigned dashboard, automatic deadline reminders, and a feature that allows teams to share files directly from cloud storage services. Early testers praised the faster loading times, although some reported occasional problems syncing data on older mobile devices. Nexa Labs says a fix will be available within two weeks. The update is free for existing subscribers, while new users can choose a monthly plan starting at twelve dollars."
+   }
+  ],
+  "questions": [
+   {
+    "id": "p7-07-1",
+    "type": "NOT 문제",
+    "difficulty": 2,
+    "q": "Which feature is NOT mentioned as part of the new version?",
+    "c": [
+     "Offline editing mode",
+     "A redesigned dashboard",
+     "Direct file sharing from cloud services",
+     "Automatic deadline reminders"
+    ],
+    "a": 0,
+    "ex": "NOT 문제: 대시보드 재설계, 마감 알림, 클라우드 파일 공유는 지문에 나옵니다. 오프라인 편집 기능은 언급되지 않았습니다."
+   },
+   {
+    "id": "p7-07-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What problem have some testers reported?",
+    "c": [
+     "Difficulty signing up for accounts",
+     "Data syncing problems on older phones",
+     "Slow loading on desktop computers",
+     "Confusing pricing information"
+    ],
+    "a": 1,
+    "ex": "일부 테스터는 오래된 모바일 기기에서 데이터 동기화 문제가 있었다고 보고했습니다."
+   },
+   {
+    "id": "p7-07-3",
+    "type": "세부 정보",
+    "difficulty": 1,
+    "q": "Who will receive the update at no cost?",
+    "c": [
+     "Current subscribers",
+     "Customers with a business plan",
+     "New users only",
+     "Testers who reported bugs"
+    ],
+    "a": 0,
+    "ex": "업데이트는 기존 구독자에게 무료라고 명시되어 있습니다. 신규 사용자는 월 요금제를 선택해야 합니다."
+   }
+  ]
+ },
+ {
+  "id": "p7-08",
+  "setType": "single",
+  "title": "Notice about a library membership",
+  "docs": [
+   {
+    "kind": "notice",
+    "title": "Library Card Renewal",
+    "body": "All library cards must be renewed every two years to keep account information up to date. Renewal is free for residents and can be completed at any branch or online through the library's website. Please bring a current photo identification and proof of address. Cards that have expired will still allow access to the public computers, but patrons will not be able to borrow materials until they renew. Patrons who renew before their card expires will receive a reminder that the new card is ready for pickup within seven days."
+   }
+  ],
+  "questions": [
+   {
+    "id": "p7-08-1",
+    "type": "세부 정보",
+    "difficulty": 1,
+    "q": "What must a patron bring to renew a card at a branch?",
+    "c": [
+     "A photo ID and proof of address",
+     "A library membership receipt",
+     "Two recent photographs",
+     "A letter from an employer"
+    ],
+    "a": 0,
+    "ex": "지문은 최신 사진 신분증과 주소 증명서를 가져오라고 말합니다."
+   },
+   {
+    "id": "p7-08-2",
+    "type": "추론",
+    "difficulty": 2,
+    "q": "What can be inferred about patrons with expired cards?",
+    "c": [
+     "They can still use the public computers.",
+     "They will lose their accounts permanently.",
+     "They cannot enter the library building.",
+     "They must pay a fine to renew."
+    ],
+    "a": 0,
+    "ex": "지문은 만료된 카드로도 공용 컴퓨터는 사용할 수 있다고 말합니다. 대출만 제한됩니다."
+   },
+   {
+    "id": "p7-08-3",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What will happen to patrons who renew before their card expires?",
+    "c": [
+     "They will be reminded when the new card is ready.",
+     "They will receive a free bookmark.",
+     "Their renewal fee will be waived.",
+     "They can borrow ten extra books."
+    ],
+    "a": 0,
+    "ex": "조기 갱신자는 새 카드가 준비되면 알림을 받는다고 나옵니다. 나머지 혜택은 지문에 없습니다."
+   }
+  ]
+ }
 ]

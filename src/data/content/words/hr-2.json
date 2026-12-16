@@ -11,7 +11,7 @@
   "n",
   "채용",
   "Recruitment for the summer interns begins in May.",
-  3
+  2
  ],
  [
   "recruiter",
@@ -81,7 +81,7 @@
   "n",
   "퇴직 연금",
   "Join the retirement plan during your first year.",
-  3
+  2
  ],
  [
   "health plan",
@@ -95,7 +95,7 @@
   "n",
   "치과 보장",
   "Dental coverage starts after three months.",
-  3
+  2
  ],
  [
   "paid holiday",
@@ -109,7 +109,7 @@
   "n",
   "휴가 규정",
   "Our vacation policy allows two weeks in summer.",
-  2
+  1
  ],
  [
   "personal day",
@@ -165,7 +165,7 @@
   "n",
   "전근 요청",
   "He submitted a transfer request last week.",
-  3
+  2
  ],
  [
   "termination",
@@ -184,7 +184,7 @@
  [
   "lay off",
   "v",
-  "해고하다",
+  "정리 해고하다",
   "The firm had to lay off staff during the slowdown.",
   2
  ],
@@ -207,7 +207,7 @@
   "n",
   "신규 채용자",
   "The new hire starts on the first day of the month.",
-  3
+  2
  ],
  [
   "probationary",
@@ -221,28 +221,28 @@
   "n",
   "정규 직원",
   "Permanent staff receive full benefits.",
-  3
+  2
  ],
  [
   "contract staff",
   "n",
   "계약직 직원",
   "Contract staff are hired for one project.",
-  3
+  2
  ],
  [
   "labor union",
   "n",
   "노동조합",
   "The labor union negotiated better hours.",
-  3
+  2
  ],
  [
   "labor law",
   "n",
   "노동법",
   "Labor law sets the maximum working hours.",
-  3
+  2
  ],
  [
   "employment contract",
@@ -291,7 +291,7 @@
   "n",
   "성평등",
   "The firm promotes gender equality in hiring.",
-  3
+  2
  ],
  [
   "employee benefit",
@@ -368,7 +368,7 @@
   "adj",
   "경험이 많은",
   "We are looking for an experienced accountant.",
-  2
+  1
  ],
  [
   "motivated",
@@ -445,7 +445,7 @@
   "n",
   "채용 책임자",
   "The hiring manager will call you next week.",
-  3
+  2
  ],
  [
   "screening",
@@ -466,7 +466,7 @@
   "n",
   "평가",
   "The assessment measures communication skills.",
-  3
+  2
  ],
  [
   "feedback session",
@@ -487,28 +487,28 @@
   "n",
   "멘토링",
   "Mentoring programs help new staff adjust.",
-  3
+  2
  ],
  [
   "career path",
   "n",
   "경력 경로",
   "The career path includes three levels.",
-  3
+  2
  ],
  [
   "career development",
   "n",
   "경력 개발",
   "Career development courses are free.",
-  3
+  2
  ],
  [
   "skill set",
   "n",
   "기술 역량",
   "Her skill set fits the new role.",
-  3
+  2
  ],
  [
   "job title",
@@ -522,7 +522,7 @@
   "n",
   "고용 안정",
   "Many people value job security.",
-  3
+  2
  ],
  [
   "workplace",
@@ -536,7 +536,7 @@
   "n",
   "일과 삶의 균형",
   "Flexible hours improve work-life balance.",
-  3
+  2
  ],
  [
   "flextime",
@@ -592,7 +592,7 @@
   "n",
   "경고장",
   "He received a warning letter about his behavior.",
-  3
+  2
  ],
  [
   "code of conduct",
@@ -606,7 +606,7 @@
   "n",
   "윤리",
   "The company values honesty and ethics.",
-  3
+  2
  ],
  [
   "whistleblower",
@@ -681,7 +681,7 @@
  [
   "hire out",
   "v",
-  "임대하다, 외주로 맡기다",
+  "빌려주다, 임대하다",
   "The firm hires out its staff to other companies.",
   3
  ],
@@ -704,7 +704,7 @@
   "v",
   "교대를 배정하다",
   "The supervisor assigns shifts every Monday.",
-  3
+  2
  ],
  [
   "report to",
@@ -739,7 +739,7 @@
   "n",
   "입문 교육 과정",
   "The orientation program lasts one week.",
-  3
+  2
  ],
  [
   "staff turnover",
@@ -767,7 +767,7 @@
   "n",
   "인력 부족",
   "A labor shortage slowed construction.",
-  3
+  2
  ],
  [
   "staffing",
@@ -781,14 +781,14 @@
   "n",
   "채용 공고문",
   "The vacancy notice was posted yesterday.",
-  3
+  2
  ],
  [
   "employee satisfaction",
   "n",
   "직원 만족도",
   "Employee satisfaction rose after the new policy.",
-  3
+  2
  ],
  [
   "exit interview",
@@ -809,7 +809,7 @@
   "n",
   "휴일 수당",
   "Holiday pay is double the normal rate.",
-  3
+  2
  ],
  [
   "pay stub",
@@ -823,14 +823,14 @@
   "n",
   "보너스 제도",
   "The bonus scheme rewards team goals.",
-  3
+  2
  ],
  [
   "salary review",
   "n",
   "연봉 검토",
   "The salary review takes place in March.",
-  3
+  2
  ],
  [
   "job rotation",
@@ -907,7 +907,7 @@
   "n",
   "경력직 채용",
   "The firm prefers experienced hires for this role.",
-  3
+  2
  ],
  [
   "staff directory",
@@ -921,28 +921,28 @@
   "n",
   "조직도",
   "The org chart shows who reports to whom.",
-  3
+  2
  ],
  [
   "department head",
   "n",
   "부서장",
   "The department head approved the leave request.",
-  2
+  1
  ],
  [
   "general manager",
   "n",
   "총괄 관리자",
   "The general manager visits the factory monthly.",
-  2
+  1
  ],
  [
   "vice president",
   "n",
   "부사장",
   "The vice president will chair the session.",
-  2
+  1
  ],
  [
   "chief executive",
@@ -956,7 +956,7 @@
   "n",
   "최고 재무 책임자",
   "The chief financial officer approved the budget.",
-  3
+  2
  ],
  [
   "bonus payment",
@@ -964,13 +964,6 @@
   "보너스 지급",
   "The bonus payment is made in December.",
   2
- ],
- [
-  "employee turnover",
-  "n",
-  "직원 이탈률",
-  "Employee turnover fell by five percent.",
-  3
  ],
  [
   "resignation letter",
@@ -984,6 +977,6 @@
   "n",
   "정년",
   "The retirement age is sixty in this company.",
-  3
+  2
  ]
 ]
