@@ -1,0 +1,723 @@
+[
+ [
+  "medical checkup",
+  "n",
+  "건강 검진",
+  "The annual medical checkup is free for employees.",
+  2
+ ],
+ [
+  "physician",
+  "n",
+  "내과 의사",
+  "The physician recommended more rest.",
+  3
+ ],
+ [
+  "nurse",
+  "n",
+  "간호사",
+  "The nurse measured my blood pressure.",
+  1
+ ],
+ [
+  "patient",
+  "n",
+  "환자",
+  "The patient waited in the lobby for an hour.",
+  1
+ ],
+ [
+  "symptom",
+  "n",
+  "증상",
+  "A fever is a common symptom of the flu.",
+  2
+ ],
+ [
+  "diagnosis",
+  "n",
+  "진단",
+  "The diagnosis was confirmed by an X-ray.",
+  3
+ ],
+ [
+  "treatment",
+  "n",
+  "치료",
+  "The treatment takes about two weeks.",
+  2
+ ],
+ [
+  "recovery",
+  "n",
+  "회복",
+  "Recovery from the surgery was quick.",
+  2
+ ],
+ [
+  "surgery",
+  "n",
+  "수술",
+  "She had surgery on her knee last spring.",
+  1
+ ],
+ [
+  "operation",
+  "n",
+  "수술",
+  "The operation was successful.",
+  2
+ ],
+ [
+  "emergency room",
+  "n",
+  "응급실",
+  "He was taken to the emergency room.",
+  2
+ ],
+ [
+  "ambulance",
+  "n",
+  "구급차",
+  "An ambulance arrived within five minutes.",
+  1
+ ],
+ [
+  "hospital stay",
+  "n",
+  "입원 기간",
+  "The hospital stay lasted three days.",
+  3
+ ],
+ [
+  "dosage",
+  "n",
+  "복용량",
+  "Follow the dosage on the label.",
+  3
+ ],
+ [
+  "side effect",
+  "n",
+  "부작용",
+  "Drowsiness is a common side effect.",
+  2
+ ],
+ [
+  "over-the-counter",
+  "adj",
+  "처방전 없이 살 수 있는",
+  "Ask the pharmacist about over-the-counter pain relief.",
+  3
+ ],
+ [
+  "painkiller",
+  "n",
+  "진통제",
+  "Take one painkiller after meals.",
+  2
+ ],
+ [
+  "antibiotic",
+  "n",
+  "항생제",
+  "The doctor prescribed an antibiotic.",
+  3
+ ],
+ [
+  "vaccine",
+  "n",
+  "백신",
+  "Every employee can get a free vaccine.",
+  2
+ ],
+ [
+  "vaccination",
+  "n",
+  "예방 접종",
+  "The vaccination clinic opens on Monday.",
+  3
+ ],
+ [
+  "injury",
+  "n",
+  "부상",
+  "The worker reported a minor injury.",
+  2
+ ],
+ [
+  "sprain",
+  "n",
+  "삠, 염좌",
+  "He suffered a sprain while running.",
+  3
+ ],
+ [
+  "bruise",
+  "n",
+  "멍",
+  "The bruise on her arm faded in a week.",
+  2
+ ],
+ [
+  "fever",
+  "n",
+  "열",
+  "She stayed home with a high fever.",
+  1
+ ],
+ [
+  "cough",
+  "n",
+  "기침",
+  "A persistent cough can be a warning sign.",
+  1
+ ],
+ [
+  "headache",
+  "n",
+  "두통",
+  "I have a headache from staring at the screen.",
+  1
+ ],
+ [
+  "allergic reaction",
+  "n",
+  "알레르기 반응",
+  "He had an allergic reaction to the medicine.",
+  3
+ ],
+ [
+  "immune system",
+  "n",
+  "면역 체계",
+  "Sleep helps the immune system work well.",
+  3
+ ],
+ [
+  "infection",
+  "n",
+  "감염",
+  "The wound was treated to prevent infection.",
+  3
+ ],
+ [
+  "contagious",
+  "adj",
+  "전염성의",
+  "The disease is contagious, so wash your hands.",
+  3
+ ],
+ [
+  "chronic",
+  "adj",
+  "만성의",
+  "She has a chronic back problem.",
+  3
+ ],
+ [
+  "fatigue",
+  "n",
+  "피로",
+  "Fatigue can reduce concentration at work.",
+  3
+ ],
+ [
+  "stress",
+  "n",
+  "스트레스",
+  "Regular exercise reduces stress.",
+  1
+ ],
+ [
+  "burnout",
+  "n",
+  "번아웃",
+  "Burnout is common in high-pressure jobs.",
+  3
+ ],
+ [
+  "mental health",
+  "n",
+  "정신 건강",
+  "The company offers counseling for mental health.",
+  2
+ ],
+ [
+  "well-being",
+  "n",
+  "웰빙, 복지",
+  "Staff well-being is a company priority.",
+  3
+ ],
+ [
+  "nutrition",
+  "n",
+  "영양",
+  "Good nutrition supports a healthy lifestyle.",
+  2
+ ],
+ [
+  "vitamin",
+  "n",
+  "비타민",
+  "Take a vitamin supplement with breakfast.",
+  1
+ ],
+ [
+  "supplement",
+  "n",
+  "건강 보조제",
+  "The supplement is sold without a prescription.",
+  3
+ ],
+ [
+  "diet",
+  "n",
+  "식단",
+  "A balanced diet includes vegetables.",
+  1
+ ],
+ [
+  "exercise",
+  "n",
+  "운동",
+  "Daily exercise improves sleep.",
+  1
+ ],
+ [
+  "stretching",
+  "n",
+  "스트레칭",
+  "Stretching helps with neck pain.",
+  2
+ ],
+ [
+  "posture",
+  "n",
+  "자세",
+  "Good posture reduces back pain at a desk.",
+  2
+ ],
+ [
+  "ergonomic",
+  "adj",
+  "인체공학적인",
+  "An ergonomic chair protects your back.",
+  3
+ ],
+ [
+  "sedentary",
+  "adj",
+  "앉아서 하는",
+  "A sedentary job requires regular breaks.",
+  3
+ ],
+ [
+  "hydration",
+  "n",
+  "수분 섭취",
+  "Hydration is important during long meetings.",
+  3
+ ],
+ [
+  "insomnia",
+  "n",
+  "불면증",
+  "Insomnia can affect productivity.",
+  3
+ ],
+ [
+  "sleep",
+  "n",
+  "수면",
+  "Adults need seven to nine hours of sleep.",
+  1
+ ],
+ [
+  "medical leave",
+  "n",
+  "병가",
+  "She took medical leave after the operation.",
+  2
+ ],
+ [
+  "doctor's note",
+  "n",
+  "진단서",
+  "A doctor's note is needed after three days of sick leave.",
+  2
+ ],
+ [
+  "insurance claim",
+  "n",
+  "보험 청구",
+  "Submit an insurance claim with the receipts.",
+  3
+ ],
+ [
+  "copayment",
+  "n",
+  "본인 부담금",
+  "The copayment for a visit is twenty dollars.",
+  3
+ ],
+ [
+  "deductible",
+  "n",
+  "자기 부담금",
+  "The deductible must be paid before coverage starts.",
+  3
+ ],
+ [
+  "premium",
+  "n",
+  "보험료",
+  "The monthly premium rose this year.",
+  3
+ ],
+ [
+  "coverage",
+  "n",
+  "보장 범위",
+  "The coverage includes eye exams.",
+  2
+ ],
+ [
+  "policyholder",
+  "n",
+  "보험 계약자",
+  "The policyholder must report accidents quickly.",
+  3
+ ],
+ [
+  "healthcare",
+  "n",
+  "의료 서비스",
+  "Healthcare costs have increased.",
+  2
+ ],
+ [
+  "health center",
+  "n",
+  "보건소",
+  "The health center offers free flu shots.",
+  2
+ ],
+ [
+  "dentist",
+  "n",
+  "치과 의사",
+  "I see the dentist every six months.",
+  1
+ ],
+ [
+  "optician",
+  "n",
+  "안경사",
+  "The optician checked my eyesight.",
+  3
+ ],
+ [
+  "therapist",
+  "n",
+  "치료사",
+  "The physical therapist designed my exercises.",
+  3
+ ],
+ [
+  "counselor",
+  "n",
+  "상담사",
+  "The counselor meets employees every week.",
+  2
+ ],
+ [
+  "pharmacist",
+  "n",
+  "약사",
+  "The pharmacist explained how to take the pills.",
+  2
+ ],
+ [
+  "prescribe",
+  "v",
+  "처방하다",
+  "The doctor will prescribe rest and fluids.",
+  2
+ ],
+ [
+  "examine",
+  "v",
+  "검사하다, 진찰하다",
+  "The doctor will examine the wound today.",
+  2
+ ],
+ [
+  "recover",
+  "v",
+  "회복하다",
+  "She is recovering well after surgery.",
+  2
+ ],
+ [
+  "relieve",
+  "v",
+  "덜어 주다",
+  "The cream relieves itching quickly.",
+  3
+ ],
+ [
+  "treat",
+  "v",
+  "치료하다",
+  "The clinic treats common injuries.",
+  2
+ ],
+ [
+  "heal",
+  "v",
+  "낫다",
+  "The cut will heal in a few days.",
+  2
+ ],
+ [
+  "inhale",
+  "v",
+  "들이마시다",
+  "Inhale slowly and count to five.",
+  3
+ ],
+ [
+  "swallow",
+  "v",
+  "삼키다",
+  "Swallow the tablet with a full glass of water.",
+  2
+ ],
+ [
+  "weight loss",
+  "n",
+  "체중 감량",
+  "Weight loss programs are popular in January.",
+  2
+ ],
+ [
+  "healthy",
+  "adj",
+  "건강한",
+  "A healthy breakfast gives you energy.",
+  1
+ ],
+ [
+  "sick",
+  "adj",
+  "아픈",
+  "I felt sick and went home early.",
+  1
+ ],
+ [
+  "injured",
+  "adj",
+  "부상당한",
+  "The injured worker received first aid.",
+  2
+ ],
+ [
+  "conscious",
+  "adj",
+  "의식이 있는",
+  "The patient was conscious when the doctor arrived.",
+  3
+ ],
+ [
+  "first aid",
+  "n",
+  "응급 처치",
+  "Everyone should know basic first aid.",
+  2
+ ],
+ [
+  "first aid kit",
+  "n",
+  "구급상자",
+  "The first aid kit is in the supply room.",
+  2
+ ],
+ [
+  "bandage",
+  "n",
+  "붕대, 반창고",
+  "Cover the cut with a clean bandage.",
+  1
+ ],
+ [
+  "wheelchair",
+  "n",
+  "휠체어",
+  "The building has a ramp for wheelchairs.",
+  2
+ ],
+ [
+  "crutches",
+  "n",
+  "목발",
+  "He walked with crutches for a month.",
+  2
+ ],
+ [
+  "blood test",
+  "n",
+  "혈액 검사",
+  "The blood test results will arrive tomorrow.",
+  2
+ ],
+ [
+  "x-ray",
+  "n",
+  "엑스레이",
+  "The x-ray showed no broken bones.",
+  2
+ ],
+ [
+  "check-up",
+  "n",
+  "검진",
+  "Schedule a check-up every year.",
+  1
+ ],
+ [
+  "hygiene standard",
+  "n",
+  "위생 기준",
+  "The clinic follows a strict hygiene standard.",
+  3
+ ],
+ [
+  "sanitizer",
+  "n",
+  "살균제",
+  "Use hand sanitizer before entering the room.",
+  2
+ ],
+ [
+  "mask",
+  "n",
+  "마스크",
+  "Wear a mask in crowded places.",
+  1
+ ],
+ [
+  "quarantine",
+  "n",
+  "격리",
+  "She was placed in quarantine for two weeks.",
+  3
+ ],
+ [
+  "preventive",
+  "adj",
+  "예방의",
+  "Preventive care saves money in the long run.",
+  3
+ ],
+ [
+  "emergency contact",
+  "n",
+  "비상 연락처",
+  "Write an emergency contact on the form.",
+  2
+ ],
+ [
+  "health insurance card",
+  "n",
+  "건강보험증",
+  "Bring your health insurance card to the clinic.",
+  2
+ ],
+ [
+  "well-equipped",
+  "adj",
+  "장비가 잘 갖춰진",
+  "The hospital is well-equipped for surgery.",
+  3
+ ],
+ [
+  "healthy diet",
+  "n",
+  "건강한 식단",
+  "A healthy diet includes fruit and fish.",
+  2
+ ],
+ [
+  "sports injury",
+  "n",
+  "스포츠 부상",
+  "Sports injuries often happen during warm-up.",
+  3
+ ],
+ [
+  "muscle",
+  "n",
+  "근육",
+  "Strength training builds muscle.",
+  2
+ ],
+ [
+  "joint",
+  "n",
+  "관절",
+  "Joint pain can get worse in cold weather.",
+  3
+ ],
+ [
+  "back pain",
+  "n",
+  "요통",
+  "Back pain is common among office workers.",
+  2
+ ],
+ [
+  "eye strain",
+  "n",
+  "눈의 피로",
+  "Take breaks to prevent eye strain.",
+  3
+ ],
+ [
+  "hearing",
+  "n",
+  "청력",
+  "Protect your hearing in loud places.",
+  2
+ ],
+ [
+  "nurse practitioner",
+  "n",
+  "전문 간호사",
+  "The nurse practitioner sees patients on weekends.",
+  3
+ ],
+ [
+  "medication",
+  "n",
+  "약물",
+  "Keep all medication out of reach of children.",
+  2
+ ],
+ [
+  "prescription drug",
+  "n",
+  "처방약",
+  "This prescription drug must be taken with food.",
+  3
+ ],
+ [
+  "clinic visit",
+  "n",
+  "병원 방문",
+  "A clinic visit takes about thirty minutes.",
+  2
+ ]
+]

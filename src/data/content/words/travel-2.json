@@ -1,0 +1,765 @@
+[
+ [
+  "boarding pass",
+  "n",
+  "탑승권",
+  "Please show your boarding pass at the gate.",
+  1
+ ],
+ [
+  "flight attendant",
+  "n",
+  "승무원",
+  "The flight attendant served drinks after takeoff.",
+  2
+ ],
+ [
+  "layover",
+  "n",
+  "경유 대기 시간",
+  "Our layover in Tokyo lasted four hours.",
+  2
+ ],
+ [
+  "nonstop",
+  "adj",
+  "직항의",
+  "Is there a nonstop flight to Paris?",
+  2
+ ],
+ [
+  "one-way ticket",
+  "n",
+  "편도 표",
+  "A one-way ticket costs less than a round trip.",
+  2
+ ],
+ [
+  "round trip",
+  "n",
+  "왕복 여행",
+  "Round-trip tickets are on sale this week.",
+  1
+ ],
+ [
+  "economy class",
+  "n",
+  "일반석",
+  "We booked economy class for the group.",
+  2
+ ],
+ [
+  "business class",
+  "n",
+  "비즈니스석",
+  "The executives flew business class.",
+  2
+ ],
+ [
+  "window seat",
+  "n",
+  "창가 좌석",
+  "I prefer a window seat on long flights.",
+  1
+ ],
+ [
+  "overhead bin",
+  "n",
+  "머리 위 짐칸",
+  "Place your bag in the overhead bin.",
+  2
+ ],
+ [
+  "jet lag",
+  "n",
+  "시차 피로",
+  "Jet lag made it hard to sleep the first night.",
+  3
+ ],
+ [
+  "flight number",
+  "n",
+  "항공편 번호",
+  "Check the flight number on the screen.",
+  1
+ ],
+ [
+  "departure gate",
+  "n",
+  "출발 게이트",
+  "The departure gate has changed to B12.",
+  2
+ ],
+ [
+  "arrival hall",
+  "n",
+  "도착 홀",
+  "Meet me in the arrival hall after customs.",
+  2
+ ],
+ [
+  "baggage claim",
+  "n",
+  "수하물 찾는 곳",
+  "Collect your bags at baggage claim area four.",
+  2
+ ],
+ [
+  "lost luggage",
+  "n",
+  "분실 수하물",
+  "Report lost luggage at the airline counter.",
+  2
+ ],
+ [
+  "overweight baggage",
+  "n",
+  "초과 수하물",
+  "Overweight baggage costs extra.",
+  3
+ ],
+ [
+  "security check",
+  "n",
+  "보안 검색",
+  "The security check took twenty minutes.",
+  2
+ ],
+ [
+  "immigration",
+  "n",
+  "출입국 심사",
+  "Immigration officers checked our passports.",
+  2
+ ],
+ [
+  "visa",
+  "n",
+  "비자",
+  "You need a visa to work in the country.",
+  1
+ ],
+ [
+  "travel insurance",
+  "n",
+  "여행자 보험",
+  "Buy travel insurance before the trip.",
+  2
+ ],
+ [
+  "travel agency",
+  "n",
+  "여행사",
+  "The travel agency arranged the hotels.",
+  2
+ ],
+ [
+  "travel agent",
+  "n",
+  "여행 상담원",
+  "A travel agent booked our cruise.",
+  2
+ ],
+ [
+  "package tour",
+  "n",
+  "패키지 여행",
+  "We chose a package tour to save money.",
+  2
+ ],
+ [
+  "guided tour",
+  "n",
+  "가이드 투어",
+  "The guided tour visited three museums.",
+  2
+ ],
+ [
+  "walking tour",
+  "n",
+  "도보 투어",
+  "The walking tour starts at the old square.",
+  2
+ ],
+ [
+  "excursion",
+  "n",
+  "짧은 여행, 소풍",
+  "The hotel offers a day excursion to the islands.",
+  3
+ ],
+ [
+  "sightseeing bus",
+  "n",
+  "관광 버스",
+  "We took the sightseeing bus around the city.",
+  2
+ ],
+ [
+  "tourist attraction",
+  "n",
+  "관광 명소",
+  "The castle is the main tourist attraction.",
+  2
+ ],
+ [
+  "landmark",
+  "n",
+  "랜드마크",
+  "The tower is a landmark of the city.",
+  2
+ ],
+ [
+  "scenic",
+  "adj",
+  "경치가 좋은",
+  "The train ride is very scenic.",
+  3
+ ],
+ [
+  "itinerary change",
+  "n",
+  "일정 변경",
+  "An itinerary change moved our tour to Monday.",
+  3
+ ],
+ [
+  "booking",
+  "n",
+  "예약",
+  "Your booking includes breakfast.",
+  2
+ ],
+ [
+  "book",
+  "v",
+  "예약하다",
+  "Please book a room with a sea view.",
+  1
+ ],
+ [
+  "cancellation fee",
+  "n",
+  "취소 수수료",
+  "There is a cancellation fee after 48 hours.",
+  3
+ ],
+ [
+  "refundable",
+  "adj",
+  "환불 가능한",
+  "The ticket is refundable up to a week before.",
+  3
+ ],
+ [
+  "non-refundable",
+  "adj",
+  "환불 불가의",
+  "The hotel rate is non-refundable.",
+  3
+ ],
+ [
+  "room service",
+  "n",
+  "룸서비스",
+  "Room service is available until midnight.",
+  2
+ ],
+ [
+  "front desk",
+  "n",
+  "프런트",
+  "Ask the front desk for extra towels.",
+  1
+ ],
+ [
+  "concierge",
+  "n",
+  "호텔 안내 직원",
+  "The concierge recommended a good restaurant.",
+  3
+ ],
+ [
+  "suite",
+  "n",
+  "스위트룸",
+  "We upgraded to a suite for the anniversary.",
+  3
+ ],
+ [
+  "single room",
+  "n",
+  "1인실",
+  "A single room costs less than a double.",
+  2
+ ],
+ [
+  "double room",
+  "n",
+  "2인실",
+  "The double room has a large balcony.",
+  2
+ ],
+ [
+  "king-size bed",
+  "n",
+  "킹사이즈 침대",
+  "The room has a king-size bed.",
+  2
+ ],
+ [
+  "housekeeping",
+  "n",
+  "객실 관리",
+  "Housekeeping cleans the rooms every morning.",
+  2
+ ],
+ [
+  "minibar",
+  "n",
+  "미니바",
+  "The minibar charges are added to the bill.",
+  3
+ ],
+ [
+  "checkout time",
+  "n",
+  "체크아웃 시간",
+  "The checkout time is 11 a.m.",
+  1
+ ],
+ [
+  "check-in time",
+  "n",
+  "체크인 시간",
+  "Check-in time begins at three in the afternoon.",
+  1
+ ],
+ [
+  "hostel",
+  "n",
+  "호스텔",
+  "Students often stay in a hostel.",
+  2
+ ],
+ [
+  "resort",
+  "n",
+  "리조트",
+  "The resort has three pools and a spa.",
+  2
+ ],
+ [
+  "bed and breakfast",
+  "n",
+  "조식 제공 민박",
+  "We stayed at a small bed and breakfast.",
+  3
+ ],
+ [
+  "lodging",
+  "n",
+  "숙소",
+  "Lodging near the beach is expensive in summer.",
+  3
+ ],
+ [
+  "accommodation",
+  "n",
+  "숙박 시설",
+  "Accommodation is included in the package.",
+  2
+ ],
+ [
+  "ferry",
+  "n",
+  "여객선",
+  "The ferry to the island leaves every hour.",
+  2
+ ],
+ [
+  "cruise",
+  "n",
+  "유람선 여행",
+  "A seven-day cruise visits four ports.",
+  2
+ ],
+ [
+  "rail pass",
+  "n",
+  "철도 패스",
+  "A rail pass lets you ride any train.",
+  3
+ ],
+ [
+  "bus stop",
+  "n",
+  "버스 정류장",
+  "The bus stop is across from the hotel.",
+  1
+ ],
+ [
+  "railway station",
+  "n",
+  "기차역",
+  "The railway station is a ten-minute walk away.",
+  2
+ ],
+ [
+  "platform",
+  "n",
+  "승강장",
+  "The train departs from platform five.",
+  2
+ ],
+ [
+  "timetable",
+  "n",
+  "시간표",
+  "Check the timetable before you leave.",
+  2
+ ],
+ [
+  "service disruption",
+  "n",
+  "운행 차질",
+  "A service disruption delayed the morning trains.",
+  3
+ ],
+ [
+  "traffic jam",
+  "n",
+  "교통 체증",
+  "We were stuck in a traffic jam for an hour.",
+  1
+ ],
+ [
+  "road closure",
+  "n",
+  "도로 통제",
+  "The road closure affects buses downtown.",
+  3
+ ],
+ [
+  "detour",
+  "n",
+  "우회로",
+  "Take the detour through the old town.",
+  3
+ ],
+ [
+  "car rental",
+  "n",
+  "차량 대여",
+  "Car rental prices are higher on weekends.",
+  2
+ ],
+ [
+  "driver's license",
+  "n",
+  "운전면허증",
+  "Bring your driver's license to pick up the car.",
+  2
+ ],
+ [
+  "parking garage",
+  "n",
+  "주차장 건물",
+  "The hotel has an underground parking garage.",
+  2
+ ],
+ [
+  "toll",
+  "n",
+  "통행료",
+  "The highway toll is paid at the gate.",
+  2
+ ],
+ [
+  "navigation",
+  "n",
+  "길 찾기, 내비게이션",
+  "The navigation system chose the fastest road.",
+  2
+ ],
+ [
+  "map",
+  "v",
+  "지도로 나타내다",
+  "The app maps every stop on the trip.",
+  3
+ ],
+ [
+  "reservation desk",
+  "n",
+  "예약 창구",
+  "Go to the reservation desk to change your seat.",
+  3
+ ],
+ [
+  "tourist information",
+  "n",
+  "관광 안내소",
+  "Pick up a city map at tourist information.",
+  2
+ ],
+ [
+  "local custom",
+  "n",
+  "현지 관습",
+  "Learn the local customs before visiting.",
+  3
+ ],
+ [
+  "souvenir shop",
+  "n",
+  "기념품 가게",
+  "The souvenir shop sells postcards.",
+  1
+ ],
+ [
+  "currency exchange",
+  "n",
+  "환전소",
+  "The currency exchange office is near gate ten.",
+  2
+ ],
+ [
+  "exchange counter",
+  "n",
+  "환전 창구",
+  "The exchange counter closes at nine.",
+  2
+ ],
+ [
+  "itinerary planner",
+  "n",
+  "여행 일정 계획표",
+  "Use the itinerary planner app to organize your trip.",
+  3
+ ],
+ [
+  "destination wedding",
+  "n",
+  "해외 웨딩",
+  "They planned a destination wedding in Italy.",
+  3
+ ],
+ [
+  "business trip",
+  "n",
+  "출장",
+  "I am going on a business trip to Singapore.",
+  1
+ ],
+ [
+  "conference attendee",
+  "n",
+  "회의 참가자",
+  "Each conference attendee receives a badge.",
+  3
+ ],
+ [
+  "trip expense",
+  "n",
+  "출장비",
+  "Trip expenses must be listed on the form.",
+  2
+ ],
+ [
+  "per diem",
+  "n",
+  "일일 출장 수당",
+  "The per diem covers meals during the trip.",
+  3
+ ],
+ [
+  "boarding gate",
+  "n",
+  "탑승구",
+  "The boarding gate is at the end of the hall.",
+  2
+ ],
+ [
+  "layover city",
+  "n",
+  "경유 도시",
+  "Our layover city has a famous market.",
+  3
+ ],
+ [
+  "delayed",
+  "adj",
+  "지연된",
+  "Our delayed train arrived at midnight.",
+  1
+ ],
+ [
+  "canceled",
+  "adj",
+  "취소된",
+  "The canceled flight was rebooked for the next day.",
+  2
+ ],
+ [
+  "overbooked",
+  "adj",
+  "초과 예약된",
+  "The flight was overbooked, so we took a later one.",
+  3
+ ],
+ [
+  "crowded",
+  "adj",
+  "붐비는",
+  "The subway is very crowded at rush hour.",
+  1
+ ],
+ [
+  "accessible",
+  "adj",
+  "접근이 쉬운",
+  "The hotel is accessible by train.",
+  2
+ ],
+ [
+  "tourism",
+  "n",
+  "관광 산업",
+  "Tourism is the main source of income here.",
+  2
+ ],
+ [
+  "sightseer",
+  "n",
+  "관광객",
+  "Sightseers gathered at the viewpoint.",
+  3
+ ],
+ [
+  "passenger",
+  "n",
+  "승객",
+  "The passenger seated in row ten asked for water.",
+  1
+ ],
+ [
+  "pilot",
+  "n",
+  "조종사",
+  "The pilot announced the landing time.",
+  1
+ ],
+ [
+  "crew",
+  "n",
+  "승무원 전체",
+  "The crew wished us a pleasant stay.",
+  2
+ ],
+ [
+  "traveler's check",
+  "n",
+  "여행자 수표",
+  "Travelers' checks are rarely used now.",
+  3
+ ],
+ [
+  "expired",
+  "adj",
+  "기간이 지난",
+  "The expired visa must be renewed.",
+  2
+ ],
+ [
+  "itinerary item",
+  "n",
+  "일정 항목",
+  "Each itinerary item includes a time and place.",
+  3
+ ],
+ [
+  "trip cancellation",
+  "n",
+  "여행 취소",
+  "Trip cancellation insurance covers illness.",
+  3
+ ],
+ [
+  "road trip",
+  "n",
+  "자동차 여행",
+  "We planned a road trip along the coast.",
+  1
+ ],
+ [
+  "hiking trail",
+  "n",
+  "등산로",
+  "The hiking trail takes about three hours.",
+  2
+ ],
+ [
+  "national park",
+  "n",
+  "국립 공원",
+  "The national park is famous for its waterfalls.",
+  2
+ ],
+ [
+  "camping site",
+  "n",
+  "캠핑장",
+  "The camping site has showers and a shop.",
+  2
+ ],
+ [
+  "tour operator",
+  "n",
+  "여행사, 여행 운영사",
+  "The tour operator offers small group trips.",
+  3
+ ],
+ [
+  "airfare",
+  "n",
+  "항공 요금",
+  "Airfare rose sharply in the summer.",
+  2
+ ],
+ [
+  "hotel voucher",
+  "n",
+  "호텔 바우처",
+  "Show the hotel voucher at check-in.",
+  3
+ ],
+ [
+  "tourist visa",
+  "n",
+  "관광 비자",
+  "A tourist visa allows a stay of ninety days.",
+  3
+ ],
+ [
+  "transit card",
+  "n",
+  "교통 카드",
+  "Buy a transit card at the station.",
+  2
+ ],
+ [
+  "on board",
+  "adv",
+  "탑승한",
+  "All passengers are on board.",
+  2
+ ],
+ [
+  "check the weather",
+  "v",
+  "날씨를 확인하다",
+  "Always check the weather before a hike.",
+  1
+ ]
+]

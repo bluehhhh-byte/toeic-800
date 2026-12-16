@@ -1,0 +1,807 @@
+[
+ [
+  "software",
+  "n",
+  "소프트웨어",
+  "The new software will be installed on Monday.",
+  1
+ ],
+ [
+  "hardware",
+  "n",
+  "하드웨어",
+  "The hardware upgrade made the system faster.",
+  2
+ ],
+ [
+  "application",
+  "n",
+  "응용 프로그램, 신청서",
+  "The application form is available online.",
+  2
+ ],
+ [
+  "app",
+  "n",
+  "앱",
+  "Download the app to track your orders.",
+  1
+ ],
+ [
+  "operating system",
+  "n",
+  "운영 체제",
+  "The operating system needs a security update.",
+  3
+ ],
+ [
+  "network",
+  "n",
+  "네트워크",
+  "The office network went down this morning.",
+  1
+ ],
+ [
+  "wireless",
+  "adj",
+  "무선의",
+  "The wireless connection is slow on the third floor.",
+  2
+ ],
+ [
+  "bandwidth",
+  "n",
+  "대역폭",
+  "Video calls need more bandwidth.",
+  3
+ ],
+ [
+  "cloud",
+  "n",
+  "클라우드",
+  "We moved our files to the cloud.",
+  2
+ ],
+ [
+  "cloud storage",
+  "n",
+  "클라우드 저장소",
+  "Cloud storage saves space on local computers.",
+  2
+ ],
+ [
+  "backup",
+  "n",
+  "백업",
+  "Make a backup before updating the system.",
+  1
+ ],
+ [
+  "back up",
+  "v",
+  "백업하다",
+  "Please back up your files every night.",
+  2
+ ],
+ [
+  "data",
+  "n",
+  "데이터",
+  "The data shows that users prefer mobile devices.",
+  1
+ ],
+ [
+  "data analysis",
+  "n",
+  "데이터 분석",
+  "Data analysis helped us cut costs.",
+  2
+ ],
+ [
+  "analytics",
+  "n",
+  "분석 자료",
+  "The analytics report tracks daily visitors.",
+  3
+ ],
+ [
+  "algorithm",
+  "n",
+  "알고리즘",
+  "The algorithm recommends products to shoppers.",
+  3
+ ],
+ [
+  "artificial intelligence",
+  "n",
+  "인공지능",
+  "Artificial intelligence is changing customer service.",
+  3
+ ],
+ [
+  "automation tool",
+  "n",
+  "자동화 도구",
+  "The automation tool sends reminders automatically.",
+  3
+ ],
+ [
+  "chatbot",
+  "n",
+  "챗봇",
+  "A chatbot answers simple customer questions.",
+  2
+ ],
+ [
+  "interface",
+  "n",
+  "인터페이스",
+  "The new interface is easy to use.",
+  3
+ ],
+ [
+  "user",
+  "n",
+  "사용자",
+  "Each user needs a separate account.",
+  1
+ ],
+ [
+  "user interface",
+  "n",
+  "사용자 인터페이스",
+  "The user interface was redesigned for tablets.",
+  3
+ ],
+ [
+  "user manual",
+  "n",
+  "사용 설명서",
+  "Read the user manual before using the device.",
+  2
+ ],
+ [
+  "installation",
+  "n",
+  "설치",
+  "The installation takes about one hour.",
+  2
+ ],
+ [
+  "upgrade",
+  "n",
+  "업그레이드",
+  "The upgrade adds new features to the app.",
+  2
+ ],
+ [
+  "upgrade",
+  "v",
+  "업그레이드하다",
+  "We will upgrade the computers next year.",
+  2
+ ],
+ [
+  "version",
+  "n",
+  "버전",
+  "Which version of the program are you using?",
+  2
+ ],
+ [
+  "bug",
+  "n",
+  "버그, 오류",
+  "A bug caused the website to crash.",
+  1
+ ],
+ [
+  "glitch",
+  "n",
+  "일시적 결함",
+  "A small glitch delayed the email.",
+  3
+ ],
+ [
+  "crash",
+  "v",
+  "다운되다",
+  "The program crashed while I was saving.",
+  2
+ ],
+ [
+  "restart",
+  "v",
+  "재시작하다",
+  "Restart the computer after installing the update.",
+  1
+ ],
+ [
+  "log in",
+  "v",
+  "로그인하다",
+  "Log in with your employee number.",
+  1
+ ],
+ [
+  "log out",
+  "v",
+  "로그아웃하다",
+  "Please log out when you leave your desk.",
+  1
+ ],
+ [
+  "username",
+  "n",
+  "사용자 이름",
+  "Enter your username and password.",
+  1
+ ],
+ [
+  "two-step verification",
+  "n",
+  "2단계 인증",
+  "Two-step verification protects your account.",
+  3
+ ],
+ [
+  "encryption",
+  "n",
+  "암호화",
+  "Encryption keeps the messages private.",
+  3
+ ],
+ [
+  "firewall",
+  "n",
+  "방화벽",
+  "The firewall blocked the suspicious message.",
+  3
+ ],
+ [
+  "malware",
+  "n",
+  "악성 소프트웨어",
+  "Malware can steal personal information.",
+  3
+ ],
+ [
+  "virus",
+  "n",
+  "바이러스",
+  "Do not open attachments from unknown senders, to avoid a virus.",
+  1
+ ],
+ [
+  "phishing",
+  "n",
+  "피싱",
+  "Phishing emails often look like official notices.",
+  3
+ ],
+ [
+  "security breach",
+  "n",
+  "보안 침해",
+  "The security breach exposed customer data.",
+  3
+ ],
+ [
+  "privacy",
+  "n",
+  "개인정보 보호",
+  "Privacy rules apply to all customer data.",
+  2
+ ],
+ [
+  "personal data",
+  "n",
+  "개인 정보",
+  "Keep personal data in a secure place.",
+  2
+ ],
+ [
+  "database query",
+  "n",
+  "데이터베이스 조회",
+  "The database query returned no results.",
+  3
+ ],
+ [
+  "code",
+  "n",
+  "코드, 프로그램 코드",
+  "The programmer wrote clean code for the app.",
+  2
+ ],
+ [
+  "program",
+  "v",
+  "프로그래밍하다",
+  "She programs robots for the factory.",
+  2
+ ],
+ [
+  "programmer",
+  "n",
+  "프로그래머",
+  "The programmer works on the mobile app.",
+  2
+ ],
+ [
+  "designer",
+  "n",
+  "디자이너",
+  "The designer updated the website layout.",
+  1
+ ],
+ [
+  "technical support",
+  "n",
+  "기술 지원",
+  "Technical support is available twenty-four hours.",
+  2
+ ],
+ [
+  "help desk",
+  "n",
+  "헬프 데스크",
+  "Call the help desk if the printer fails.",
+  2
+ ],
+ [
+  "ticket system",
+  "n",
+  "요청 접수 시스템",
+  "Report problems through the ticket system.",
+  3
+ ],
+ [
+  "troubleshoot",
+  "v",
+  "문제를 해결하다",
+  "The engineer troubleshoots the network problem.",
+  3
+ ],
+ [
+  "diagnose",
+  "v",
+  "진단하다",
+  "The technician diagnosed the faulty cable.",
+  3
+ ],
+ [
+  "configure",
+  "v",
+  "설정하다",
+  "Configure the printer before first use.",
+  3
+ ],
+ [
+  "configuration",
+  "n",
+  "구성, 설정",
+  "The system configuration was changed last night.",
+  3
+ ],
+ [
+  "compatible",
+  "adj",
+  "호환되는",
+  "Is this charger compatible with the tablet?",
+  2
+ ],
+ [
+  "compatibility",
+  "n",
+  "호환성",
+  "Check the compatibility before buying software.",
+  3
+ ],
+ [
+  "device",
+  "n",
+  "기기",
+  "Each employee receives one mobile device.",
+  1
+ ],
+ [
+  "smartphone",
+  "n",
+  "스마트폰",
+  "The smartphone battery lasts all day.",
+  1
+ ],
+ [
+  "tablet",
+  "n",
+  "태블릿",
+  "Take notes on the tablet during the meeting.",
+  1
+ ],
+ [
+  "laptop",
+  "n",
+  "노트북",
+  "She works on a laptop at the cafe.",
+  1
+ ],
+ [
+  "monitor",
+  "n",
+  "모니터",
+  "Two monitors help me compare files.",
+  1
+ ],
+ [
+  "keyboard",
+  "n",
+  "키보드",
+  "The keyboard is wireless and quiet.",
+  1
+ ],
+ [
+  "mouse",
+  "n",
+  "마우스",
+  "Click the mouse twice to open the folder.",
+  1
+ ],
+ [
+  "projector",
+  "n",
+  "프로젝터",
+  "The projector in room B is broken.",
+  2
+ ],
+ [
+  "scanner",
+  "n",
+  "스캐너",
+  "Scan the contract and email it to me.",
+  2
+ ],
+ [
+  "battery",
+  "n",
+  "배터리",
+  "The battery needs charging before the trip.",
+  1
+ ],
+ [
+  "charger",
+  "n",
+  "충전기",
+  "Please bring a charger to the seminar.",
+  1
+ ],
+ [
+  "storage capacity",
+  "n",
+  "저장 용량",
+  "The storage capacity of the server is limited.",
+  3
+ ],
+ [
+  "memory",
+  "n",
+  "메모리",
+  "Add more memory to speed up the computer.",
+  2
+ ],
+ [
+  "processor",
+  "n",
+  "처리 장치",
+  "The new processor runs faster.",
+  3
+ ],
+ [
+  "sensor",
+  "n",
+  "센서",
+  "The sensor detects movement in the hallway.",
+  2
+ ],
+ [
+  "wearable",
+  "n",
+  "웨어러블 기기",
+  "The company sells a wearable that tracks steps.",
+  3
+ ],
+ [
+  "gadget",
+  "n",
+  "기기, 소형 장치",
+  "She loves testing new gadgets.",
+  2
+ ],
+ [
+  "online",
+  "adj",
+  "온라인의",
+  "The online course starts next week.",
+  1
+ ],
+ [
+  "offline",
+  "adj",
+  "오프라인의",
+  "Save the file so you can work offline.",
+  2
+ ],
+ [
+  "digital",
+  "adj",
+  "디지털의",
+  "The digital version is free to download.",
+  1
+ ],
+ [
+  "paperless",
+  "adj",
+  "종이 없는",
+  "Our office is becoming paperless.",
+  2
+ ],
+ [
+  "secure",
+  "adj",
+  "안전한",
+  "Use a secure connection for online payment.",
+  2
+ ],
+ [
+  "encrypted",
+  "adj",
+  "암호화된",
+  "The file is encrypted and needs a password.",
+  3
+ ],
+ [
+  "streaming",
+  "n",
+  "스트리밍",
+  "Video streaming uses a lot of data.",
+  2
+ ],
+ [
+  "download",
+  "v",
+  "내려받다",
+  "Download the attachment before you open it.",
+  1
+ ],
+ [
+  "upload",
+  "v",
+  "올리다",
+  "Upload the photos to the shared folder.",
+  1
+ ],
+ [
+  "browse",
+  "v",
+  "검색하다, 둘러보다",
+  "Browse the catalog on the website.",
+  2
+ ],
+ [
+  "search engine optimization",
+  "n",
+  "검색 엔진 최적화",
+  "Search engine optimization brings more visitors.",
+  3
+ ],
+ [
+  "social network",
+  "n",
+  "소셜 네트워크",
+  "The social network connects our customers.",
+  2
+ ],
+ [
+  "mobile payment",
+  "n",
+  "모바일 결제",
+  "Mobile payment is faster than cash.",
+  2
+ ],
+ [
+  "e-commerce",
+  "n",
+  "전자 상거래",
+  "E-commerce sales doubled in one year.",
+  2
+ ],
+ [
+  "e-ticket",
+  "n",
+  "전자 티켓",
+  "Show your e-ticket on your phone.",
+  2
+ ],
+ [
+  "digital signature",
+  "n",
+  "전자 서명",
+  "A digital signature makes the contract valid.",
+  3
+ ],
+ [
+  "online form",
+  "n",
+  "온라인 양식",
+  "Fill out the online form before the deadline.",
+  1
+ ],
+ [
+  "video conference",
+  "n",
+  "화상 회의",
+  "The video conference starts at ten.",
+  2
+ ],
+ [
+  "screen sharing",
+  "n",
+  "화면 공유",
+  "Screen sharing helped us review the slides.",
+  3
+ ],
+ [
+  "technical term",
+  "n",
+  "전문 용어",
+  "Avoid technical terms when speaking to customers.",
+  3
+ ],
+ [
+  "innovation",
+  "n",
+  "혁신",
+  "Innovation keeps the company competitive.",
+  3
+ ],
+ [
+  "innovative",
+  "adj",
+  "혁신적인",
+  "The innovative design won an award.",
+  3
+ ],
+ [
+  "prototype software",
+  "n",
+  "시험용 소프트웨어",
+  "The team is testing a prototype software.",
+  3
+ ],
+ [
+  "beta version",
+  "n",
+  "베타 버전",
+  "Users can join the beta version for free.",
+  3
+ ],
+ [
+  "sync",
+  "v",
+  "동기화하다",
+  "Sync your calendar with your phone.",
+  3
+ ],
+ [
+  "synchronize",
+  "v",
+  "동기화하다",
+  "Synchronize the files before you leave.",
+  3
+ ],
+ [
+  "notification",
+  "n",
+  "알림",
+  "Turn on notifications to get updates.",
+  2
+ ],
+ [
+  "pop-up blocker",
+  "n",
+  "팝업 차단기",
+  "The pop-up blocker stopped the ad.",
+  3
+ ],
+ [
+  "spam",
+  "n",
+  "스팸",
+  "Spam filters moved the message to the junk folder.",
+  1
+ ],
+ [
+  "inbox",
+  "n",
+  "받은 편지함",
+  "Check your inbox for the reply.",
+  1
+ ],
+ [
+  "draft folder",
+  "n",
+  "임시 저장 폴더",
+  "The email is saved in the draft folder.",
+  2
+ ],
+ [
+  "mailbox",
+  "n",
+  "우편함, 메일함",
+  "Your mailbox is full.",
+  2
+ ],
+ [
+  "password reset",
+  "n",
+  "비밀번호 재설정",
+  "Request a password reset if you forget it.",
+  2
+ ],
+ [
+  "software license",
+  "n",
+  "소프트웨어 사용권",
+  "The software license covers five users.",
+  3
+ ],
+ [
+  "technical manual",
+  "n",
+  "기술 설명서",
+  "The technical manual explains each function.",
+  3
+ ],
+ [
+  "tech support",
+  "n",
+  "기술 지원",
+  "Tech support will call you back soon.",
+  2
+ ],
+ [
+  "digital transformation",
+  "n",
+  "디지털 전환",
+  "Digital transformation changed our sales process.",
+  3
+ ],
+ [
+  "productivity tool",
+  "n",
+  "생산성 도구",
+  "A productivity tool helps track deadlines.",
+  3
+ ],
+ [
+  "workflow",
+  "n",
+  "업무 흐름",
+  "The new workflow saves two hours each day.",
+  3
+ ],
+ [
+  "dashboard",
+  "n",
+  "대시보드",
+  "The dashboard shows sales in real time.",
+  2
+ ],
+ [
+  "report generator",
+  "n",
+  "보고서 생성기",
+  "The report generator creates charts automatically.",
+  3
+ ]
+]

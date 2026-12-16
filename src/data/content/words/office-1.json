@@ -1,0 +1,730 @@
+[
+ [
+  "schedule",
+  "n",
+  "일정",
+  "The meeting schedule changed at the last minute.",
+  2
+ ],
+ [
+  "deadline",
+  "n",
+  "마감 기한",
+  "The report deadline is next Friday.",
+  2
+ ],
+ [
+  "colleague",
+  "n",
+  "동료",
+  "My colleague helped me prepare the slides.",
+  2
+ ],
+ [
+  "manager",
+  "n",
+  "관리자",
+  "The manager approved my vacation request.",
+  2
+ ],
+ [
+  "department",
+  "n",
+  "부서",
+  "She moved to the sales department last year.",
+  3
+ ],
+ [
+  "employee",
+  "n",
+  "직원",
+  "Every employee must wear an ID badge.",
+  2
+ ],
+ [
+  "employer",
+  "n",
+  "고용주",
+  "The employer offers free lunch on Fridays.",
+  2
+ ],
+ [
+  "position",
+  "n",
+  "직위, 일자리",
+  "He applied for a position in marketing.",
+  2
+ ],
+ [
+  "hire",
+  "v",
+  "고용하다",
+  "The company plans to hire ten new engineers.",
+  1
+ ],
+ [
+  "resign",
+  "v",
+  "사직하다",
+  "She decided to resign after five years.",
+  1
+ ],
+ [
+  "salary",
+  "n",
+  "급여",
+  "Her salary increased by five percent.",
+  1
+ ],
+ [
+  "benefit",
+  "n",
+  "혜택, 복리후생",
+  "Health insurance is one of the main benefits.",
+  2
+ ],
+ [
+  "interview",
+  "n",
+  "면접",
+  "The job interview lasted about thirty minutes.",
+  2
+ ],
+ [
+  "resume",
+  "n",
+  "이력서",
+  "Please send your resume by email.",
+  1
+ ],
+ [
+  "experience",
+  "n",
+  "경력, 경험",
+  "She has three years of experience in sales.",
+  3
+ ],
+ [
+  "skill",
+  "n",
+  "기술, 능력",
+  "Good communication is an important skill.",
+  1
+ ],
+ [
+  "train",
+  "v",
+  "교육하다",
+  "New staff will be trained next week.",
+  1
+ ],
+ [
+  "assign",
+  "v",
+  "배정하다",
+  "The manager assigned me to a new project.",
+  1
+ ],
+ [
+  "task",
+  "n",
+  "업무, 과제",
+  "Each task must be finished by Friday.",
+  1
+ ],
+ [
+  "project",
+  "n",
+  "프로젝트",
+  "The project team meets every Monday morning.",
+  2
+ ],
+ [
+  "budget",
+  "n",
+  "예산",
+  "We need to reduce our travel budget.",
+  1
+ ],
+ [
+  "approve",
+  "v",
+  "승인하다",
+  "The director approved the purchase order.",
+  2
+ ],
+ [
+  "reject",
+  "v",
+  "거절하다, 반려하다",
+  "The committee rejected the proposal.",
+  1
+ ],
+ [
+  "proposal",
+  "n",
+  "제안서",
+  "I sent the proposal to the client yesterday.",
+  2
+ ],
+ [
+  "report",
+  "n",
+  "보고서",
+  "Please write a short report about the event.",
+  1
+ ],
+ [
+  "revise",
+  "v",
+  "수정하다",
+  "Please revise the draft before printing.",
+  1
+ ],
+ [
+  "submit",
+  "v",
+  "제출하다",
+  "Submit your expense forms by the end of the month.",
+  1
+ ],
+ [
+  "attend",
+  "v",
+  "참석하다",
+  "All staff must attend the safety training.",
+  1
+ ],
+ [
+  "agenda",
+  "n",
+  "안건, 의제",
+  "The agenda includes three main topics.",
+  1
+ ],
+ [
+  "conference",
+  "n",
+  "회의, 학회",
+  "The annual conference will be held in Busan.",
+  3
+ ],
+ [
+  "negotiate",
+  "v",
+  "협상하다",
+  "We will negotiate the price next week.",
+  2
+ ],
+ [
+  "contract",
+  "n",
+  "계약서",
+  "The contract expires at the end of the year.",
+  2
+ ],
+ [
+  "client",
+  "n",
+  "고객, 거래처",
+  "Our client is very happy with the new design.",
+  1
+ ],
+ [
+  "customer",
+  "n",
+  "손님, 소비자",
+  "The customer asked for a full refund.",
+  2
+ ],
+ [
+  "supplier",
+  "n",
+  "공급업체",
+  "The supplier delivers parts every Tuesday.",
+  2
+ ],
+ [
+  "inventory",
+  "n",
+  "재고",
+  "We checked the inventory before the sale.",
+  2
+ ],
+ [
+  "warehouse",
+  "n",
+  "창고",
+  "The warehouse is located near the port.",
+  2
+ ],
+ [
+  "shipment",
+  "n",
+  "배송품, 선적",
+  "The shipment arrived two days late.",
+  2
+ ],
+ [
+  "order",
+  "n",
+  "주문",
+  "I placed an order for twenty chairs.",
+  1
+ ],
+ [
+  "invoice",
+  "n",
+  "송장, 청구서",
+  "Please pay the invoice within thirty days.",
+  2
+ ],
+ [
+  "refund",
+  "n",
+  "환불",
+  "You will receive a refund within five days.",
+  1
+ ],
+ [
+  "discount",
+  "n",
+  "할인",
+  "Students get a ten percent discount.",
+  2
+ ],
+ [
+  "expense",
+  "n",
+  "비용, 지출",
+  "Travel expenses are paid by the company.",
+  2
+ ],
+ [
+  "profit",
+  "n",
+  "이익",
+  "The company made a large profit this year.",
+  1
+ ],
+ [
+  "revenue",
+  "n",
+  "매출",
+  "Revenue rose sharply in the third quarter.",
+  2
+ ],
+ [
+  "cost",
+  "n",
+  "비용, 원가",
+  "The cost of materials has gone up.",
+  1
+ ],
+ [
+  "quality",
+  "n",
+  "품질",
+  "The quality of this product is excellent.",
+  2
+ ],
+ [
+  "improve",
+  "v",
+  "개선하다",
+  "We want to improve our customer service.",
+  2
+ ],
+ [
+  "increase",
+  "v",
+  "증가하다, 늘리다",
+  "Sales increased during the holiday season.",
+  2
+ ],
+ [
+  "decrease",
+  "v",
+  "감소하다, 줄이다",
+  "Prices decreased after the summer.",
+  2
+ ],
+ [
+  "achieve",
+  "v",
+  "달성하다",
+  "The team achieved its goal ahead of schedule.",
+  2
+ ],
+ [
+  "goal",
+  "n",
+  "목표",
+  "My goal is to finish the course by June.",
+  1
+ ],
+ [
+  "priority",
+  "n",
+  "우선순위",
+  "Safety is our top priority.",
+  2
+ ],
+ [
+  "available",
+  "adj",
+  "이용 가능한, 시간이 되는",
+  "Is this size available in blue?",
+  2
+ ],
+ [
+  "competitor",
+  "n",
+  "경쟁사, 경쟁자",
+  "Our competitor opened a new store nearby.",
+  3
+ ],
+ [
+  "market",
+  "n",
+  "시장",
+  "The company is entering the Asian market.",
+  1
+ ],
+ [
+  "department store",
+  "n",
+  "백화점",
+  "We bought the gifts at a department store downtown.",
+  3
+ ],
+ [
+  "personnel",
+  "n",
+  "인사부, 직원들",
+  "The personnel office updates the staff records.",
+  2
+ ],
+ [
+  "supervisor",
+  "n",
+  "감독자, 상사",
+  "My supervisor reviews my work every week.",
+  3
+ ],
+ [
+  "shift",
+  "n",
+  "교대 근무",
+  "She works the night shift on weekends.",
+  1
+ ],
+ [
+  "overtime",
+  "n",
+  "초과 근무",
+  "Overtime pay is higher than regular pay.",
+  2
+ ],
+ [
+  "vacancy",
+  "n",
+  "공석, 빈자리",
+  "There is a vacancy in the accounting team.",
+  2
+ ],
+ [
+  "message",
+  "n",
+  "메시지",
+  "I left a message for the director.",
+  2
+ ],
+ [
+  "reply",
+  "v",
+  "답장하다",
+  "Please reply to this email by Thursday.",
+  1
+ ],
+ [
+  "respond",
+  "v",
+  "응답하다",
+  "The support team will respond within one day.",
+  2
+ ],
+ [
+  "inform",
+  "v",
+  "알리다",
+  "We will inform you of any changes.",
+  1
+ ],
+ [
+  "notify",
+  "v",
+  "통지하다",
+  "You will be notified by text message.",
+  1
+ ],
+ [
+  "confirm",
+  "v",
+  "확인하다, 확정하다",
+  "Please confirm your attendance by Monday.",
+  2
+ ],
+ [
+  "inquire",
+  "v",
+  "문의하다",
+  "Guests may inquire about tours at the desk.",
+  2
+ ],
+ [
+  "inquiry",
+  "n",
+  "문의",
+  "Thank you for your inquiry about the course.",
+  2
+ ],
+ [
+  "attach",
+  "v",
+  "첨부하다",
+  "I attached the file to this email.",
+  1
+ ],
+ [
+  "attachment",
+  "n",
+  "첨부 파일",
+  "The attachment is too large to open.",
+  3
+ ],
+ [
+  "forward",
+  "v",
+  "전달하다",
+  "Please forward the email to the whole team.",
+  2
+ ],
+ [
+  "regarding",
+  "prep",
+  "~에 관하여",
+  "I am writing regarding your recent order.",
+  2
+ ],
+ [
+  "apologize",
+  "v",
+  "사과하다",
+  "We apologize for the inconvenience.",
+  2
+ ],
+ [
+  "cooperation",
+  "n",
+  "협조, 협력",
+  "Thank you for your cooperation.",
+  3
+ ],
+ [
+  "announce",
+  "v",
+  "발표하다, 알리다",
+  "The company will announce the results on Friday.",
+  2
+ ],
+ [
+  "announcement",
+  "n",
+  "발표, 공지",
+  "The announcement was made during lunch.",
+  3
+ ],
+ [
+  "update",
+  "n",
+  "최신 정보",
+  "Please send me an update on the project.",
+  1
+ ],
+ [
+  "extension",
+  "n",
+  "내선 번호, 연장",
+  "Call me at extension 204.",
+  2
+ ],
+ [
+  "participate",
+  "v",
+  "참여하다",
+  "Everyone should participate in the discussion.",
+  3
+ ],
+ [
+  "present",
+  "v",
+  "발표하다, 제시하다",
+  "She will present the new plan tomorrow.",
+  2
+ ],
+ [
+  "presentation",
+  "n",
+  "발표",
+  "The presentation lasted twenty minutes.",
+  3
+ ],
+ [
+  "discuss",
+  "v",
+  "논의하다",
+  "Let us discuss the budget during the meeting.",
+  2
+ ],
+ [
+  "suggest",
+  "v",
+  "제안하다",
+  "I suggest we meet on Wednesday.",
+  2
+ ],
+ [
+  "agree",
+  "v",
+  "동의하다",
+  "The team agreed to the new schedule.",
+  1
+ ],
+ [
+  "consider",
+  "v",
+  "고려하다",
+  "We are considering a different location.",
+  2
+ ],
+ [
+  "recommend",
+  "v",
+  "추천하다",
+  "I recommend this hotel for families.",
+  2
+ ],
+ [
+  "recommendation",
+  "n",
+  "추천",
+  "Thank you for your recommendation.",
+  3
+ ],
+ [
+  "feedback",
+  "n",
+  "피드백, 의견",
+  "Please give us feedback on the training.",
+  2
+ ],
+ [
+  "comment",
+  "n",
+  "의견, 댓글",
+  "The manager made a few comments on the draft.",
+  2
+ ],
+ [
+  "clarify",
+  "v",
+  "분명히 하다",
+  "Could you clarify the instructions?",
+  2
+ ],
+ [
+  "arrange",
+  "v",
+  "마련하다, 준비하다",
+  "I will arrange a meeting room for Monday.",
+  2
+ ],
+ [
+  "postpone",
+  "v",
+  "연기하다",
+  "The concert was postponed because of the storm.",
+  2
+ ],
+ [
+  "reschedule",
+  "v",
+  "일정을 변경하다",
+  "We need to reschedule the interview.",
+  3
+ ],
+ [
+  "remind",
+  "v",
+  "상기시키다",
+  "Please remind me to call the client.",
+  1
+ ],
+ [
+  "sender",
+  "n",
+  "발신자",
+  "The sender of the email is unknown.",
+  1
+ ],
+ [
+  "recipient",
+  "n",
+  "수신자",
+  "The recipient must sign the form.",
+  2
+ ],
+ [
+  "address",
+  "n",
+  "주소",
+  "Please confirm your mailing address.",
+  2
+ ],
+ [
+  "phone number",
+  "n",
+  "전화번호",
+  "What is your phone number?",
+  3
+ ],
+ [
+  "voicemail",
+  "n",
+  "음성 메시지",
+  "I left a voicemail for her this morning.",
+  2
+ ],
+ [
+  "conversation",
+  "n",
+  "대화",
+  "Our conversation lasted for an hour.",
+  3
+ ],
+ [
+  "translate",
+  "v",
+  "번역하다",
+  "Can you translate this letter into English?",
+  2
+ ],
+ [
+  "interpret",
+  "v",
+  "통역하다, 해석하다",
+  "A professional interpreter helped us at the meeting.",
+  2
+ ]
+]

@@ -3,7 +3,7 @@ import { saveSettings, setTaskDone } from '../lib/actions.js';
 import { diffDays } from '../lib/dates.js';
 import { currentPlan } from '../lib/planState.js';
 import { PHASES, completionOf } from '../lib/plan.js';
-import { WORDS } from '../data/words.js';
+import { WORDS } from '../data/index.js';
 
 const HOUR_OPTIONS = [0.5, 1, 1.5, 2, 2.5, 3, 4, 5, 6];
 

@@ -1,0 +1,1502 @@
+[
+ {
+  "id": "p5-0101",
+  "type": "시제",
+  "q": "The warehouse manager ______ the inventory count every Monday morning.",
+  "c": [
+   "conducts",
+   "conducted",
+   "has conducted",
+   "will be conducting"
+  ],
+  "a": 0,
+  "ex": "every Monday는 반복되는 습관을 나타내므로 현재 시제 conducts가 맞습니다.",
+  "part": "5",
+  "difficulty": 1
+ },
+ {
+  "id": "p5-0102",
+  "type": "시제",
+  "q": "Our flight ______ at 7 a.m. tomorrow, so we need to leave the hotel early.",
+  "c": [
+   "departs",
+   "departed",
+   "has departed",
+   "departing"
+  ],
+  "a": 0,
+  "ex": "tomorrow와 함께 정해진 일정을 말할 때는 현재 시제 departs를 씁니다(미래 대신 현재).",
+  "part": "5",
+  "difficulty": 1
+ },
+ {
+  "id": "p5-0103",
+  "type": "시제",
+  "q": "By next year, the company ______ its headquarters to Busan.",
+  "c": [
+   "will have moved",
+   "moves",
+   "moved",
+   "is moving"
+  ],
+  "a": 0,
+  "ex": "By next year는 미래의 완료 시점을 나타내므로 미래완료 will have moved가 맞습니다.",
+  "part": "5",
+  "difficulty": 1
+ },
+ {
+  "id": "p5-0104",
+  "type": "시제",
+  "q": "When I called the office yesterday, nobody ______ the phone.",
+  "c": [
+   "answered",
+   "answers",
+   "has answered",
+   "is answering"
+  ],
+  "a": 0,
+  "ex": "yesterday라는 과거 시점의 사건이므로 과거형 answered가 맞습니다.",
+  "part": "5",
+  "difficulty": 1
+ },
+ {
+  "id": "p5-0105",
+  "type": "시제",
+  "q": "The new restaurant ______ since it opened last spring.",
+  "c": [
+   "has been very popular",
+   "was very popular since",
+   "is very popular since",
+   "will be very popular since"
+  ],
+  "a": 0,
+  "ex": "since 뒤에 과거 시점이 있고 지금까지 이어지는 상태는 현재완료 has been이 맞습니다.",
+  "part": "5",
+  "difficulty": 1
+ },
+ {
+  "id": "p5-0106",
+  "type": "수 일치",
+  "q": "Either the manager or the assistants ______ responsible for the final report.",
+  "c": [
+   "are",
+   "is",
+   "has been",
+   "be"
+  ],
+  "a": 0,
+  "ex": "either A or B에서는 가까운 주어(assistants, 복수)에 동사를 맞춥니다. 따라서 are가 맞습니다.",
+  "part": "5",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-0107",
+  "type": "수 일치",
+  "q": "Each of the new products ______ tested before it is sold.",
+  "c": [
+   "is",
+   "are",
+   "were",
+   "be"
+  ],
+  "a": 0,
+  "ex": "Each of 뒤에는 단수 동사가 옵니다. 따라서 is가 맞습니다.",
+  "part": "5",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-0108",
+  "type": "수 일치",
+  "q": "The information in these reports ______ confidential.",
+  "c": [
+   "is",
+   "are",
+   "be",
+   "has been"
+  ],
+  "a": 0,
+  "ex": "주어 핵심 명사 information은 셀 수 없는 단수 명사이므로 단수 동사 is가 맞습니다. these reports는 수식어구입니다.",
+  "part": "5",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-0109",
+  "type": "수 일치",
+  "q": "Most of the equipment ______ been moved to the new building.",
+  "c": [
+   "has",
+   "have",
+   "having",
+   "is to"
+  ],
+  "a": 0,
+  "ex": "Most of 뒤에 단수 명사(equipment)가 오면 단수 동사를 씁니다. 따라서 has가 맞습니다.",
+  "part": "5",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-0110",
+  "type": "수 일치",
+  "q": "Half of the employees ______ planning to attend the seminar.",
+  "c": [
+   "are",
+   "is",
+   "was",
+   "be"
+  ],
+  "a": 0,
+  "ex": "Half of 뒤에 복수 명사(employees)가 오면 복수 동사를 씁니다.",
+  "part": "5",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-0111",
+  "type": "대명사",
+  "q": "The board members themselves ______ the decision last week.",
+  "c": [
+   "made",
+   "make",
+   "making",
+   "makes"
+  ],
+  "a": 0,
+  "ex": "문장의 주어 The board members 뒤에 과거 시점 last week이 있으므로 과거형 made가 맞습니다.",
+  "part": "5",
+  "difficulty": 1
+ },
+ {
+  "id": "p5-0112",
+  "type": "대명사",
+  "q": "Ms. Kim asked ______ assistant to prepare the slides.",
+  "c": [
+   "her",
+   "she",
+   "hers",
+   "herself"
+  ],
+  "a": 0,
+  "ex": "assistant를 꾸미는 소유격 자리이므로 her가 맞습니다.",
+  "part": "5",
+  "difficulty": 1
+ },
+ {
+  "id": "p5-0113",
+  "type": "대명사",
+  "q": "Please send the contracts to Mr. Park and ______ before Friday.",
+  "c": [
+   "me",
+   "I",
+   "my",
+   "mine"
+  ],
+  "a": 0,
+  "ex": "전치사 to의 목적어 자리이므로 목적격 me가 맞습니다.",
+  "part": "5",
+  "difficulty": 1
+ },
+ {
+  "id": "p5-0114",
+  "type": "대명사",
+  "q": "The sales team reviewed the figures, and ______ found a small error.",
+  "c": [
+   "it",
+   "they",
+   "them",
+   "their"
+  ],
+  "a": 1,
+  "ex": "the sales team은 집합 명사로 팀원들을 가리키므로 복수 대명사 they가 맞습니다.",
+  "part": "5",
+  "difficulty": 1
+ },
+ {
+  "id": "p5-0115",
+  "type": "대명사",
+  "q": "Our company offers ______ a free breakfast every Thursday.",
+  "c": [
+   "employees",
+   "employee",
+   "employing",
+   "employed"
+  ],
+  "a": 0,
+  "ex": "offers의 간접목적어 자리에 복수 명사 employees가 와서 'employees ... a free breakfast' 구조가 됩니다.",
+  "part": "5",
+  "difficulty": 1
+ },
+ {
+  "id": "p5-0116",
+  "type": "전치사",
+  "q": "The meeting was held ______ the main conference room on the fifth floor.",
+  "c": [
+   "in",
+   "at",
+   "on",
+   "to"
+  ],
+  "a": 0,
+  "ex": "회의실처럼 넓은 공간 안에서 열린다는 의미이므로 in이 맞습니다.",
+  "part": "5",
+  "difficulty": 1
+ },
+ {
+  "id": "p5-0117",
+  "type": "전치사",
+  "q": "Please submit your timesheet ______ Friday afternoon.",
+  "c": [
+   "by",
+   "until",
+   "during",
+   "within"
+  ],
+  "a": 0,
+  "ex": "제출 기한을 나타낼 때는 by를 씁니다(금요일 오후까지).",
+  "part": "5",
+  "difficulty": 1
+ },
+ {
+  "id": "p5-0118",
+  "type": "전치사",
+  "q": "The store is open ______ 9 a.m. to 8 p.m. every day.",
+  "c": [
+   "from",
+   "since",
+   "during",
+   "until"
+  ],
+  "a": 0,
+  "ex": "시작과 끝을 함께 말할 때 from A to B 형태를 씁니다.",
+  "part": "5",
+  "difficulty": 1
+ },
+ {
+  "id": "p5-0119",
+  "type": "전치사",
+  "q": "The new policy applies ______ all full-time employees.",
+  "c": [
+   "to",
+   "for",
+   "at",
+   "on"
+  ],
+  "a": 0,
+  "ex": "apply to ~에 적용되다는 고정된 짝입니다.",
+  "part": "5",
+  "difficulty": 1
+ },
+ {
+  "id": "p5-0120",
+  "type": "전치사",
+  "q": "Sales increased ______ nearly twenty percent compared with last year.",
+  "c": [
+   "by",
+   "to",
+   "for",
+   "with"
+  ],
+  "a": 0,
+  "ex": "증가 폭을 나타낼 때는 by를 씁니다.",
+  "part": "5",
+  "difficulty": 1
+ },
+ {
+  "id": "p5-0121",
+  "type": "전치사",
+  "q": "The shipment will arrive ______ the end of this week.",
+  "c": [
+   "by",
+   "until",
+   "during",
+   "with"
+  ],
+  "a": 0,
+  "ex": "도착 기한을 나타내는 by(~까지는)가 맞습니다.",
+  "part": "5",
+  "difficulty": 1
+ },
+ {
+  "id": "p5-0122",
+  "type": "전치사",
+  "q": "Our office is ______ the second floor of the building.",
+  "c": [
+   "on",
+   "at",
+   "in",
+   "by"
+  ],
+  "a": 0,
+  "ex": "층을 나타내는 on the second floor가 맞습니다.",
+  "part": "5",
+  "difficulty": 1
+ },
+ {
+  "id": "p5-0123",
+  "type": "전치사",
+  "q": "All staff must wear name badges ______ the premises.",
+  "c": [
+   "on",
+   "in",
+   "at",
+   "into"
+  ],
+  "a": 0,
+  "ex": "on the premises(구내에서)는 고정된 표현입니다.",
+  "part": "5",
+  "difficulty": 1
+ },
+ {
+  "id": "p5-0124",
+  "type": "전치사",
+  "q": "The director will be available ______ the afternoon for questions.",
+  "c": [
+   "in",
+   "on",
+   "at",
+   "during"
+  ],
+  "a": 0,
+  "ex": "the afternoon(오후)처럼 하루의 일부를 나타낼 때는 in을 씁니다.",
+  "part": "5",
+  "difficulty": 1
+ },
+ {
+  "id": "p5-0125",
+  "type": "전치사",
+  "q": "Please contact the help desk ______ any technical problems.",
+  "c": [
+   "about",
+   "of",
+   "with",
+   "for"
+  ],
+  "a": 0,
+  "ex": "문제에 관해 연락한다는 의미로 about이 맞습니다.",
+  "part": "5",
+  "difficulty": 1
+ },
+ {
+  "id": "p5-0126",
+  "type": "품사",
+  "q": "The manager gave a ______ explanation of the new schedule.",
+  "c": [
+   "clear",
+   "clearly",
+   "clearance",
+   "clearing"
+  ],
+  "a": 0,
+  "ex": "명사 explanation을 꾸미는 형용사 clear가 맞습니다.",
+  "part": "5",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-0127",
+  "type": "품사",
+  "q": "The software is ______ compatible with most smartphones.",
+  "c": [
+   "fully",
+   "full",
+   "fullness",
+   "fulfill"
+  ],
+  "a": 0,
+  "ex": "형용사 compatible을 꾸미는 부사 fully가 맞습니다.",
+  "part": "5",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-0128",
+  "type": "품사",
+  "q": "The ______ of the bridge will take about six months.",
+  "c": [
+   "construction",
+   "construct",
+   "constructed",
+   "constructive"
+  ],
+  "a": 0,
+  "ex": "정관사 The 뒤에서 주어가 되는 명사 construction(공사)이 맞습니다.",
+  "part": "5",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-0129",
+  "type": "품사",
+  "q": "Our product line is ______ for young professionals.",
+  "c": [
+   "designed",
+   "design",
+   "designing",
+   "designer"
+  ],
+  "a": 0,
+  "ex": "be designed for ~를 위해 설계되다는 수동 형태입니다.",
+  "part": "5",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-0130",
+  "type": "품사",
+  "q": "The applicant showed ______ knowledge of accounting software.",
+  "c": [
+   "considerable",
+   "considerably",
+   "consider",
+   "considered"
+  ],
+  "a": 0,
+  "ex": "명사 knowledge를 꾸미는 형용사 considerable(상당한)이 맞습니다.",
+  "part": "5",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-0131",
+  "type": "품사",
+  "q": "Please read the terms of service ______ before you sign.",
+  "c": [
+   "carefully",
+   "careful",
+   "care",
+   "carefulness"
+  ],
+  "a": 0,
+  "ex": "동사 read를 꾸미는 부사 carefully가 맞습니다.",
+  "part": "5",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-0132",
+  "type": "품사",
+  "q": "The new employee adapted ______ to the team.",
+  "c": [
+   "quickly",
+   "quick",
+   "quickness",
+   "quicken"
+  ],
+  "a": 0,
+  "ex": "동사 adapted를 꾸미는 부사 quickly가 맞습니다.",
+  "part": "5",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-0133",
+  "type": "품사",
+  "q": "Your ______ to the survey will help us improve the service.",
+  "c": [
+   "response",
+   "respond",
+   "responsive",
+   "responsively"
+  ],
+  "a": 0,
+  "ex": "소유격 Your 뒤에 오는 명사 response가 맞습니다.",
+  "part": "5",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-0134",
+  "type": "접속사",
+  "q": "______ the printer is repaired, please use the one in the lounge.",
+  "c": [
+   "Until",
+   "Since",
+   "Unless",
+   "Although"
+  ],
+  "a": 0,
+  "ex": "프린터가 고쳐질 때까지라는 의미이므로 Until이 맞습니다.",
+  "part": "5",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-0135",
+  "type": "접속사",
+  "q": "We will postpone the launch ______ the new software is fully tested.",
+  "c": [
+   "until",
+   "during",
+   "although",
+   "since"
+  ],
+  "a": 0,
+  "ex": "테스트가 끝날 때까지 연기한다는 의미이므로 until이 맞습니다.",
+  "part": "5",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-0136",
+  "type": "접속사",
+  "q": "The team finished the project early ______ it had fewer resources.",
+  "c": [
+   "even though",
+   "because of",
+   "so",
+   "unless"
+  ],
+  "a": 0,
+  "ex": "자원이 적었지만(대조) 일찍 끝냈다는 의미이므로 even though가 맞습니다.",
+  "part": "5",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-0137",
+  "type": "접속사",
+  "q": "Ask the receptionist for directions ______ you get lost in the building.",
+  "c": [
+   "if",
+   "unless",
+   "though",
+   "whether"
+  ],
+  "a": 0,
+  "ex": "길을 잃는 것이 조건이므로 if가 맞습니다.",
+  "part": "5",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-0138",
+  "type": "접속사",
+  "q": "The seminar was canceled ______ there were too few registrations.",
+  "c": [
+   "because",
+   "although",
+   "unless",
+   "until"
+  ],
+  "a": 0,
+  "ex": "등록자가 적었다는 것이 취소의 이유이므로 because가 맞습니다.",
+  "part": "5",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-0139",
+  "type": "접속사",
+  "q": "Both the sales manager ______ the marketing director attended the workshop.",
+  "c": [
+   "and",
+   "or",
+   "but",
+   "nor"
+  ],
+  "a": 0,
+  "ex": "both A and B(A와 B 둘 다)의 짝이 맞습니다.",
+  "part": "5",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-0140",
+  "type": "접속사",
+  "q": "Send me the updated figures ______ I can finish the report today.",
+  "c": [
+   "so that",
+   "although",
+   "unless",
+   "whereas"
+  ],
+  "a": 0,
+  "ex": "목적을 나타내는 so that(~하도록)이 맞습니다.",
+  "part": "5",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-0141",
+  "type": "관계사",
+  "q": "The consultant ______ we hired last year has offered to help again.",
+  "c": [
+   "whom",
+   "who",
+   "which",
+   "whose"
+  ],
+  "a": 0,
+  "ex": "사람 선행사 consultant가 뒤 절에서 목적어 역할을 하므로 목적격 whom이 맞습니다. 여기서는 whom이 정답입니다.",
+  "part": "5",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-0142",
+  "type": "관계사",
+  "q": "The report ______ was submitted late has been revised.",
+  "c": [
+   "that",
+   "whom",
+   "where",
+   "when"
+  ],
+  "a": 0,
+  "ex": "사물 선행사 report가 뒤 절에서 주어 역할을 하므로 that(또는 which)이 맞습니다.",
+  "part": "5",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-0143",
+  "type": "관계사",
+  "q": "This is the office ______ the training sessions are held.",
+  "c": [
+   "where",
+   "which",
+   "who",
+   "whose"
+  ],
+  "a": 0,
+  "ex": "장소 선행사 office 뒤에 완전한 절이 오므로 관계부사 where가 맞습니다.",
+  "part": "5",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-0144",
+  "type": "관계사",
+  "q": "Mr. Lee, ______ office is on the fourth floor, will answer your questions.",
+  "c": [
+   "whose",
+   "who",
+   "which",
+   "whom"
+  ],
+  "a": 0,
+  "ex": "뒤에 명사 office가 바로 와서 소유를 나타내므로 whose가 맞습니다.",
+  "part": "5",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-0145",
+  "type": "관계사",
+  "q": "The month ______ we launch the product is still undecided.",
+  "c": [
+   "when",
+   "where",
+   "which",
+   "why"
+  ],
+  "a": 0,
+  "ex": "시간 선행사 month 뒤에 완전한 절이 오므로 관계부사 when이 맞습니다.",
+  "part": "5",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-0146",
+  "type": "관계사",
+  "q": "Customers ______ order online will receive a discount code.",
+  "c": [
+   "who",
+   "whom",
+   "which",
+   "whose"
+  ],
+  "a": 0,
+  "ex": "사람 선행사 Customers 뒤에 동사 order가 오므로 주격 who가 맞습니다.",
+  "part": "5",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-0147",
+  "type": "수동태",
+  "q": "The new branch ______ by the city council last month.",
+  "c": [
+   "was approved",
+   "approved",
+   "has approved",
+   "is approving"
+  ],
+  "a": 0,
+  "ex": "지점이 승인을 받은 것이므로 수동태 과거형 was approved가 맞습니다.",
+  "part": "5",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-0148",
+  "type": "수동태",
+  "q": "Tickets for the seminar ______ at the front desk.",
+  "c": [
+   "are sold",
+   "sell",
+   "are selling",
+   "sold"
+  ],
+  "a": 0,
+  "ex": "티켓이 팔리는 대상이므로 수동태 are sold가 맞습니다.",
+  "part": "5",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-0149",
+  "type": "수동태",
+  "q": "The invoice must ______ within thirty days of receipt.",
+  "c": [
+   "be paid",
+   "pay",
+   "be paying",
+   "paying"
+  ],
+  "a": 0,
+  "ex": "조동사 must 뒤에는 동사원형이 오며, 청구서가 지불되는 대상이므로 be paid가 맞습니다.",
+  "part": "5",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-0150",
+  "type": "수동태",
+  "q": "The factory ______ in 1985 and expanded twice since then.",
+  "c": [
+   "was built",
+   "built",
+   "has built",
+   "is building"
+  ],
+  "a": 0,
+  "ex": "공장이 지어진 것이므로 수동태 was built가 맞습니다. 1985라는 과거 시점과 함께 씁니다.",
+  "part": "5",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-0151",
+  "type": "수동태",
+  "q": "All employees are ______ to read the safety manual before Monday.",
+  "c": [
+   "required",
+   "require",
+   "requiring",
+   "requirement"
+  ],
+  "a": 0,
+  "ex": "be required to ~해야 한다는 수동 표현입니다.",
+  "part": "5",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-0152",
+  "type": "수동태",
+  "q": "The keys to the storage room ______ by the security guard.",
+  "c": [
+   "are kept",
+   "keep",
+   "are keeping",
+   "kept"
+  ],
+  "a": 0,
+  "ex": "열쇠가 보관되는 대상이므로 수동태 are kept가 맞습니다.",
+  "part": "5",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-0153",
+  "type": "조동사",
+  "q": "You ______ bring your ID card to enter the building after 6 p.m.",
+  "c": [
+   "should",
+   "must",
+   "would",
+   "might"
+  ],
+  "a": 0,
+  "ex": "권고 의미로 should가 자연스럽습니다. 문맥상 출입 규정 안내로 조언하는 표현입니다.",
+  "part": "5",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-0154",
+  "type": "조동사",
+  "q": "The report ______ be ready by noon, but it may take longer.",
+  "c": [
+   "should",
+   "must",
+   "would",
+   "did"
+  ],
+  "a": 0,
+  "ex": "예상과 가능성을 말할 때 should를 씁니다(정오까지 준비될 것으로 예상).",
+  "part": "5",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-0155",
+  "type": "조동사",
+  "q": "If the weather is bad, the event ______ be moved indoors.",
+  "c": [
+   "will",
+   "would",
+   "did",
+   "does"
+  ],
+  "a": 0,
+  "ex": "If 절이 현재 시제이고 실제로 일어날 수 있는 상황이므로 will이 맞습니다.",
+  "part": "5",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-0156",
+  "type": "조동사",
+  "q": "Applications ______ not be accepted after the deadline.",
+  "c": [
+   "will",
+   "would",
+   "did",
+   "had"
+  ],
+  "a": 0,
+  "ex": "미래에 받지 않을 것이라는 의미이므로 will not이 맞습니다.",
+  "part": "5",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-0157",
+  "type": "조동사",
+  "q": "Could you ______ me the way to the conference room?",
+  "c": [
+   "show",
+   "showing",
+   "shown",
+   "to show"
+  ],
+  "a": 0,
+  "ex": "조동사 Could 뒤에는 동사원형이 옵니다. 따라서 show가 맞습니다.",
+  "part": "5",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-0158",
+  "type": "준동사",
+  "q": "The team agreed ______ the deadline by one week.",
+  "c": [
+   "to extend",
+   "extending",
+   "extend",
+   "extended"
+  ],
+  "a": 0,
+  "ex": "agree 뒤에는 to부정사가 옵니다. 따라서 to extend가 맞습니다.",
+  "part": "5",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-0159",
+  "type": "준동사",
+  "q": "Please let me know if you need ______ the software.",
+  "c": [
+   "help installing",
+   "to help install",
+   "help install",
+   "helped installing"
+  ],
+  "a": 0,
+  "ex": "need 뒤에는 명사(help)나 동명사 목적어가 오며, installing으로 연결된 help installing이 자연스럽습니다.",
+  "part": "5",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-0160",
+  "type": "준동사",
+  "q": "Thank you for ______ the meeting notes so quickly.",
+  "c": [
+   "sending",
+   "to send",
+   "sent",
+   "send"
+  ],
+  "a": 0,
+  "ex": "전치사 for 뒤에는 동명사가 옵니다. 따라서 sending이 맞습니다.",
+  "part": "5",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-0161",
+  "type": "준동사",
+  "q": "The manager asked the staff ______ their schedules by Friday.",
+  "c": [
+   "to update",
+   "updating",
+   "update",
+   "updated"
+  ],
+  "a": 0,
+  "ex": "ask + 목적어 + to부정사 구문입니다. 따라서 to update가 맞습니다.",
+  "part": "5",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-0162",
+  "type": "준동사",
+  "q": "Our goal is ______ customer complaints within two days.",
+  "c": [
+   "to resolve",
+   "resolving",
+   "resolved",
+   "resolve"
+  ],
+  "a": 0,
+  "ex": "be동사 뒤의 보어 자리에는 to부정사가 올 수 있습니다. 목표를 나타내므로 to resolve가 맞습니다.",
+  "part": "5",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-0163",
+  "type": "준동사",
+  "q": "The employees are looking forward to ______ the new office.",
+  "c": [
+   "moving into",
+   "move into",
+   "moved into",
+   "to move into"
+  ],
+  "a": 0,
+  "ex": "look forward to 뒤에는 동명사가 옵니다. 따라서 moving into가 맞습니다.",
+  "part": "5",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-0164",
+  "type": "준동사",
+  "q": "We need to ______ the cost of the new machines before we buy.",
+  "c": [
+   "estimate",
+   "estimating",
+   "estimated",
+   "estimates"
+  ],
+  "a": 0,
+  "ex": "조동사처럼 need to 뒤에는 동사원형이 옵니다.",
+  "part": "5",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-0165",
+  "type": "비교",
+  "q": "Our second store is ______ than the first one, and it has more customers.",
+  "c": [
+   "larger",
+   "large",
+   "largest",
+   "more large"
+  ],
+  "a": 0,
+  "ex": "than과 함께 쓰는 비교급 larger가 맞습니다.",
+  "part": "5",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-0166",
+  "type": "비교",
+  "q": "The new software is ______ efficient than the old system.",
+  "c": [
+   "much more",
+   "more much",
+   "most",
+   "very much"
+  ],
+  "a": 0,
+  "ex": "비교급 more efficient을 강조하려면 much more가 맞습니다.",
+  "part": "5",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-0167",
+  "type": "비교",
+  "q": "Of all the candidates, Ms. Choi has the ______ experience in sales.",
+  "c": [
+   "most",
+   "more",
+   "much",
+   "very"
+  ],
+  "a": 0,
+  "ex": "Of all 뒤에 최상급을 씁니다. 따라서 most가 맞습니다.",
+  "part": "5",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-0168",
+  "type": "비교",
+  "q": "The sooner you submit your application, ______ your chances will be.",
+  "c": [
+   "the better",
+   "better",
+   "the best",
+   "best"
+  ],
+  "a": 0,
+  "ex": "The 비교급 ~, the 비교급 ~ 구문입니다. 따라서 the better가 맞습니다.",
+  "part": "5",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-0169",
+  "type": "비교",
+  "q": "This printer is ______ as fast as the one we used before.",
+  "c": [
+   "twice",
+   "two times more",
+   "double more",
+   "twice more"
+  ],
+  "a": 0,
+  "ex": "배수 표현은 twice as 원급 as 형태로 씁니다. 따라서 twice가 맞습니다.",
+  "part": "5",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-0170",
+  "type": "비교",
+  "q": "Prices in the city center are ______ higher than in the suburbs.",
+  "c": [
+   "considerably",
+   "considerable",
+   "consider",
+   "considered"
+  ],
+  "a": 0,
+  "ex": "비교급 higher를 강조하는 부사 considerably가 맞습니다.",
+  "part": "5",
+  "difficulty": 2
+ },
+ {
+  "id": "p5-0171",
+  "type": "어휘",
+  "q": "Please ______ the attached agenda before the meeting starts.",
+  "c": [
+   "review",
+   "overview",
+   "preview",
+   "interview"
+  ],
+  "a": 0,
+  "ex": "회의 전에 안건을 검토한다는 의미이므로 review가 맞습니다.",
+  "part": "5",
+  "difficulty": 3
+ },
+ {
+  "id": "p5-0172",
+  "type": "어휘",
+  "q": "The manager decided to ______ the meeting until next week.",
+  "c": [
+   "postpone",
+   "postpone of",
+   "postponed",
+   "postponing"
+  ],
+  "a": 0,
+  "ex": "타동사 postpone(연기하다)의 원형이 빈칸에 맞습니다. 목적어 the meeting을 받습니다.",
+  "part": "5",
+  "difficulty": 3
+ },
+ {
+  "id": "p5-0173",
+  "type": "어휘",
+  "q": "The company will ______ a new product line in the spring.",
+  "c": [
+   "introduce",
+   "introduction",
+   "introduced",
+   "introducing"
+  ],
+  "a": 0,
+  "ex": "조동사 will 뒤에는 동사원형이 옵니다. 제품을 소개한다는 의미로 introduce가 맞습니다.",
+  "part": "5",
+  "difficulty": 3
+ },
+ {
+  "id": "p5-0174",
+  "type": "어휘",
+  "q": "Please ______ your attendance at the workshop by replying to this email.",
+  "c": [
+   "confirm",
+   "conform",
+   "confuse",
+   "confirming"
+  ],
+  "a": 0,
+  "ex": "참석을 확인한다는 의미이므로 confirm이 맞습니다.",
+  "part": "5",
+  "difficulty": 3
+ },
+ {
+  "id": "p5-0175",
+  "type": "어휘",
+  "q": "We have ______ a reservation for four people at 7 p.m.",
+  "c": [
+   "made",
+   "done",
+   "taken",
+   "given"
+  ],
+  "a": 0,
+  "ex": "make a reservation(예약하다)은 고정된 표현입니다.",
+  "part": "5",
+  "difficulty": 3
+ },
+ {
+  "id": "p5-0176",
+  "type": "어휘",
+  "q": "Our sales have ______ steadily over the past three years.",
+  "c": [
+   "grown",
+   "grew",
+   "growing",
+   "grow up"
+  ],
+  "a": 0,
+  "ex": "현재완료 have 뒤에는 과거분사가 오므로 grown이 맞습니다. 자동사 grow는 목적어 없이 쓰입니다.",
+  "part": "5",
+  "difficulty": 3
+ },
+ {
+  "id": "p5-0177",
+  "type": "어휘",
+  "q": "The mechanic will ______ the broken air conditioner tomorrow morning.",
+  "c": [
+   "repair",
+   "repairs",
+   "repairing",
+   "repaired"
+  ],
+  "a": 0,
+  "ex": "조동사 will 뒤에는 동사원형 repair가 옵니다.",
+  "part": "5",
+  "difficulty": 3
+ },
+ {
+  "id": "p5-0178",
+  "type": "어휘",
+  "q": "The director will ______ the new policy at the staff meeting.",
+  "c": [
+   "explain",
+   "explanation",
+   "explained",
+   "explaining"
+  ],
+  "a": 0,
+  "ex": "조동사 will 뒤에는 동사원형이 옵니다. 정책을 설명한다는 의미입니다.",
+  "part": "5",
+  "difficulty": 3
+ },
+ {
+  "id": "p5-0179",
+  "type": "어휘",
+  "q": "The company hopes to ______ its share of the European market.",
+  "c": [
+   "expand",
+   "expansive",
+   "expanded",
+   "expanding"
+  ],
+  "a": 0,
+  "ex": "to 뒤에는 동사원형이 옵니다. 시장 점유율을 넓힌다는 의미로 expand가 맞습니다.",
+  "part": "5",
+  "difficulty": 3
+ },
+ {
+  "id": "p5-0180",
+  "type": "어휘",
+  "q": "Please ______ the form to the human resources department by Friday.",
+  "c": [
+   "return",
+   "returned",
+   "returning",
+   "returns"
+  ],
+  "a": 0,
+  "ex": "명령문 Please 뒤에는 동사원형 return이 옵니다.",
+  "part": "5",
+  "difficulty": 3
+ },
+ {
+  "id": "p5-0181",
+  "type": "어형",
+  "q": "The ______ of the new system took longer than expected.",
+  "c": [
+   "installation",
+   "install",
+   "installed",
+   "installing"
+  ],
+  "a": 0,
+  "ex": "정관사 The 뒤에 주어 자리이므로 명사 installation이 맞습니다.",
+  "part": "5",
+  "difficulty": 3
+ },
+ {
+  "id": "p5-0182",
+  "type": "어형",
+  "q": "We are ______ to offering a discount to loyal customers.",
+  "c": [
+   "committed",
+   "commitment",
+   "commit",
+   "commits"
+  ],
+  "a": 0,
+  "ex": "be committed to ~에 전념하다는 고정된 형태입니다.",
+  "part": "5",
+  "difficulty": 3
+ },
+ {
+  "id": "p5-0183",
+  "type": "어형",
+  "q": "The ______ of the sales team exceeded all expectations this quarter.",
+  "c": [
+   "performance",
+   "perform",
+   "performed",
+   "performing"
+  ],
+  "a": 0,
+  "ex": "정관사 The 뒤에서 주어가 되는 명사 performance(성과)가 맞습니다.",
+  "part": "5",
+  "difficulty": 3
+ },
+ {
+  "id": "p5-0184",
+  "type": "어형",
+  "q": "The hotel offers ______ parking for guests at no extra charge.",
+  "c": [
+   "convenient",
+   "conveniently",
+   "convenience",
+   "convene"
+  ],
+  "a": 0,
+  "ex": "명사 parking을 꾸미는 형용사 convenient가 맞습니다.",
+  "part": "5",
+  "difficulty": 3
+ },
+ {
+  "id": "p5-0185",
+  "type": "어형",
+  "q": "Ms. Jones is a ______ professional with ten years of experience.",
+  "c": [
+   "skilled",
+   "skill",
+   "skillfully",
+   "skilling"
+  ],
+  "a": 0,
+  "ex": "professional을 꾸미는 형용사 skilled(숙련된)가 맞습니다. 부사 skillfully는 명사를 꾸밀 수 없습니다.",
+  "part": "5",
+  "difficulty": 3
+ },
+ {
+  "id": "p5-0186",
+  "type": "어형",
+  "q": "The ______ of the package was delayed by the storm.",
+  "c": [
+   "delivery",
+   "deliver",
+   "delivers",
+   "delivered"
+  ],
+  "a": 0,
+  "ex": "정관사 The 뒤의 명사 delivery(배송)가 주어 자리에 맞습니다.",
+  "part": "5",
+  "difficulty": 3
+ },
+ {
+  "id": "p5-0187",
+  "type": "어형",
+  "q": "Our team is ______ of meeting the deadline.",
+  "c": [
+   "confident",
+   "confidence",
+   "confide",
+   "confidently"
+  ],
+  "a": 0,
+  "ex": "be confident of ~에 자신 있다는 고정 표현이며 보어 자리에 형용사 confident가 맞습니다.",
+  "part": "5",
+  "difficulty": 3
+ },
+ {
+  "id": "p5-0188",
+  "type": "어형",
+  "q": "The ______ of the new office building was completed in May.",
+  "c": [
+   "construction",
+   "constructive",
+   "constructs",
+   "constructing"
+  ],
+  "a": 0,
+  "ex": "정관사 The 뒤의 명사 construction(건설)이 주어 자리에 맞습니다.",
+  "part": "5",
+  "difficulty": 3
+ },
+ {
+  "id": "p5-0189",
+  "type": "수량",
+  "q": "______ of the candidates passed the written test.",
+  "c": [
+   "Few",
+   "Little",
+   "Much",
+   "Less"
+  ],
+  "a": 0,
+  "ex": "candidates는 셀 수 있는 복수 명사이므로 Few(거의 없는)가 맞습니다. 문맥상 소수만 합격했다는 의미입니다.",
+  "part": "5",
+  "difficulty": 1
+ },
+ {
+  "id": "p5-0190",
+  "type": "수량",
+  "q": "There are ______ spare chairs in the storage room.",
+  "c": [
+   "several",
+   "much",
+   "little",
+   "less"
+  ],
+  "a": 0,
+  "ex": "chairs는 셀 수 있는 복수 명사이므로 several(몇몇의)이 맞습니다. much와 little은 셀 수 없는 명사에 씁니다.",
+  "part": "5",
+  "difficulty": 1
+ },
+ {
+  "id": "p5-0191",
+  "type": "수량",
+  "q": "Please take ______ of the spare keys in case of emergency.",
+  "c": [
+   "one",
+   "ones",
+   "each",
+   "every"
+  ],
+  "a": 0,
+  "ex": "take one of the 복수 명사 구문입니다. 따라서 one이 맞습니다.",
+  "part": "5",
+  "difficulty": 1
+ },
+ {
+  "id": "p5-0192",
+  "type": "수량",
+  "q": "We have ______ time left, so please hurry.",
+  "c": [
+   "little",
+   "few",
+   "many",
+   "a few"
+  ],
+  "a": 0,
+  "ex": "time은 셀 수 없는 명사이므로 little이 맞습니다.",
+  "part": "5",
+  "difficulty": 1
+ },
+ {
+  "id": "p5-0193",
+  "type": "수량",
+  "q": "______ of the staff members have completed the online training.",
+  "c": [
+   "Most",
+   "Mostly",
+   "Almost",
+   "Mostness"
+  ],
+  "a": 0,
+  "ex": "Most of the staff members처럼 most가 대부분을 나타냅니다. 빈칸 뒤에 of가 있으므로 Most가 맞습니다.",
+  "part": "5",
+  "difficulty": 1
+ },
+ {
+  "id": "p5-0194",
+  "type": "수량",
+  "q": "Each of the printers ______ connected to the network.",
+  "c": [
+   "is",
+   "are",
+   "be",
+   "have been"
+  ],
+  "a": 0,
+  "ex": "Each of 뒤에는 단수 동사가 옵니다. 따라서 is가 맞습니다.",
+  "part": "5",
+  "difficulty": 1
+ },
+ {
+  "id": "p5-0195",
+  "type": "수량",
+  "q": "The manager has ______ experience in project management.",
+  "c": [
+   "extensive",
+   "extensively",
+   "extent",
+   "extend"
+  ],
+  "a": 0,
+  "ex": "명사 experience를 꾸미는 형용사 extensive(폭넓은)가 맞습니다.",
+  "part": "5",
+  "difficulty": 1
+ },
+ {
+  "id": "p5-0196",
+  "type": "대명사",
+  "q": "The new employees will be introduced to ______ at the orientation.",
+  "c": [
+   "each other",
+   "themselves",
+   "one another's",
+   "themself"
+  ],
+  "a": 0,
+  "ex": "서로를 가리킬 때는 each other가 맞습니다.",
+  "part": "5",
+  "difficulty": 1
+ },
+ {
+  "id": "p5-0197",
+  "type": "대명사",
+  "q": "Please help ______ to some coffee and snacks.",
+  "c": [
+   "yourself",
+   "your",
+   "yours",
+   "you"
+  ],
+  "a": 0,
+  "ex": "Help yourself to ~는 '마음껏 드세요'라는 고정 표현입니다.",
+  "part": "5",
+  "difficulty": 1
+ },
+ {
+  "id": "p5-0198",
+  "type": "대명사",
+  "q": "The sales director and ______ will present the results tomorrow.",
+  "c": [
+   "I",
+   "me",
+   "my",
+   "mine"
+  ],
+  "a": 0,
+  "ex": "주어 자리에서 and 뒤에 오는 대명사는 주격 I가 맞습니다.",
+  "part": "5",
+  "difficulty": 1
+ },
+ {
+  "id": "p5-0199",
+  "type": "대명사",
+  "q": "The product itself is good, but ______ packaging needs improvement.",
+  "c": [
+   "its",
+   "it",
+   "it's",
+   "itself"
+  ],
+  "a": 0,
+  "ex": "packaging을 꾸미는 소유격 its가 맞습니다. it's는 it is의 축약형입니다.",
+  "part": "5",
+  "difficulty": 1
+ },
+ {
+  "id": "p5-0200",
+  "type": "대명사",
+  "q": "Neither of the two designs ______ approved by the client.",
+  "c": [
+   "was",
+   "were",
+   "have been",
+   "are"
+  ],
+  "a": 0,
+  "ex": "Neither of 뒤에는 단수 동사가 옵니다. 따라서 was가 맞습니다.",
+  "part": "5",
+  "difficulty": 1
+ }
+]

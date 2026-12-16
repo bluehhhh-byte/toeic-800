@@ -1,0 +1,863 @@
+[
+ [
+  "assembly line",
+  "n",
+  "조립 라인",
+  "The assembly line runs twenty-four hours a day.",
+  2
+ ],
+ [
+  "production line",
+  "n",
+  "생산 라인",
+  "A new production line opened in March.",
+  2
+ ],
+ [
+  "production schedule",
+  "n",
+  "생산 일정",
+  "The production schedule changed because of a delay.",
+  2
+ ],
+ [
+  "output",
+  "n",
+  "생산량",
+  "Daily output rose to 5,000 units.",
+  2
+ ],
+ [
+  "capacity",
+  "n",
+  "생산 능력, 용량",
+  "The factory is running at full capacity.",
+  2
+ ],
+ [
+  "throughput",
+  "n",
+  "처리량",
+  "Throughput improved after the new machines arrived.",
+  3
+ ],
+ [
+  "manufacture",
+  "v",
+  "제조하다",
+  "The company manufactures car parts in Korea.",
+  2
+ ],
+ [
+  "manufacturer",
+  "n",
+  "제조업체",
+  "The manufacturer recalled the faulty batteries.",
+  2
+ ],
+ [
+  "manufacturing plant",
+  "n",
+  "제조 공장",
+  "The manufacturing plant employs three hundred workers.",
+  2
+ ],
+ [
+  "factory",
+  "n",
+  "공장",
+  "The factory is closed on national holidays.",
+  1
+ ],
+ [
+  "workshop floor",
+  "n",
+  "작업장 현장",
+  "Supervisors walk the workshop floor every morning.",
+  3
+ ],
+ [
+  "machinery",
+  "n",
+  "기계류",
+  "The machinery needs regular inspection.",
+  2
+ ],
+ [
+  "equipment",
+  "n",
+  "장비",
+  "New equipment will be installed next week.",
+  1
+ ],
+ [
+  "tool",
+  "n",
+  "도구",
+  "Return the tools to the cabinet after use.",
+  1
+ ],
+ [
+  "component",
+  "n",
+  "부품",
+  "A faulty component caused the machine to stop.",
+  2
+ ],
+ [
+  "spare part",
+  "n",
+  "예비 부품",
+  "We keep spare parts for the main engine.",
+  2
+ ],
+ [
+  "raw material",
+  "n",
+  "원자재",
+  "Raw material prices went up this quarter.",
+  2
+ ],
+ [
+  "materials",
+  "n",
+  "자재",
+  "Building materials are delivered on Tuesdays.",
+  1
+ ],
+ [
+  "ingredient",
+  "n",
+  "재료, 성분",
+  "The main ingredient is locally grown rice.",
+  2
+ ],
+ [
+  "steel",
+  "n",
+  "강철",
+  "The bridge is made of steel and concrete.",
+  1
+ ],
+ [
+  "plastic",
+  "n",
+  "플라스틱",
+  "The plastic parts are recyclable.",
+  1
+ ],
+ [
+  "aluminum",
+  "n",
+  "알루미늄",
+  "The frame is made of lightweight aluminum.",
+  2
+ ],
+ [
+  "durable",
+  "adj",
+  "내구성 있는",
+  "Durable boots are needed for the factory floor.",
+  2
+ ],
+ [
+  "lightweight",
+  "adj",
+  "가벼운",
+  "The lightweight design makes it easy to carry.",
+  2
+ ],
+ [
+  "precision",
+  "n",
+  "정밀도",
+  "Precision is critical for engine parts.",
+  3
+ ],
+ [
+  "tolerance",
+  "n",
+  "허용 오차",
+  "The tolerance for this part is very small.",
+  3
+ ],
+ [
+  "defect",
+  "n",
+  "결함",
+  "The inspector found a defect in the batch.",
+  2
+ ],
+ [
+  "defective",
+  "adj",
+  "결함이 있는",
+  "Defective units must be returned.",
+  2
+ ],
+ [
+  "flaw",
+  "n",
+  "흠, 결함",
+  "A design flaw caused the overheating.",
+  2
+ ],
+ [
+  "malfunction",
+  "n",
+  "오작동",
+  "The malfunction stopped the conveyor belt.",
+  3
+ ],
+ [
+  "breakdown",
+  "n",
+  "고장",
+  "A breakdown halted production for two hours.",
+  2
+ ],
+ [
+  "downtime",
+  "n",
+  "가동 중단 시간",
+  "Downtime costs the company thousands each hour.",
+  3
+ ],
+ [
+  "shutdown",
+  "n",
+  "가동 중지",
+  "The plant shutdown lasted a week for maintenance.",
+  3
+ ],
+ [
+  "overhaul",
+  "n",
+  "정밀 점검, 개조",
+  "The engine overhaul took three weeks.",
+  3
+ ],
+ [
+  "inspection",
+  "n",
+  "검사",
+  "The safety inspection happens every month.",
+  2
+ ],
+ [
+  "inspector",
+  "n",
+  "검사관",
+  "The inspector approved the new line.",
+  2
+ ],
+ [
+  "quality control",
+  "n",
+  "품질 관리",
+  "Quality control checks every tenth unit.",
+  2
+ ],
+ [
+  "quality assurance",
+  "n",
+  "품질 보증",
+  "Quality assurance signs off before shipping.",
+  3
+ ],
+ [
+  "standard",
+  "n",
+  "기준, 표준",
+  "The product meets international standards.",
+  2
+ ],
+ [
+  "specification",
+  "n",
+  "사양",
+  "Check the specification before ordering parts.",
+  3
+ ],
+ [
+  "blueprint",
+  "n",
+  "설계도",
+  "The engineers studied the blueprint carefully.",
+  3
+ ],
+ [
+  "prototype",
+  "n",
+  "시제품",
+  "The team built a prototype in two weeks.",
+  3
+ ],
+ [
+  "mass production",
+  "n",
+  "대량 생산",
+  "Mass production lowered the unit cost.",
+  3
+ ],
+ [
+  "batch",
+  "n",
+  "한 묶음, 로트",
+  "Each batch is labeled with a number.",
+  2
+ ],
+ [
+  "lot",
+  "n",
+  "로트, 한 묶음",
+  "The lot number is printed on the box.",
+  2
+ ],
+ [
+  "automation",
+  "n",
+  "자동화",
+  "Automation reduced the need for manual labor.",
+  3
+ ],
+ [
+  "robot",
+  "n",
+  "로봇",
+  "A robot welds the doors on the line.",
+  1
+ ],
+ [
+  "conveyor belt",
+  "n",
+  "컨베이어 벨트",
+  "The conveyor belt moves boxes to the packers.",
+  2
+ ],
+ [
+  "forklift",
+  "n",
+  "지게차",
+  "Only trained staff may operate a forklift.",
+  2
+ ],
+ [
+  "pallet",
+  "n",
+  "팔레트",
+  "Stack the boxes on the pallet.",
+  2
+ ],
+ [
+  "packaging line",
+  "n",
+  "포장 라인",
+  "The packaging line runs at night.",
+  3
+ ],
+ [
+  "assemble",
+  "v",
+  "조립하다",
+  "Workers assemble the chairs in two steps.",
+  1
+ ],
+ [
+  "fabricate",
+  "v",
+  "제작하다",
+  "The shop fabricates custom metal parts.",
+  3
+ ],
+ [
+  "weld",
+  "v",
+  "용접하다",
+  "The technician welded the broken frame.",
+  2
+ ],
+ [
+  "cut",
+  "v",
+  "자르다",
+  "Cut the sheet to the correct size.",
+  1
+ ],
+ [
+  "drill",
+  "v",
+  "구멍을 뚫다",
+  "Drill two holes in the panel.",
+  2
+ ],
+ [
+  "calibrate",
+  "v",
+  "보정하다",
+  "Calibrate the sensors every morning.",
+  3
+ ],
+ [
+  "test",
+  "v",
+  "시험하다",
+  "Test each unit before packing.",
+  1
+ ],
+ [
+  "overheat",
+  "v",
+  "과열되다",
+  "The motor overheats after long use.",
+  3
+ ],
+ [
+  "operate",
+  "v",
+  "작동시키다",
+  "Only certified staff can operate the press.",
+  2
+ ],
+ [
+  "operator",
+  "n",
+  "작업자, 기사",
+  "The operator checks the controls at the start of a shift.",
+  2
+ ],
+ [
+  "technician",
+  "n",
+  "기술자",
+  "A technician repaired the printer.",
+  2
+ ],
+ [
+  "engineer",
+  "n",
+  "엔지니어",
+  "The engineer designed a faster cooling system.",
+  1
+ ],
+ [
+  "foreman",
+  "n",
+  "현장 감독",
+  "The foreman assigns the tasks each morning.",
+  3
+ ],
+ [
+  "supervisor on duty",
+  "n",
+  "당직 감독자",
+  "The supervisor on duty handles emergencies.",
+  3
+ ],
+ [
+  "shift schedule",
+  "n",
+  "교대 일정",
+  "The shift schedule is posted near the door.",
+  2
+ ],
+ [
+  "safety gear",
+  "n",
+  "안전 장비",
+  "Wear safety gear at all times on the floor.",
+  2
+ ],
+ [
+  "hard hat",
+  "n",
+  "안전모",
+  "Hard hats are required in the warehouse.",
+  1
+ ],
+ [
+  "protective gloves",
+  "n",
+  "보호 장갑",
+  "Put on protective gloves before handling chemicals.",
+  2
+ ],
+ [
+  "hazard",
+  "n",
+  "위험 요소",
+  "The hazard sign warns about hot surfaces.",
+  3
+ ],
+ [
+  "hazardous",
+  "adj",
+  "위험한",
+  "Hazardous materials are stored separately.",
+  3
+ ],
+ [
+  "emergency stop",
+  "n",
+  "비상 정지",
+  "Press the emergency stop button if the machine jams.",
+  2
+ ],
+ [
+  "accident",
+  "n",
+  "사고",
+  "The accident report was filed the same day.",
+  1
+ ],
+ [
+  "incident report",
+  "n",
+  "사고 보고서",
+  "Write an incident report after any injury.",
+  3
+ ],
+ [
+  "waste",
+  "n",
+  "폐기물",
+  "Waste is sorted into three bins.",
+  1
+ ],
+ [
+  "recycle",
+  "v",
+  "재활용하다",
+  "Recycle all cardboard boxes after use.",
+  1
+ ],
+ [
+  "emission",
+  "n",
+  "배출",
+  "Emissions from the plant dropped this year.",
+  3
+ ],
+ [
+  "sustainable",
+  "adj",
+  "지속 가능한",
+  "The company uses sustainable materials.",
+  2
+ ],
+ [
+  "energy efficiency",
+  "n",
+  "에너지 효율",
+  "Energy efficiency improved after the upgrade.",
+  3
+ ],
+ [
+  "fuel",
+  "n",
+  "연료",
+  "Fuel costs increased sharply.",
+  1
+ ],
+ [
+  "power outage",
+  "n",
+  "정전",
+  "A power outage stopped production for an hour.",
+  2
+ ],
+ [
+  "generator",
+  "n",
+  "발전기",
+  "A backup generator keeps the lights on.",
+  2
+ ],
+ [
+  "inventory control",
+  "n",
+  "재고 관리",
+  "Inventory control reduced waste by ten percent.",
+  3
+ ],
+ [
+  "stock level",
+  "n",
+  "재고 수준",
+  "Keep stock levels high before the holidays.",
+  3
+ ],
+ [
+  "reorder",
+  "v",
+  "재주문하다",
+  "Reorder parts when stock falls below fifty.",
+  3
+ ],
+ [
+  "lead time",
+  "n",
+  "리드 타임, 납기 기간",
+  "The lead time for steel is four weeks.",
+  3
+ ],
+ [
+  "bill of materials",
+  "n",
+  "자재 명세서",
+  "The bill of materials lists every part.",
+  3
+ ],
+ [
+  "logistics",
+  "n",
+  "물류",
+  "Logistics costs rose with the fuel price.",
+  2
+ ],
+ [
+  "supply chain",
+  "n",
+  "공급망",
+  "A broken supply chain delayed the launch.",
+  2
+ ],
+ [
+  "distribution center",
+  "n",
+  "물류 센터",
+  "The distribution center ships orders overnight.",
+  3
+ ],
+ [
+  "freight",
+  "n",
+  "화물",
+  "Freight charges are paid by the buyer.",
+  3
+ ],
+ [
+  "cargo",
+  "n",
+  "화물",
+  "The cargo ship arrived at the port on Friday.",
+  2
+ ],
+ [
+  "shipping container",
+  "n",
+  "운송 컨테이너",
+  "Each shipping container holds twenty tons.",
+  2
+ ],
+ [
+  "dispatch",
+  "v",
+  "발송하다",
+  "We dispatch orders within two days.",
+  3
+ ],
+ [
+  "load",
+  "v",
+  "싣다",
+  "Load the truck before six o'clock.",
+  1
+ ],
+ [
+  "unload",
+  "v",
+  "내리다",
+  "Unload the pallets at dock three.",
+  2
+ ],
+ [
+  "loading dock",
+  "n",
+  "하역장",
+  "The truck waits at the loading dock.",
+  2
+ ],
+ [
+  "industrial",
+  "adj",
+  "산업의",
+  "The industrial park has ten factories.",
+  2
+ ],
+ [
+  "heavy-duty",
+  "adj",
+  "중장비용의",
+  "Heavy-duty gloves protect your hands.",
+  3
+ ],
+ [
+  "automated",
+  "adj",
+  "자동화된",
+  "The automated system counts every box.",
+  2
+ ],
+ [
+  "outsource",
+  "v",
+  "외주를 주다",
+  "The company outsources packaging to a partner.",
+  3
+ ],
+ [
+  "subcontractor",
+  "n",
+  "하청업체",
+  "The subcontractor finished the frame on time.",
+  3
+ ],
+ [
+  "order fulfillment",
+  "n",
+  "주문 처리",
+  "Order fulfillment takes three business days.",
+  3
+ ],
+ [
+  "production cost",
+  "n",
+  "생산 원가",
+  "Production cost fell after the redesign.",
+  3
+ ],
+ [
+  "unit price",
+  "n",
+  "단가",
+  "The unit price drops for orders above one thousand.",
+  3
+ ],
+ [
+  "bulk order",
+  "n",
+  "대량 주문",
+  "A bulk order gets a discount.",
+  2
+ ],
+ [
+  "scrap",
+  "n",
+  "폐품",
+  "Scrap metal is sold to a recycling company.",
+  3
+ ],
+ [
+  "rework",
+  "n",
+  "재작업",
+  "Rework adds two days to the schedule.",
+  3
+ ],
+ [
+  "yield rate",
+  "n",
+  "수율",
+  "The yield rate reached ninety-five percent.",
+  3
+ ],
+ [
+  "batch number",
+  "n",
+  "로트 번호",
+  "Write the batch number on the report.",
+  3
+ ],
+ [
+  "certification",
+  "n",
+  "인증",
+  "The factory received an ISO certification.",
+  3
+ ],
+ [
+  "compliance standard",
+  "n",
+  "준수 기준",
+  "Each product must meet the compliance standard.",
+  3
+ ],
+ [
+  "regulatory",
+  "adj",
+  "규제의",
+  "Regulatory approval takes about two months.",
+  3
+ ],
+ [
+  "warehouse staff",
+  "n",
+  "창고 직원",
+  "Warehouse staff count the stock every week.",
+  2
+ ],
+ [
+  "heavy machinery",
+  "n",
+  "중장비",
+  "Heavy machinery is used at the construction site.",
+  2
+ ],
+ [
+  "automation engineer",
+  "n",
+  "자동화 엔지니어",
+  "The automation engineer updated the software.",
+  3
+ ],
+ [
+  "plant manager",
+  "n",
+  "공장장",
+  "The plant manager reviewed the monthly output.",
+  2
+ ],
+ [
+  "manufacturing cost",
+  "n",
+  "제조 비용",
+  "Manufacturing cost includes labor and materials.",
+  3
+ ],
+ [
+  "precision tool",
+  "n",
+  "정밀 공구",
+  "Use the precision tool for small screws.",
+  3
+ ],
+ [
+  "tolerance limit",
+  "n",
+  "허용 한계",
+  "The part exceeded the tolerance limit.",
+  3
+ ],
+ [
+  "pilot run",
+  "n",
+  "시험 생산",
+  "The pilot run tested the new process.",
+  3
+ ],
+ [
+  "ramp up",
+  "v",
+  "생산을 늘리다",
+  "The factory will ramp up production in June.",
+  3
+ ],
+ [
+  "scale up",
+  "v",
+  "규모를 키우다",
+  "The firm plans to scale up its output.",
+  3
+ ]
+]

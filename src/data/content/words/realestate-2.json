@@ -1,0 +1,800 @@
+[
+ [
+  "property",
+  "n",
+  "부동산, 재산",
+  "The property is located near the river.",
+  1
+ ],
+ [
+  "real estate agent",
+  "n",
+  "부동산 중개인",
+  "The real estate agent showed us three flats.",
+  2
+ ],
+ [
+  "realtor",
+  "n",
+  "부동산 중개인",
+  "A realtor helped us sell the old house.",
+  3
+ ],
+ [
+  "property manager",
+  "n",
+  "건물 관리인",
+  "The property manager fixes problems within a day.",
+  3
+ ],
+ [
+  "listing",
+  "n",
+  "매물 정보",
+  "The listing shows photos and the floor plan.",
+  3
+ ],
+ [
+  "for sale",
+  "adj",
+  "매매 중인",
+  "The house is for sale at a fair price.",
+  1
+ ],
+ [
+  "for rent",
+  "adj",
+  "임대 중인",
+  "Two studios are for rent near the station.",
+  1
+ ],
+ [
+  "vacant",
+  "adj",
+  "비어 있는",
+  "The office on the top floor is vacant.",
+  2
+ ],
+ [
+  "occupied",
+  "adj",
+  "사용 중인",
+  "The unit is currently occupied by a family.",
+  2
+ ],
+ [
+  "square meter",
+  "n",
+  "제곱미터",
+  "The office covers 120 square meters.",
+  2
+ ],
+ [
+  "floor plan",
+  "n",
+  "평면도",
+  "The floor plan shows two bedrooms and a balcony.",
+  2
+ ],
+ [
+  "layout",
+  "n",
+  "배치도",
+  "The new layout gives more space to the lobby.",
+  2
+ ],
+ [
+  "studio",
+  "n",
+  "원룸",
+  "She rents a studio near the university.",
+  1
+ ],
+ [
+  "townhouse",
+  "n",
+  "타운하우스",
+  "They bought a townhouse with a small garden.",
+  2
+ ],
+ [
+  "condominium",
+  "n",
+  "분양 아파트",
+  "The condominium has a swimming pool.",
+  3
+ ],
+ [
+  "penthouse",
+  "n",
+  "최상층 호화 주택",
+  "The penthouse overlooks the entire city.",
+  3
+ ],
+ [
+  "basement",
+  "n",
+  "지하실",
+  "The storage room is in the basement.",
+  1
+ ],
+ [
+  "rooftop",
+  "n",
+  "옥상",
+  "The restaurant has a rooftop terrace.",
+  2
+ ],
+ [
+  "balcony",
+  "n",
+  "발코니",
+  "We grow herbs on the balcony.",
+  1
+ ],
+ [
+  "elevator",
+  "n",
+  "엘리베이터",
+  "The elevator is out of order until Monday.",
+  1
+ ],
+ [
+  "security deposit",
+  "n",
+  "보증금",
+  "The security deposit is returned after move-out.",
+  2
+ ],
+ [
+  "monthly rent",
+  "n",
+  "월세",
+  "The monthly rent includes water and internet.",
+  2
+ ],
+ [
+  "rental agreement",
+  "n",
+  "임대차 계약",
+  "Read the rental agreement before you sign.",
+  3
+ ],
+ [
+  "renewal",
+  "n",
+  "갱신",
+  "The lease renewal is due in June.",
+  3
+ ],
+ [
+  "sublet",
+  "v",
+  "전대하다",
+  "You may not sublet the apartment without permission.",
+  3
+ ],
+ [
+  "move-in date",
+  "n",
+  "입주일",
+  "The move-in date is August 1.",
+  2
+ ],
+ [
+  "move-out",
+  "n",
+  "퇴거",
+  "The move-out inspection is on Friday.",
+  3
+ ],
+ [
+  "evict",
+  "v",
+  "퇴거시키다",
+  "The landlord cannot evict a tenant without notice.",
+  3
+ ],
+ [
+  "eviction",
+  "n",
+  "퇴거 명령",
+  "The eviction process takes several weeks.",
+  3
+ ],
+ [
+  "maintenance fee",
+  "n",
+  "관리비",
+  "The maintenance fee covers cleaning and security.",
+  2
+ ],
+ [
+  "management office",
+  "n",
+  "관리 사무소",
+  "Report leaks to the management office.",
+  2
+ ],
+ [
+  "residential",
+  "adj",
+  "주거용의",
+  "The area is mostly residential.",
+  2
+ ],
+ [
+  "commercial",
+  "adj",
+  "상업용의",
+  "The commercial building has six shops.",
+  2
+ ],
+ [
+  "industrial zone",
+  "n",
+  "공업 지구",
+  "The factory is in the industrial zone.",
+  2
+ ],
+ [
+  "downtown",
+  "n",
+  "시내 중심가",
+  "The office is located downtown.",
+  1
+ ],
+ [
+  "suburb",
+  "n",
+  "교외",
+  "They moved to a quiet suburb.",
+  2
+ ],
+ [
+  "urban",
+  "adj",
+  "도시의",
+  "Urban housing prices are rising fast.",
+  2
+ ],
+ [
+  "rural",
+  "adj",
+  "시골의",
+  "The rural area has large farms.",
+  2
+ ],
+ [
+  "waterfront",
+  "n",
+  "강변, 해안가",
+  "The waterfront apartments are very popular.",
+  2
+ ],
+ [
+  "neighboring",
+  "adj",
+  "인접한",
+  "The neighboring building is under construction.",
+  2
+ ],
+ [
+  "zoning",
+  "n",
+  "지구 지정",
+  "Zoning rules limit building height.",
+  3
+ ],
+ [
+  "construction",
+  "n",
+  "건설, 공사",
+  "Construction of the new tower begins in May.",
+  1
+ ],
+ [
+  "renovation",
+  "n",
+  "보수 공사, 리모델링",
+  "The renovation of the lobby is almost complete.",
+  2
+ ],
+ [
+  "remodel",
+  "v",
+  "개조하다",
+  "They remodeled the kitchen last summer.",
+  2
+ ],
+ [
+  "refurbish",
+  "v",
+  "새로 단장하다",
+  "The hotel will refurbish all its rooms.",
+  3
+ ],
+ [
+  "demolish",
+  "v",
+  "철거하다",
+  "The old factory will be demolished next year.",
+  3
+ ],
+ [
+  "build",
+  "v",
+  "건설하다",
+  "The company plans to build a new school.",
+  1
+ ],
+ [
+  "construction site",
+  "n",
+  "공사 현장",
+  "Keep out of the construction site.",
+  2
+ ],
+ [
+  "contractor",
+  "n",
+  "시공업자",
+  "The contractor finished the work on time.",
+  2
+ ],
+ [
+  "architect",
+  "n",
+  "건축가",
+  "The architect designed a building with large windows.",
+  2
+ ],
+ [
+  "blueprint plan",
+  "n",
+  "설계 도면",
+  "The blueprint plan was approved by the city.",
+  3
+ ],
+ [
+  "building permit",
+  "n",
+  "건축 허가",
+  "We need a building permit before the work starts.",
+  3
+ ],
+ [
+  "inspection report",
+  "n",
+  "점검 보고서",
+  "The inspection report found no structural problems.",
+  3
+ ],
+ [
+  "foundation",
+  "n",
+  "기초, 토대",
+  "The foundation was strengthened after the survey.",
+  2
+ ],
+ [
+  "insulation",
+  "n",
+  "단열재",
+  "Better insulation lowers the heating bill.",
+  3
+ ],
+ [
+  "plumbing",
+  "n",
+  "배관 설비",
+  "The plumbing in the bathroom needs repair.",
+  2
+ ],
+ [
+  "wiring",
+  "n",
+  "배선",
+  "The old wiring is not safe for the new machines.",
+  3
+ ],
+ [
+  "ventilation",
+  "n",
+  "환기",
+  "Good ventilation keeps the office fresh.",
+  3
+ ],
+ [
+  "heating system",
+  "n",
+  "난방 시설",
+  "The heating system stopped working last night.",
+  2
+ ],
+ [
+  "air conditioner",
+  "n",
+  "에어컨",
+  "The air conditioner in room four is broken.",
+  1
+ ],
+ [
+  "fixture",
+  "n",
+  "고정 설비",
+  "The light fixtures were replaced in the hall.",
+  3
+ ],
+ [
+  "appliance store",
+  "n",
+  "가전 매장",
+  "Buy a new fridge at the appliance store.",
+  2
+ ],
+ [
+  "carpet",
+  "n",
+  "카펫",
+  "The carpet in the office needs cleaning.",
+  1
+ ],
+ [
+  "curtain",
+  "n",
+  "커튼",
+  "Close the curtains before you leave.",
+  1
+ ],
+ [
+  "hardwood floor",
+  "n",
+  "원목 바닥",
+  "The hardwood floor gives the room a warm look.",
+  3
+ ],
+ [
+  "ceiling",
+  "n",
+  "천장",
+  "The ceiling is three meters high.",
+  1
+ ],
+ [
+  "wall",
+  "n",
+  "벽",
+  "Hang the map on the wall near the door.",
+  1
+ ],
+ [
+  "window",
+  "n",
+  "창문",
+  "The window faces the park.",
+  1
+ ],
+ [
+  "entrance",
+  "n",
+  "입구",
+  "The entrance is on the north side of the building.",
+  1
+ ],
+ [
+  "exit",
+  "n",
+  "출구",
+  "Use the emergency exit if the alarm sounds.",
+  1
+ ],
+ [
+  "stairway",
+  "n",
+  "계단",
+  "The stairway is lit by sensors.",
+  2
+ ],
+ [
+  "parking lot",
+  "n",
+  "주차장",
+  "The parking lot is full on weekdays.",
+  1
+ ],
+ [
+  "garage",
+  "n",
+  "차고",
+  "The house has a two-car garage.",
+  1
+ ],
+ [
+  "storage unit",
+  "n",
+  "보관 창고",
+  "We rented a storage unit for the old furniture.",
+  2
+ ],
+ [
+  "acre",
+  "n",
+  "에이커",
+  "The farm covers twenty acres.",
+  3
+ ],
+ [
+  "land",
+  "n",
+  "토지",
+  "The company bought land for a new plant.",
+  1
+ ],
+ [
+  "zoned",
+  "adj",
+  "용도 지정된",
+  "The site is zoned for offices only.",
+  3
+ ],
+ [
+  "developer",
+  "n",
+  "개발업자",
+  "The developer will build two hundred homes.",
+  2
+ ],
+ [
+  "development",
+  "n",
+  "개발 사업",
+  "The development will include shops and a park.",
+  2
+ ],
+ [
+  "housing market",
+  "n",
+  "주택 시장",
+  "The housing market cooled in the second half.",
+  2
+ ],
+ [
+  "mortgage rate",
+  "n",
+  "주택 대출 금리",
+  "The mortgage rate rose last month.",
+  3
+ ],
+ [
+  "down payment",
+  "n",
+  "계약금",
+  "A down payment of ten percent is required.",
+  2
+ ],
+ [
+  "closing costs",
+  "n",
+  "거래 종료 비용",
+  "Closing costs include legal and registration fees.",
+  3
+ ],
+ [
+  "appraisal value",
+  "n",
+  "감정 가격",
+  "The appraisal value was lower than the asking price.",
+  3
+ ],
+ [
+  "asking price",
+  "n",
+  "호가",
+  "The asking price is negotiable.",
+  3
+ ],
+ [
+  "bid",
+  "n",
+  "입찰가",
+  "Her bid was the highest of the day.",
+  2
+ ],
+ [
+  "offer",
+  "n",
+  "제안 가격",
+  "We made an offer on the flat.",
+  1
+ ],
+ [
+  "sale price",
+  "n",
+  "매매 가격",
+  "The sale price includes the furniture.",
+  2
+ ],
+ [
+  "title deed",
+  "n",
+  "등기부",
+  "The title deed proves ownership of the land.",
+  3
+ ],
+ [
+  "ownership",
+  "n",
+  "소유권",
+  "Ownership transferred on the first of July.",
+  2
+ ],
+ [
+  "co-owner",
+  "n",
+  "공동 소유자",
+  "Her brother is a co-owner of the building.",
+  3
+ ],
+ [
+  "homeowner",
+  "n",
+  "주택 소유자",
+  "Homeowners must pay property tax each year.",
+  2
+ ],
+ [
+  "resident",
+  "n",
+  "거주자",
+  "Residents receive a parking permit.",
+  2
+ ],
+ [
+  "neighbor",
+  "n",
+  "이웃",
+  "Our neighbor helped us carry the boxes.",
+  1
+ ],
+ [
+  "community center",
+  "n",
+  "주민 센터",
+  "The community center offers free classes.",
+  2
+ ],
+ [
+  "amenities",
+  "n",
+  "편의 시설",
+  "The building has many amenities, including a gym.",
+  2
+ ],
+ [
+  "convenience store",
+  "n",
+  "편의점",
+  "A convenience store is on the corner.",
+  1
+ ],
+ [
+  "noise complaint",
+  "n",
+  "소음 민원",
+  "A noise complaint was filed last night.",
+  2
+ ],
+ [
+  "quiet",
+  "adj",
+  "조용한",
+  "The apartment is quiet at night.",
+  1
+ ],
+ [
+  "spacious",
+  "adj",
+  "넓은",
+  "The living room is spacious and bright.",
+  2
+ ],
+ [
+  "cramped",
+  "adj",
+  "좁은",
+  "The office is cramped for ten people.",
+  3
+ ],
+ [
+  "well-maintained",
+  "adj",
+  "잘 관리된",
+  "The building is well-maintained and clean.",
+  3
+ ],
+ [
+  "move",
+  "v",
+  "이사하다",
+  "We will move to the new office in June.",
+  1
+ ],
+ [
+  "relocate",
+  "v",
+  "이전하다",
+  "The firm will relocate to a bigger building.",
+  3
+ ],
+ [
+  "vacate",
+  "v",
+  "비우다",
+  "Tenants must vacate the unit by Sunday.",
+  3
+ ],
+ [
+  "lease term",
+  "n",
+  "임대 기간",
+  "The lease term is two years.",
+  3
+ ],
+ [
+  "rent increase",
+  "n",
+  "임대료 인상",
+  "The rent increase starts next month.",
+  2
+ ],
+ [
+  "property tax",
+  "n",
+  "재산세",
+  "Property tax is due in July.",
+  2
+ ],
+ [
+  "real estate",
+  "n",
+  "부동산",
+  "She works in real estate in downtown Seoul.",
+  2
+ ],
+ [
+  "open house",
+  "n",
+  "공개 주택 관람",
+  "The open house is on Saturday from one to four.",
+  2
+ ],
+ [
+  "tenant screening",
+  "n",
+  "세입자 심사",
+  "Tenant screening includes a credit check.",
+  3
+ ],
+ [
+  "lobby",
+  "n",
+  "로비",
+  "Meet me in the lobby at noon.",
+  1
+ ],
+ [
+  "reception",
+  "n",
+  "접수처, 리셉션",
+  "The reception is open until six.",
+  1
+ ],
+ [
+  "hallway",
+  "n",
+  "복도",
+  "The hallway leads to the meeting rooms.",
+  1
+ ]
+]

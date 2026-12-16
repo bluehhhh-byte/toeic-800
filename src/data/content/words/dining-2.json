@@ -1,0 +1,681 @@
+[
+ [
+  "reservation confirmation",
+  "n",
+  "예약 확인",
+  "Your reservation confirmation was sent by text.",
+  2
+ ],
+ [
+  "party of four",
+  "n",
+  "네 명 일행",
+  "A table for a party of four is ready.",
+  2
+ ],
+ [
+  "waiter",
+  "n",
+  "웨이터",
+  "The waiter brought the menu and water.",
+  1
+ ],
+ [
+  "waitress",
+  "n",
+  "여자 웨이터",
+  "The waitress recommended the soup.",
+  1
+ ],
+ [
+  "server",
+  "n",
+  "서빙 직원",
+  "Our server explained the daily specials.",
+  2
+ ],
+ [
+  "host",
+  "n",
+  "안내 직원",
+  "The host seated us by the window.",
+  2
+ ],
+ [
+  "chef",
+  "n",
+  "요리사",
+  "The head chef trained in Paris.",
+  1
+ ],
+ [
+  "kitchen staff",
+  "n",
+  "주방 직원",
+  "The kitchen staff prepare orders quickly.",
+  2
+ ],
+ [
+  "menu",
+  "n",
+  "메뉴판",
+  "The menu changes with the seasons.",
+  1
+ ],
+ [
+  "appetizer",
+  "n",
+  "전채 요리",
+  "We ordered an appetizer to share.",
+  2
+ ],
+ [
+  "entree",
+  "n",
+  "메인 요리",
+  "The entree comes with rice and salad.",
+  2
+ ],
+ [
+  "dessert",
+  "n",
+  "디저트",
+  "The dessert menu is on the back page.",
+  1
+ ],
+ [
+  "beverage",
+  "n",
+  "음료",
+  "Each meal includes one beverage.",
+  2
+ ],
+ [
+  "side dish",
+  "n",
+  "곁들임 음식",
+  "The side dish is served with grilled fish.",
+  2
+ ],
+ [
+  "special",
+  "n",
+  "오늘의 특선",
+  "Today's special is chicken noodle soup.",
+  2
+ ],
+ [
+  "set menu",
+  "n",
+  "세트 메뉴",
+  "The set menu includes soup and dessert.",
+  2
+ ],
+ [
+  "buffet",
+  "n",
+  "뷔페",
+  "The hotel buffet opens at seven.",
+  1
+ ],
+ [
+  "catering",
+  "n",
+  "출장 음식 서비스",
+  "The catering service will cover the company dinner.",
+  3
+ ],
+ [
+  "caterer",
+  "n",
+  "출장 요리 업체",
+  "The caterer delivered sandwiches to the office.",
+  3
+ ],
+ [
+  "takeout",
+  "n",
+  "포장 음식",
+  "We ordered takeout for the team meeting.",
+  1
+ ],
+ [
+  "delivery order",
+  "n",
+  "배달 주문",
+  "The delivery order arrived in thirty minutes.",
+  2
+ ],
+ [
+  "tip",
+  "n",
+  "팁",
+  "A service charge is included, so no tip is needed.",
+  1
+ ],
+ [
+  "bill",
+  "n",
+  "계산서",
+  "Can we have the bill, please?",
+  1
+ ],
+ [
+  "receipt",
+  "n",
+  "영수증",
+  "The receipt shows the tax separately.",
+  1
+ ],
+ [
+  "cuisine",
+  "n",
+  "요리, 요리법",
+  "The restaurant serves Korean cuisine.",
+  2
+ ],
+ [
+  "gourmet",
+  "adj",
+  "미식의",
+  "The gourmet dinner had seven courses.",
+  3
+ ],
+ [
+  "vegetarian",
+  "adj",
+  "채식의",
+  "Do you have a vegetarian option?",
+  1
+ ],
+ [
+  "vegan",
+  "adj",
+  "비건의",
+  "The vegan dish contains no dairy.",
+  2
+ ],
+ [
+  "gluten-free",
+  "adj",
+  "글루텐 프리의",
+  "The bakery has gluten-free bread.",
+  2
+ ],
+ [
+  "allergy",
+  "n",
+  "알레르기",
+  "Please tell the server about any food allergy.",
+  1
+ ],
+ [
+  "allergen",
+  "n",
+  "알레르겐",
+  "The label lists every allergen in the snack.",
+  3
+ ],
+ [
+  "nutrition facts",
+  "n",
+  "영양 성분",
+  "Read the nutrition facts before you buy.",
+  2
+ ],
+ [
+  "calorie",
+  "n",
+  "칼로리",
+  "This salad has about two hundred calories.",
+  2
+ ],
+ [
+  "portion",
+  "n",
+  "1인분",
+  "The portion is large enough to share.",
+  2
+ ],
+ [
+  "serving",
+  "n",
+  "한 접시, 1인분",
+  "Each serving contains about five grams of protein.",
+  2
+ ],
+ [
+  "recipe",
+  "n",
+  "조리법",
+  "She shared her recipe for kimchi stew.",
+  1
+ ],
+ [
+  "ingredients list",
+  "n",
+  "재료 목록",
+  "Check the ingredients list on the package.",
+  2
+ ],
+ [
+  "seasoning",
+  "n",
+  "양념",
+  "The seasoning is made from garlic and pepper.",
+  2
+ ],
+ [
+  "spicy",
+  "adj",
+  "매운",
+  "The soup is spicy but not too hot.",
+  1
+ ],
+ [
+  "sweet",
+  "adj",
+  "단맛의",
+  "The sauce is sweet and tangy.",
+  1
+ ],
+ [
+  "savory",
+  "adj",
+  "짭짤한, 고소한",
+  "The savory pancake is popular at lunch.",
+  3
+ ],
+ [
+  "fresh",
+  "adj",
+  "신선한",
+  "The vegetables are fresh from the market.",
+  1
+ ],
+ [
+  "frozen",
+  "adj",
+  "냉동된",
+  "Frozen food should be kept below zero.",
+  1
+ ],
+ [
+  "perishable",
+  "adj",
+  "상하기 쉬운",
+  "Perishable goods are stored in the cooler.",
+  3
+ ],
+ [
+  "expiration date",
+  "n",
+  "유통 기한",
+  "Check the expiration date before serving.",
+  2
+ ],
+ [
+  "best before",
+  "n",
+  "품질 유지 기한",
+  "The best before date is printed on the lid.",
+  3
+ ],
+ [
+  "grill",
+  "v",
+  "굽다",
+  "Grill the fish for five minutes on each side.",
+  1
+ ],
+ [
+  "roast",
+  "v",
+  "오븐에 굽다",
+  "Roast the chicken until golden brown.",
+  2
+ ],
+ [
+  "boil",
+  "v",
+  "끓이다",
+  "Boil the noodles for three minutes.",
+  1
+ ],
+ [
+  "fry",
+  "v",
+  "튀기다",
+  "Fry the potatoes in hot oil.",
+  1
+ ],
+ [
+  "steam",
+  "v",
+  "찌다",
+  "Steam the vegetables for ten minutes.",
+  2
+ ],
+ [
+  "chop",
+  "v",
+  "썰다",
+  "Chop the onions into small pieces.",
+  1
+ ],
+ [
+  "slice",
+  "v",
+  "얇게 썰다",
+  "Slice the bread before serving.",
+  1
+ ],
+ [
+  "mix",
+  "v",
+  "섞다",
+  "Mix the sauce with the noodles.",
+  1
+ ],
+ [
+  "serve",
+  "v",
+  "제공하다, 내놓다",
+  "The cafe serves breakfast until eleven.",
+  1
+ ],
+ [
+  "dine",
+  "v",
+  "식사하다",
+  "We dine out every Friday.",
+  2
+ ],
+ [
+  "order in",
+  "v",
+  "배달시켜 먹다",
+  "Let us order in tonight.",
+  2
+ ],
+ [
+  "cook",
+  "n",
+  "요리사",
+  "The cook prepares the sauce every morning.",
+  2
+ ],
+ [
+  "bakery",
+  "n",
+  "빵집",
+  "The bakery opens at six every day.",
+  1
+ ],
+ [
+  "cafeteria",
+  "n",
+  "구내식당",
+  "The cafeteria serves lunch from eleven to two.",
+  1
+ ],
+ [
+  "food court",
+  "n",
+  "푸드코트",
+  "The food court is on the basement floor.",
+  2
+ ],
+ [
+  "canteen",
+  "n",
+  "사내 식당",
+  "The company canteen offers a daily lunch set.",
+  2
+ ],
+ [
+  "snack bar",
+  "n",
+  "간이 매점",
+  "The snack bar sells coffee and sandwiches.",
+  2
+ ],
+ [
+  "coffee shop",
+  "n",
+  "커피숍",
+  "We met at a coffee shop near the office.",
+  1
+ ],
+ [
+  "beverage menu",
+  "n",
+  "음료 메뉴",
+  "The beverage menu includes herbal tea.",
+  2
+ ],
+ [
+  "wine list",
+  "n",
+  "와인 목록",
+  "The sommelier helped us pick a wine from the list.",
+  3
+ ],
+ [
+  "sommelier",
+  "n",
+  "와인 전문가",
+  "The sommelier paired each course with a wine.",
+  3
+ ],
+ [
+  "dress code",
+  "n",
+  "복장 규정",
+  "The restaurant has a smart dress code.",
+  2
+ ],
+ [
+  "walk-in",
+  "n",
+  "예약 없는 손님",
+  "Walk-ins are welcome after seven.",
+  2
+ ],
+ [
+  "waiting list",
+  "n",
+  "대기 명단",
+  "We were put on the waiting list for an hour.",
+  2
+ ],
+ [
+  "seating",
+  "n",
+  "좌석",
+  "Outdoor seating is available in the garden.",
+  2
+ ],
+ [
+  "table for two",
+  "n",
+  "2인용 테이블",
+  "We would like a table for two by the window.",
+  1
+ ],
+ [
+  "reserved",
+  "adj",
+  "예약된",
+  "This table is reserved for six o'clock.",
+  1
+ ],
+ [
+  "cover charge",
+  "n",
+  "입장료, 기본 요금",
+  "The cover charge includes a drink.",
+  3
+ ],
+ [
+  "service charge",
+  "n",
+  "봉사료",
+  "A ten percent service charge is added.",
+  2
+ ],
+ [
+  "gratuity",
+  "n",
+  "팁, 봉사료",
+  "Gratuity is included in the group bill.",
+  3
+ ],
+ [
+  "split the bill",
+  "v",
+  "계산을 나누다",
+  "We decided to split the bill evenly.",
+  2
+ ],
+ [
+  "refill",
+  "v",
+  "다시 채우다",
+  "The server offered to refill our water.",
+  2
+ ],
+ [
+  "leftover",
+  "n",
+  "남은 음식",
+  "Take the leftovers home in a box.",
+  1
+ ],
+ [
+  "doggy bag",
+  "n",
+  "남은 음식 포장",
+  "Ask for a doggy bag for the rest of the meal.",
+  2
+ ],
+ [
+  "food safety",
+  "n",
+  "식품 안전",
+  "Food safety inspections are held twice a year.",
+  3
+ ],
+ [
+  "hygienic",
+  "adj",
+  "위생적인",
+  "The kitchen is clean and hygienic.",
+  3
+ ],
+ [
+  "sanitize",
+  "v",
+  "소독하다",
+  "Sanitize the counters after every shift.",
+  3
+ ],
+ [
+  "catering menu",
+  "n",
+  "출장 메뉴",
+  "The catering menu lists options for fifty people.",
+  3
+ ],
+ [
+  "banquet",
+  "n",
+  "연회",
+  "The banquet hall seats three hundred guests.",
+  2
+ ],
+ [
+  "wedding reception",
+  "n",
+  "결혼 피로연",
+  "The wedding reception starts at six.",
+  2
+ ],
+ [
+  "taste test",
+  "n",
+  "맛 시식",
+  "The taste test helped choose the new flavor.",
+  3
+ ],
+ [
+  "signature dish",
+  "n",
+  "대표 요리",
+  "The signature dish is slow-cooked beef.",
+  3
+ ],
+ [
+  "ingredient supplier",
+  "n",
+  "식자재 공급업체",
+  "The ingredient supplier delivers every morning.",
+  3
+ ],
+ [
+  "inventory count",
+  "n",
+  "재고 조사",
+  "The inventory count is done each Sunday.",
+  3
+ ],
+ [
+  "cuisine type",
+  "n",
+  "요리 종류",
+  "Choose a cuisine type from the list.",
+  2
+ ],
+ [
+  "pastry",
+  "n",
+  "페이스트리",
+  "The croissant is the best pastry here.",
+  2
+ ],
+ [
+  "bread",
+  "n",
+  "빵",
+  "Fresh bread is baked every hour.",
+  1
+ ],
+ [
+  "cheese",
+  "n",
+  "치즈",
+  "The sandwich has cheese and ham.",
+  1
+ ],
+ [
+  "soup",
+  "n",
+  "수프",
+  "The tomato soup is served hot.",
+  1
+ ],
+ [
+  "salad",
+  "n",
+  "샐러드",
+  "The chicken salad is light and healthy.",
+  1
+ ],
+ [
+  "sauce",
+  "n",
+  "소스",
+  "Add a little sauce if you like it spicy.",
+  1
+ ]
+]

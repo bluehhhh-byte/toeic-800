@@ -12,11 +12,14 @@ export function defaultState() {
       dailyHours: 1,
       startDate: '',
       ttsRate: 1,
+      newPerDay: 20, // 하루 신규 단어 한도
     },
     cards: {}, // wordId -> { ease, interval, reps, due }
+    introduced: {}, // 'YYYY-MM-DD' -> 그날 처음 외우기 시작한 단어 수
     done: {}, // 'YYYY-MM-DD' -> [taskId, ...]
-    quizLog: [], // { date, qid, correct }
-    notebook: {}, // qid -> { count, lastDate, solved }
+    quizLog: [], // { date, qid, correct, part, type, difficulty }
+    notebook: {}, // qid -> { count, lastDate, solved, part, type }
+    mockResults: [], // { date, mode, seconds, total, correct, byPart, approx }
     activeDays: [], // 학습한 날짜 목록
   };
 }
@@ -36,9 +39,11 @@ export function normalizeState(raw) {
     version: SCHEMA_VERSION,
     settings: { ...base.settings, ...obj(raw.settings) },
     cards: obj(raw.cards),
+    introduced: obj(raw.introduced),
     done: obj(raw.done),
     quizLog: arr(raw.quizLog),
     notebook: obj(raw.notebook),
+    mockResults: arr(raw.mockResults),
     activeDays: arr(raw.activeDays),
   };
 }

@@ -1,0 +1,72 @@
+[
+ [
+  "appointment",
+  "n",
+  "약속, 예약 진료",
+  "I have a dentist appointment at ten.",
+  3
+ ],
+ [
+  "clinic",
+  "n",
+  "병원, 진료소",
+  "The clinic opens at eight every morning.",
+  1
+ ],
+ [
+  "pharmacy",
+  "n",
+  "약국",
+  "Pick up your medicine at the pharmacy.",
+  2
+ ],
+ [
+  "prescription",
+  "n",
+  "처방전",
+  "The doctor wrote a prescription for antibiotics.",
+  3
+ ],
+ [
+  "insurance",
+  "n",
+  "보험",
+  "Health insurance covers most hospital costs.",
+  2
+ ],
+ [
+  "facility",
+  "n",
+  "시설",
+  "The sports facility is open to all members.",
+  2
+ ],
+ [
+  "gym",
+  "n",
+  "체육관",
+  "I go to the gym three times a week.",
+  1
+ ],
+ [
+  "safety",
+  "n",
+  "안전",
+  "Safety rules must be followed at all times.",
+  1
+ ],
+ [
+  "emergency",
+  "n",
+  "비상사태",
+  "Call the front desk in an emergency.",
+  2
+ ],
+ [
+  "hygiene",
+  "n",
+  "위생",
+  "Good hygiene prevents many illnesses.",
+  2
+ ]
+]

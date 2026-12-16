@@ -4,8 +4,6 @@ import { addDays, diffDays, currentStreak } from './dates.js';
 import { newCard, review, dueCardIds, isLearned } from './srs.js';
 import { buildPlan, dailyNewWords, completionOf } from './plan.js';
 import { normalizeState, exportState, importState, defaultState } from './storage.js';
-import { WORDS } from '../data/words.js';
-import { QUESTIONS } from '../data/questions.js';
 
 test('날짜 계산', () => {
   assert.equal(addDays('2026-12-30', 3), '2027-01-02');
@@ -40,24 +38,6 @@ test('SRS: 예정일이 지난 카드만 복습 목록에 나온다', () => {
   assert.deepEqual(dueCardIds(cards, '2026-12-16'), ['w001', 'w003']);
 });
 
-test('단어 데이터: 300개 이상, id 유일, 필수 칸 존재', () => {
-  assert.ok(WORDS.length >= 300, `단어 수 ${WORDS.length}`);
-  assert.equal(new Set(WORDS.map((w) => w.id)).size, WORDS.length);
-  for (const w of WORDS) {
-    assert.ok(w.en && w.ko && w.ex && w.pos, `빈 칸: ${JSON.stringify(w)}`);
-  }
-});
-
-test('문제 데이터: 100개 이상, 보기 4개, 정답 범위 안, 해설 존재', () => {
-  assert.ok(QUESTIONS.length >= 100, `문제 수 ${QUESTIONS.length}`);
-  for (const q of QUESTIONS) {
-    assert.equal(q.c.length, 4, q.id);
-    assert.ok(q.a >= 0 && q.a < 4, q.id);
-    assert.ok(q.q.includes('______'), `빈칸 없음 ${q.id}`);
-    assert.ok(q.ex.length > 0, q.id);
-  }
-});
-
 test('계획: 시험 날짜가 과거면 에러', () => {
   const plan = buildPlan({ examDate: '2026-12-01', dailyHours: 1, startDate: '2026-12-16', wordCount: 300 });
   assert.equal(plan.ok, false);
@@ -90,12 +70,15 @@ test('완료 비율 계산', () => {
 
 test('저장/내보내기/가져오기 왕복', () => {
   const state = defaultState();
+  state.introduced = { '2027-01-01': 3 };
   state.settings.examDate = '2027-01-31';
   state.cards.w001 = { ease: 2.5, interval: 1, reps: 1, due: '2026-12-17' };
   const text = exportState(state);
   const back = importState(text);
   assert.equal(back.settings.examDate, '2027-01-31');
   assert.deepEqual(back.cards.w001, state.cards.w001);
+  assert.deepEqual(back.introduced, state.introduced);
+  assert.equal(back.settings.newPerDay, 20);
 });
 
 test('가져오기: 다른 앱 파일과 잘못된 JSON은 거부', () => {

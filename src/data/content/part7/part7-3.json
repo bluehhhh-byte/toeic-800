@@ -1,0 +1,472 @@
+[
+ {
+  "id": "p7-16",
+  "setType": "multi",
+  "title": "Email chain about a catering order",
+  "docs": [
+   {
+    "kind": "email",
+    "title": "Email 1",
+    "body": "From: Laura Benson\nTo: Riverside Catering\nSubject: Order for June 20 launch event\n\nHello,\n\nI am writing to order food for our product launch event on June 20 at the Westgate Hall. We expect about eighty guests. We would like a buffet with two vegetarian options and one gluten-free dish. Could you also provide a dessert table? Please send a written quote by June 5 so that we can finalize the budget.\n\nThank you,\nLaura Benson, Events Manager"
+   },
+   {
+    "kind": "email",
+    "title": "Email 2",
+    "body": "From: Carlos Mendez\nTo: Laura Benson\nSubject: Re: Order for June 20 launch event\n\nDear Ms. Benson,\n\nThank you for considering Riverside Catering. Our buffet package for eighty guests includes two vegetarian mains, one gluten-free option, and a dessert table at no extra cost. The total quote is attached. Note that our standard package does not include staff for setup; that service is available for an additional fee of two hundred dollars. Please confirm your order by June 10 to secure the date.\n\nBest regards,\nCarlos Mendez"
+   },
+   {
+    "kind": "email",
+    "title": "Email 3",
+    "body": "From: Laura Benson\nTo: Carlos Mendez\nSubject: Re: Re: Order for June 20 launch event\n\nHi Carlos,\n\nThe quote looks good. We would like to add the setup service, since our own staff will be busy with the presentation. Also, could you change one vegetarian dish to a seafood option? Our CEO has requested it. Please send the revised invoice by June 12, and we will sign the agreement right away.\n\nThanks,\nLaura"
+   }
+  ],
+  "questions": [
+   {
+    "id": "p7-16-1",
+    "type": "주제·목적",
+    "difficulty": 2,
+    "q": "What is the main purpose of the email chain?",
+    "c": [
+     "To arrange catering for a launch event",
+     "To complain about a late invoice",
+     "To hire new event staff",
+     "To change the date of a product launch"
+    ],
+    "a": 0,
+    "ex": "세 통의 이메일 모두 6월 20일 행사의 케이터링 주문과 조건 조율에 관한 내용입니다."
+   },
+   {
+    "id": "p7-16-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What is included in the standard package at no extra cost?",
+    "c": [
+     "Two vegetarian mains, a gluten-free option, and a dessert table",
+     "Setup staff and cleanup",
+     "Tables and chairs for all guests",
+     "Beverages and a bar service"
+    ],
+    "a": 0,
+    "ex": "Carlos는 표준 패키지에 채식 메인 2종, 글루텐 프리 요리, 디저트 테이블이 추가 비용 없이 포함된다고 말합니다."
+   },
+   {
+    "id": "p7-16-3",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What does Ms. Benson decide to add to the order?",
+    "c": [
+     "A setup service",
+     "A second dessert table",
+     "A live music performance",
+     "Extra vegetarian dishes"
+    ],
+    "a": 0,
+    "ex": "Laura는 자사 직원이 바쁘다는 이유로 설치 서비스(setup service)를 추가하고 싶다고 말합니다."
+   },
+   {
+    "id": "p7-16-4",
+    "type": "추론",
+    "difficulty": 3,
+    "q": "What can be inferred about the CEO's request?",
+    "c": [
+     "It changes the vegetarian dish to a seafood dish.",
+     "It delays the event to July.",
+     "It cancels the dessert table.",
+     "It increases the number of guests."
+    ],
+    "a": 0,
+    "ex": "Laura는 CEO의 요청에 따라 채식 요리 한 가지를 해산물 요리로 바꾸고 싶다고 말합니다."
+   },
+   {
+    "id": "p7-16-5",
+    "type": "NOT 문제",
+    "difficulty": 3,
+    "q": "What is NOT mentioned in the email chain?",
+    "c": [
+     "The total quote is attached.",
+     "The guest count is about eighty.",
+     "A signed agreement will be sent by fax.",
+     "The order must be confirmed by June 10."
+    ],
+    "a": 2,
+    "ex": "NOT 문제: 견적서 첨부, 손님 약 80명, 6월 10일 확인 기한은 언급됩니다. 팩스로 계약서를 보낸다는 내용은 없습니다."
+   }
+  ]
+ },
+ {
+  "id": "p7-17",
+  "setType": "multi",
+  "title": "Notice and schedule for a city transit change",
+  "docs": [
+   {
+    "kind": "notice",
+    "title": "Transit Notice",
+    "body": "Beginning May 1, the Route 14 bus will be extended to serve the new Lakeview Business Park. The bus will run every twelve minutes during weekday peak hours and every thirty minutes at other times. Riders with a monthly pass will not need to pay an additional fee for the extended route."
+   },
+   {
+    "kind": "article",
+    "title": "Local News",
+    "body": "The city transit authority says the extension responds to requests from more than two hundred employees at the business park, who had complained about long walks from the nearest station. However, the authority also announced that the Route 9 bus, which previously served the park, will be discontinued after April 30. Officials said that few passengers used the route and that most riders can now transfer at Central Station."
+   },
+   {
+    "kind": "email",
+    "title": "Message from HR",
+    "body": "To all Lakeview employees: Please note that the new Route 14 schedule takes effect on May 1. If you usually ride the Route 9 bus, you may transfer at Central Station. The HR office has also arranged for a shuttle service on the first week of May for staff who need help adjusting to the new route. Shuttle times will be posted on the intranet."
+   }
+  ],
+  "questions": [
+   {
+    "id": "p7-17-1",
+    "type": "주제·목적",
+    "difficulty": 2,
+    "q": "What is the main subject of the three documents?",
+    "c": [
+     "A change in bus service to a business park",
+     "A new monthly transit pass price",
+     "The construction of a new train station",
+     "A dispute between employees and HR"
+    ],
+    "a": 0,
+    "ex": "세 문서 모두 버스 노선 변경과 그에 따른 이용 안내를 다루고 있습니다."
+   },
+   {
+    "id": "p7-17-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "How often will the Route 14 bus run during weekday peak hours?",
+    "c": [
+     "Every twelve minutes",
+     "Every thirty minutes",
+     "Every hour",
+     "Every five minutes"
+    ],
+    "a": 0,
+    "ex": "공지에 평일 출퇴근 시간에는 12분 간격으로 운행한다고 나옵니다."
+   },
+   {
+    "id": "p7-17-3",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "Why is the Route 9 bus being discontinued?",
+    "c": [
+     "Few passengers used it",
+     "The bus company went bankrupt",
+     "The park closed permanently",
+     "It was replaced by a train line"
+    ],
+    "a": 0,
+    "ex": "기사에서 시 당국은 Route 9를 이용하는 승객이 적어 폐지한다고 밝혔습니다."
+   },
+   {
+    "id": "p7-17-4",
+    "type": "추론",
+    "difficulty": 3,
+    "q": "What can be inferred about the employees at Lakeview Business Park?",
+    "c": [
+     "They had complained about long walks from the station.",
+     "They are being moved to a different office.",
+     "They will pay higher fares on the new route.",
+     "They helped design the new bus schedule."
+    ],
+    "a": 0,
+    "ex": "기사에서 200명 이상의 직원이 역에서 먼 거리 도보에 불만을 제기했다고 나옵니다. 이것이 노선 연장의 계기입니다."
+   },
+   {
+    "id": "p7-17-5",
+    "type": "의도 파악",
+    "difficulty": 3,
+    "q": "In the HR message, why does the writer mention the shuttle service?",
+    "c": [
+     "To help staff who have trouble with the new route",
+     "To advertise a new company car program",
+     "To announce that the Route 14 bus will be cancelled",
+     "To request volunteers for the morning shift"
+    ],
+    "a": 0,
+    "ex": "HR은 새 노선에 적응하기 어려운 직원을 위해 셔틀을 마련했다고 말합니다. 따라서 적응을 돕기 위한 의도입니다."
+   }
+  ]
+ },
+ {
+  "id": "p7-18",
+  "setType": "multi",
+  "title": "Invoice and payment notice for a supplier",
+  "docs": [
+   {
+    "kind": "form",
+    "title": "Invoice #4471",
+    "body": "Supplier: Northgate Paper Co.\nBill to: Kimura Design Studio\nItems: 40 boxes of A4 copy paper (x $18.50), 12 toner cartridges (x $64.00), 6 whiteboard markers packs (x $9.25)\nSubtotal: $1,548.50\nDiscount (early payment, 2%): –$30.97\nTotal due: $1,517.53\nPayment due: within 30 days of invoice date"
+   },
+   {
+    "kind": "email",
+    "title": "Email from Kimura accounting",
+    "body": "From: Helen Shaw\nTo: Northgate Paper Co. Billing\nSubject: Invoice #4471\n\nWe received invoice #4471 and would like to confirm the amounts. The toner cartridges were listed at the wrong price on our purchase order; our agreed price was $58.00 each. Could you issue a corrected invoice? We intend to pay the full amount as soon as the correction is made, so we can still take advantage of the early payment discount."
+   },
+   {
+    "kind": "notice",
+    "title": "Northgate reply",
+    "body": "Thank you for your message. We have reviewed the purchase order and confirm that the toner price should be $58.00 per cartridge. A revised invoice will be issued today. Please note that the early payment discount applies only if payment is received within ten days of the revised invoice date. Thank you for your business."
+   }
+  ],
+  "questions": [
+   {
+    "id": "p7-18-1",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What was the original unit price of the toner cartridges on the invoice?",
+    "c": [
+     "$64.00",
+     "$58.00",
+     "$18.50",
+     "$9.25"
+    ],
+    "a": 0,
+    "ex": "송장에는 토너 카트리지 1개당 64달러로 기재되어 있습니다. 이후 정정된 가격은 58달러입니다."
+   },
+   {
+    "id": "p7-18-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "Why does Ms. Shaw contact the supplier?",
+    "c": [
+     "The toner was billed at an incorrect price",
+     "The paper arrived damaged",
+     "The payment deadline was missed",
+     "The markers were never delivered"
+    ],
+    "a": 0,
+    "ex": "Shaw는 토너 가격이 구매 주문서와 다르게 잘못 청구되었다고 말하며 정정 송장을 요청합니다."
+   },
+   {
+    "id": "p7-18-3",
+    "type": "추론",
+    "difficulty": 3,
+    "q": "What is the most likely amount of the corrected total?",
+    "c": [
+     "Less than $1,517.53",
+     "More than $1,548.50",
+     "Exactly $1,548.50",
+     "Exactly $1,000.00"
+    ],
+    "a": 0,
+    "ex": "카트리지 가격이 64달러에서 58달러로 내려갔으므로 총액은 원래 금액보다 낮아집니다. 조정된 청구서의 총액은 1,517.53달러보다 적을 가능성이 큽니다."
+   },
+   {
+    "id": "p7-18-4",
+    "type": "NOT 문제",
+    "difficulty": 3,
+    "q": "What is NOT stated about the early payment discount?",
+    "c": [
+     "It is 2% of the subtotal.",
+     "It applies only within ten days of the revised invoice date.",
+     "It was offered on the original invoice.",
+     "It is valid for every type of payment method."
+    ],
+    "a": 3,
+    "ex": "NOT 문제: 소계의 2% 할인, 정정 송장일 기준 10일 이내 적용, 원래 송장의 할인 제공은 언급됩니다. 모든 결제 수단에 적용된다는 내용은 없습니다."
+   },
+   {
+    "id": "p7-18-5",
+    "type": "의도 파악",
+    "difficulty": 3,
+    "q": "In the email, why does Ms. Shaw say, \"We intend to pay the full amount as soon as the correction is made\"?",
+    "c": [
+     "To show that the company will pay promptly and still expects the discount",
+     "To threaten to cancel the order",
+     "To ask for a longer payment period",
+     "To refuse to pay any fee"
+    ],
+    "a": 0,
+    "ex": "Shaw는 정정이 끝나면 즉시 전액을 지급하겠다고 말해, 신속하게 결제하고 할인을 받고 싶다는 의도를 드러냅니다."
+   }
+  ]
+ },
+ {
+  "id": "p7-19",
+  "setType": "multi",
+  "title": "Advertisement, review, and reply about a hotel",
+  "docs": [
+   {
+    "kind": "advertisement",
+    "title": "Hotel advertisement",
+    "body": "Stay at the Seaside Grand Hotel this season and enjoy our new rooftop pool, open from May through September. Every room includes free breakfast and access to the fitness center. Guests who book for three nights or more will receive a voucher for a spa treatment. Reservations can be made through our website or by phone."
+   },
+   {
+    "kind": "review",
+    "title": "Guest review",
+    "body": "I stayed at the Seaside Grand for four nights in July. The rooftop pool was beautiful, but it was often crowded by late morning, so I recommend going early. The breakfast buffet had a good selection, although the coffee machine was out of order on my last morning. My room faced the sea, which was wonderful. The spa voucher was not valid on weekends, which was not mentioned in the advertisement."
+   },
+   {
+    "kind": "email",
+    "title": "Manager's reply",
+    "body": "Dear Guest,\n\nThank you for your feedback. We are sorry that the coffee machine was not working on your last morning; it has since been repaired. We have also added a note on our website about the weekend restriction for spa vouchers. We hope you will consider staying with us again soon, and we would be happy to offer you a complimentary upgrade on your next visit.\n\nWarm regards,\nGuest Relations, Seaside Grand Hotel"
+   }
+  ],
+  "questions": [
+   {
+    "id": "p7-19-1",
+    "type": "세부 정보",
+    "difficulty": 1,
+    "q": "What is included with every room?",
+    "c": [
+     "Free breakfast and access to the fitness center",
+     "Free parking and airport transfers",
+     "A complimentary minibar",
+     "Daily laundry service"
+    ],
+    "a": 0,
+    "ex": "광고는 모든 객실에 무료 아침 식사와 피트니스 센터 이용권이 포함된다고 말합니다."
+   },
+   {
+    "id": "p7-19-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What problem did the reviewer have with the spa voucher?",
+    "c": [
+     "It could not be used on weekends.",
+     "It had expired before she arrived.",
+     "It only covered massages.",
+     "It was not given to her at check-in."
+    ],
+    "a": 0,
+    "ex": "후기 작성자는 스파 바우처가 주말에는 사용할 수 없었다고 말하며 광고에 이 내용이 없었다고 지적합니다."
+   },
+   {
+    "id": "p7-19-3",
+    "type": "추론",
+    "difficulty": 2,
+    "q": "What is the reviewer most likely to do on her next visit?",
+    "c": [
+     "Accept the upgrade offered by the hotel",
+     "Book the rooftop pool for a private party",
+     "Stay at a different hotel",
+     "Ask for a refund for breakfast"
+    ],
+    "a": 0,
+    "ex": "매니저가 다음 방문 시 무료 업그레이드를 제안했고, 후기 작성자가 다시 방문할 가능성이 있다고 볼 수 있습니다. 따라서 업그레이드를 받을 가능성이 높다는 추론이 가장 적절합니다."
+   },
+   {
+    "id": "p7-19-4",
+    "type": "NOT 문제",
+    "difficulty": 3,
+    "q": "Which is NOT mentioned about the rooftop pool?",
+    "c": [
+     "It is open from May through September.",
+     "It was crowded late in the morning.",
+     "It has a separate entrance for children.",
+     "It was praised by the reviewer as beautiful."
+    ],
+    "a": 2,
+    "ex": "NOT 문제: 운영 기간, 오전 늦게 혼잡함, 리뷰어가 아름답다고 한 평가는 언급됩니다. 아이 전용 출입구는 언급되지 않았습니다."
+   },
+   {
+    "id": "p7-19-5",
+    "type": "문장 삽입",
+    "difficulty": 3,
+    "q": "In the manager's reply, what does \"We have also added a note on our website\" most likely refer to?",
+    "c": [
+     "A notice about the weekend restriction for spa vouchers",
+     "A list of nearby restaurants",
+     "A map of the rooftop pool area",
+     "A schedule for the fitness center"
+    ],
+    "a": 0,
+    "ex": "매니저는 웹사이트에 주말 스파 바우처 제한에 관한 안내를 추가했다고 말합니다. 이는 후기에서 지적된 내용에 대한 조치입니다."
+   }
+  ]
+ },
+ {
+  "id": "p7-20",
+  "setType": "multi",
+  "title": "Job posting, application, and interview schedule",
+  "docs": [
+   {
+    "kind": "notice",
+    "title": "Job posting",
+    "body": "Position: Junior Accountant, Hansol Trading\nResponsibilities: Prepare monthly reports, process invoices, and assist with the annual audit. Candidates should have a degree in accounting or finance and at least one year of experience with spreadsheet software. Fluency in English is required. Applications must be submitted by August 15 through the online careers page. Only shortlisted candidates will be contacted."
+   },
+   {
+    "kind": "email",
+    "title": "Application email",
+    "body": "From: Minjae Kwon\nTo: Hansol Trading Careers\nSubject: Application for Junior Accountant\n\nDear Hiring Team,\n\nI am applying for the junior accountant position. I graduated last year with a degree in finance and have worked for two years at a small firm, where I prepared monthly reports and managed client invoices. I am confident in advanced spreadsheet functions and have taken a business English course. My resume is attached. I am available for an interview at any time after August 20.\n\nSincerely,\nMinjae Kwon"
+   },
+   {
+    "kind": "email",
+    "title": "Interview invitation",
+    "body": "Dear Mr. Kwon,\n\nThank you for applying. We are pleased to invite you to an interview on August 27 at 10:30 a.m. at our head office. The interview will include a short written test on spreadsheet skills, so please bring your own laptop. If you need to reschedule, please let us know by August 25. We look forward to meeting you.\n\nHansol Trading Human Resources"
+   }
+  ],
+  "questions": [
+   {
+    "id": "p7-20-1",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What is required of candidates according to the job posting?",
+    "c": [
+     "A degree in accounting or finance and English fluency",
+     "Five years of audit experience",
+     "A certificate from a government agency",
+     "Knowledge of a foreign language other than English"
+    ],
+    "a": 0,
+    "ex": "구인 공고는 회계 또는 재무 학위와 영어 유창성을 요구합니다."
+   },
+   {
+    "id": "p7-20-2",
+    "type": "주제·목적",
+    "difficulty": 2,
+    "q": "What is the purpose of the interview invitation?",
+    "c": [
+     "To schedule an interview and explain its format",
+     "To reject the applicant",
+     "To request a salary history",
+     "To announce the job offer"
+    ],
+    "a": 0,
+    "ex": "면접 초대 이메일은 면접 날짜, 장소, 시험 형식을 안내하는 목적입니다."
+   },
+   {
+    "id": "p7-20-3",
+    "type": "추론",
+    "difficulty": 3,
+    "q": "Why does Mr. Kwon mention that he is available after August 20?",
+    "c": [
+     "He is not free before that date and wants a time slot.",
+     "He wants to start working right away.",
+     "He is moving to another city in late August.",
+     "He needs more time to finish his degree."
+    ],
+    "a": 0,
+    "ex": "Mr. Kwon은 8월 20일 이후에 면접이 가능하다고 밝혀 면접 시간 조율을 돕고 있습니다."
+   },
+   {
+    "id": "p7-20-4",
+    "type": "세부 정보",
+    "difficulty": 1,
+    "q": "What must Mr. Kwon bring to the interview?",
+    "c": [
+     "His own laptop",
+     "A printed copy of his degree",
+     "A reference letter from his former employer",
+     "A cover letter in English"
+    ],
+    "a": 0,
+    "ex": "면접 초대 이메일은 노트북을 직접 가져오라고 요청합니다. 쓰기 시험에서 스프레드시트 기술을 평가하기 때문입니다."
+   },
+   {
+    "id": "p7-20-5",
+    "type": "NOT 문제",
+    "difficulty": 3,
+    "q": "Which is NOT true about the application process?",
+    "c": [
+     "Applications must be submitted through the online careers page.",
+     "Only shortlisted candidates will be contacted.",
+     "The position requires preparing monthly reports.",
+     "Candidates may cancel the interview without notice."
+    ],
+    "a": 3,
+    "ex": "NOT 문제: 온라인 지원, 최종 후보에게만 연락, 월간 보고서 업무는 공고에 나옵니다. 사전 통보 없이 면접을 취소할 수 있다는 내용은 없으며, 일정 변경은 8월 25일까지 미리 알려야 합니다."
+   }
+  ]
+ }
+]

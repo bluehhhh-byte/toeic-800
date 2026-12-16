@@ -1,0 +1,1136 @@
+[
+ [
+  "agenda item",
+  "n",
+  "회의 안건",
+  "Each agenda item needs a short summary before the meeting.",
+  2
+ ],
+ [
+  "memo",
+  "n",
+  "메모, 사내 공문",
+  "She sent a memo about the new parking rules.",
+  1
+ ],
+ [
+  "stationery",
+  "n",
+  "문구류",
+  "The office stationery is kept in the supply closet.",
+  2
+ ],
+ [
+  "filing cabinet",
+  "n",
+  "서류 보관함",
+  "Old contracts are stored in the filing cabinet.",
+  2
+ ],
+ [
+  "photocopier",
+  "n",
+  "복사기",
+  "The photocopier on the third floor is out of toner.",
+  2
+ ],
+ [
+  "file",
+  "v",
+  "파일로 보관하다, 제출하다",
+  "Please file the receipts in the blue folder.",
+  1
+ ],
+ [
+  "document",
+  "n",
+  "문서",
+  "Please sign the document and return it today.",
+  1
+ ],
+ [
+  "draft",
+  "n",
+  "초안",
+  "This is only a draft, so do not share it yet.",
+  1
+ ],
+ [
+  "final version",
+  "n",
+  "최종본",
+  "The final version will be sent to all staff.",
+  1
+ ],
+ [
+  "minutes",
+  "n",
+  "회의록",
+  "The minutes of the meeting are posted on the intranet.",
+  2
+ ],
+ [
+  "intranet",
+  "n",
+  "사내 전산망",
+  "Company policies are listed on the intranet.",
+  3
+ ],
+ [
+  "bulletin board",
+  "n",
+  "게시판",
+  "The schedule is pinned to the bulletin board.",
+  1
+ ],
+ [
+  "reception desk",
+  "n",
+  "안내 데스크",
+  "Visitors should check in at the reception desk.",
+  1
+ ],
+ [
+  "office supplies",
+  "n",
+  "사무용품",
+  "We ordered new office supplies for the team.",
+  1
+ ],
+ [
+  "headset",
+  "n",
+  "헤드셋",
+  "Use the headset during conference calls.",
+  1
+ ],
+ [
+  "workstation",
+  "n",
+  "업무 공간, 작업대",
+  "Each workstation has a monitor and a phone.",
+  2
+ ],
+ [
+  "cubicle",
+  "n",
+  "칸막이 사무 공간",
+  "His cubicle is near the window.",
+  2
+ ],
+ [
+  "conference room",
+  "n",
+  "회의실",
+  "The conference room is booked until noon.",
+  1
+ ],
+ [
+  "meeting room",
+  "n",
+  "회의실",
+  "Please reserve a meeting room for the interview.",
+  1
+ ],
+ [
+  "brainstorm",
+  "v",
+  "브레인스토밍하다",
+  "The team will brainstorm new product names today.",
+  2
+ ],
+ [
+  "delegate",
+  "v",
+  "위임하다",
+  "A good manager knows when to delegate tasks.",
+  3
+ ],
+ [
+  "coordinate",
+  "v",
+  "조율하다",
+  "She coordinates the schedules of all regional offices.",
+  3
+ ],
+ [
+  "oversee",
+  "v",
+  "감독하다",
+  "He oversees the quality control team.",
+  3
+ ],
+ [
+  "supervise",
+  "v",
+  "감독하다",
+  "The chief engineer supervises three projects.",
+  3
+ ],
+ [
+  "update",
+  "v",
+  "갱신하다",
+  "Please update the spreadsheet before Monday.",
+  2
+ ],
+ [
+  "retrieve",
+  "v",
+  "검색하여 가져오다",
+  "You can retrieve old emails from the archive folder.",
+  3
+ ],
+ [
+  "archive",
+  "v",
+  "보관하다",
+  "Please archive the files after the project ends.",
+  3
+ ],
+ [
+  "prioritize",
+  "v",
+  "우선순위를 정하다",
+  "We must prioritize urgent requests first.",
+  3
+ ],
+ [
+  "expedite",
+  "v",
+  "서두르다, 촉진하다",
+  "We can expedite the order for a small fee.",
+  3
+ ],
+ [
+  "verify",
+  "v",
+  "확인하다",
+  "Please verify the accuracy of the figures.",
+  3
+ ],
+ [
+  "approval",
+  "n",
+  "승인",
+  "The purchase needs approval from the finance team.",
+  2
+ ],
+ [
+  "authorization",
+  "n",
+  "권한 부여, 허가",
+  "You need written authorization to access the server.",
+  3
+ ],
+ [
+  "procedure",
+  "n",
+  "절차",
+  "Follow the procedure to request leave.",
+  2
+ ],
+ [
+  "guideline",
+  "n",
+  "지침",
+  "The guidelines explain how to file a report.",
+  2
+ ],
+ [
+  "policy",
+  "n",
+  "정책, 방침",
+  "The new policy takes effect next month.",
+  1
+ ],
+ [
+  "regulation",
+  "n",
+  "규정",
+  "All staff must follow the safety regulations.",
+  3
+ ],
+ [
+  "compliance",
+  "n",
+  "규정 준수",
+  "Compliance training is required every year.",
+  3
+ ],
+ [
+  "correspondence",
+  "n",
+  "서신, 연락",
+  "Our correspondence has been filed by date.",
+  3
+ ],
+ [
+  "notice",
+  "n",
+  "공지",
+  "A notice was posted about the power outage.",
+  1
+ ],
+ [
+  "reminder",
+  "n",
+  "알림, 상기시키는 것",
+  "Send a reminder to everyone one day before the deadline.",
+  1
+ ],
+ [
+  "summary",
+  "n",
+  "요약",
+  "Please write a summary of the report in one page.",
+  2
+ ],
+ [
+  "outline",
+  "n",
+  "개요",
+  "The outline of the speech is ready.",
+  2
+ ],
+ [
+  "chart",
+  "n",
+  "도표",
+  "The chart shows monthly sales for the year.",
+  1
+ ],
+ [
+  "spreadsheet",
+  "n",
+  "스프레드시트",
+  "The budget spreadsheet has a formula error.",
+  2
+ ],
+ [
+  "database",
+  "n",
+  "데이터베이스",
+  "Customer records are stored in the database.",
+  2
+ ],
+ [
+  "password",
+  "n",
+  "비밀번호",
+  "Change your password every three months.",
+  1
+ ],
+ [
+  "login",
+  "n",
+  "로그인 정보",
+  "Please check your login before the training.",
+  2
+ ],
+ [
+  "printer",
+  "n",
+  "프린터",
+  "The printer on the second floor is working again.",
+  1
+ ],
+ [
+  "staff meeting",
+  "n",
+  "직원 회의",
+  "The weekly staff meeting starts at nine.",
+  1
+ ],
+ [
+  "quarterly",
+  "adj",
+  "분기별의",
+  "The quarterly report is due at the end of March.",
+  2
+ ],
+ [
+  "annual",
+  "adj",
+  "연간의",
+  "The annual party will be held in December.",
+  1
+ ],
+ [
+  "monthly",
+  "adj",
+  "월간의",
+  "We review the monthly results every first Monday.",
+  1
+ ],
+ [
+  "weekly",
+  "adj",
+  "주간의",
+  "The weekly meeting is short and focused.",
+  1
+ ],
+ [
+  "daily",
+  "adj",
+  "매일의",
+  "The daily report is sent before 6 p.m.",
+  1
+ ],
+ [
+  "internal",
+  "adj",
+  "내부의",
+  "Internal memos are only for employees.",
+  2
+ ],
+ [
+  "external",
+  "adj",
+  "외부의",
+  "External guests need a visitor pass.",
+  2
+ ],
+ [
+  "confidential",
+  "adj",
+  "기밀의",
+  "The salary data is strictly confidential.",
+  3
+ ],
+ [
+  "unavailable",
+  "adj",
+  "이용할 수 없는",
+  "The manager is unavailable until Tuesday.",
+  2
+ ],
+ [
+  "overdue",
+  "adj",
+  "기한이 지난",
+  "Several invoices are now overdue.",
+  2
+ ],
+ [
+  "pending",
+  "adj",
+  "보류 중인",
+  "Your request is still pending approval.",
+  3
+ ],
+ [
+  "completed",
+  "adj",
+  "완료된",
+  "The completed forms go to the HR office.",
+  2
+ ],
+ [
+  "incomplete",
+  "adj",
+  "불완전한",
+  "The application was incomplete and was returned.",
+  3
+ ],
+ [
+  "urgently",
+  "adv",
+  "긴급하게",
+  "Please reply urgently, because the client is waiting.",
+  3
+ ],
+ [
+  "promptly",
+  "adv",
+  "신속하게",
+  "Please reply promptly to all messages.",
+  2
+ ],
+ [
+  "thoroughly",
+  "adv",
+  "철저히",
+  "Please review the contract thoroughly.",
+  3
+ ],
+ [
+  "regularly",
+  "adv",
+  "정기적으로",
+  "Staff members meet regularly to share updates.",
+  2
+ ],
+ [
+  "occasionally",
+  "adv",
+  "가끔",
+  "I occasionally work from home on Fridays.",
+  3
+ ],
+ [
+  "in advance",
+  "adv",
+  "미리",
+  "Please book the room in advance.",
+  2
+ ],
+ [
+  "on schedule",
+  "adv",
+  "일정대로",
+  "The project is on schedule for the April launch.",
+  2
+ ],
+ [
+  "ahead of time",
+  "adv",
+  "미리",
+  "Please send the agenda ahead of time.",
+  2
+ ],
+ [
+  "in person",
+  "adv",
+  "직접",
+  "The interview will be held in person.",
+  2
+ ],
+ [
+  "via email",
+  "adv",
+  "이메일로",
+  "Send your questions via email.",
+  2
+ ],
+ [
+  "on behalf of",
+  "prep",
+  "~을 대신하여",
+  "I am writing on behalf of the sales team.",
+  3
+ ],
+ [
+  "in charge of",
+  "prep",
+  "~을 담당하는",
+  "Who is in charge of the event?",
+  2
+ ],
+ [
+  "in accordance with",
+  "prep",
+  "~에 따라",
+  "The fees are calculated in accordance with the contract.",
+  3
+ ],
+ [
+  "as a result of",
+  "prep",
+  "~의 결과로",
+  "Sales rose as a result of the new campaign.",
+  2
+ ],
+ [
+  "with regard to",
+  "prep",
+  "~에 관하여",
+  "With regard to your request, we will call you.",
+  3
+ ],
+ [
+  "prior to",
+  "prep",
+  "~ 이전에",
+  "Please register prior to the workshop.",
+  3
+ ],
+ [
+  "in addition to",
+  "prep",
+  "~에 더하여",
+  "In addition to salary, staff receive travel allowances.",
+  2
+ ],
+ [
+  "on time",
+  "adv",
+  "제시간에",
+  "Please arrive on time for the meeting.",
+  1
+ ],
+ [
+  "out of office",
+  "adj",
+  "부재중인",
+  "I am out of office until Thursday.",
+  2
+ ],
+ [
+  "assistant",
+  "n",
+  "보조원, 비서",
+  "The assistant manager will lead the training.",
+  1
+ ],
+ [
+  "secretary",
+  "n",
+  "비서",
+  "The secretary keeps the director's calendar.",
+  1
+ ],
+ [
+  "administration",
+  "n",
+  "행정, 관리 부서",
+  "The administration office handles all forms.",
+  3
+ ],
+ [
+  "executive",
+  "n",
+  "임원, 경영진",
+  "The executives will attend the annual review.",
+  3
+ ],
+ [
+  "director",
+  "n",
+  "이사, 책임자",
+  "The director announced the new plan this morning.",
+  1
+ ],
+ [
+  "chairperson",
+  "n",
+  "의장",
+  "The chairperson opened the meeting at nine.",
+  3
+ ],
+ [
+  "board of directors",
+  "n",
+  "이사회",
+  "The board of directors approved the budget.",
+  3
+ ],
+ [
+  "committee",
+  "n",
+  "위원회",
+  "The committee will vote on the proposal tomorrow.",
+  2
+ ],
+ [
+  "task force",
+  "n",
+  "전담팀",
+  "A task force was formed to solve the problem.",
+  3
+ ],
+ [
+  "team leader",
+  "n",
+  "팀장",
+  "The team leader gives feedback every Friday.",
+  1
+ ],
+ [
+  "headquarters staff",
+  "n",
+  "본사 직원",
+  "Headquarters staff visit the branch once a year.",
+  3
+ ],
+ [
+  "workload",
+  "n",
+  "업무량",
+  "The workload increased after the merger.",
+  3
+ ],
+ [
+  "deadline extension",
+  "n",
+  "마감 연장",
+  "I requested a deadline extension for the report.",
+  3
+ ],
+ [
+  "productivity",
+  "n",
+  "생산성",
+  "Better tools can raise productivity.",
+  3
+ ],
+ [
+  "morale",
+  "n",
+  "사기, 의욕",
+  "Team morale improved after the bonus was announced.",
+  3
+ ],
+ [
+  "retirement",
+  "n",
+  "퇴직",
+  "Her retirement party is on Friday.",
+  2
+ ],
+ [
+  "transfer",
+  "n",
+  "전근, 이동",
+  "He requested a transfer to the Busan office.",
+  2
+ ],
+ [
+  "leave of absence",
+  "n",
+  "휴직",
+  "She took a leave of absence to study abroad.",
+  3
+ ],
+ [
+  "annual leave",
+  "n",
+  "연차",
+  "Annual leave must be approved in advance.",
+  2
+ ],
+ [
+  "sick leave",
+  "n",
+  "병가",
+  "Employees may take sick leave with a doctor's note.",
+  2
+ ],
+ [
+  "maternity leave",
+  "n",
+  "출산 휴가",
+  "Maternity leave lasts for three months.",
+  3
+ ],
+ [
+  "attendance",
+  "n",
+  "출석",
+  "Attendance is recorded at the start of each session.",
+  2
+ ],
+ [
+  "punctuality",
+  "n",
+  "시간 엄수",
+  "Punctuality is important in this job.",
+  3
+ ],
+ [
+  "responsibility",
+  "n",
+  "책임",
+  "Each member has a clear responsibility.",
+  2
+ ],
+ [
+  "accountability",
+  "n",
+  "책임 소재",
+  "The project promotes accountability among staff.",
+  3
+ ],
+ [
+  "initiative",
+  "n",
+  "주도권, 계획",
+  "She showed initiative by starting a new project.",
+  3
+ ],
+ [
+  "candidate",
+  "n",
+  "후보자",
+  "Three candidates were shortlisted for the job.",
+  2
+ ],
+ [
+  "applicant",
+  "n",
+  "지원자",
+  "Each applicant must submit a portfolio.",
+  2
+ ],
+ [
+  "recruit",
+  "v",
+  "채용하다, 모집하다",
+  "The company will recruit more sales staff.",
+  3
+ ],
+ [
+  "onboarding",
+  "n",
+  "신입 사원 적응 교육",
+  "Onboarding takes two days for new hires.",
+  3
+ ],
+ [
+  "probation",
+  "n",
+  "수습 기간",
+  "The probation period lasts three months.",
+  3
+ ],
+ [
+  "evaluation",
+  "n",
+  "평가",
+  "The performance evaluation is held in December.",
+  2
+ ],
+ [
+  "appraisal",
+  "n",
+  "인사 평가",
+  "Your annual appraisal will be discussed next week.",
+  3
+ ],
+ [
+  "overview",
+  "n",
+  "개관, 개요",
+  "The manager gave a brief overview of the plan.",
+  2
+ ],
+ [
+  "briefing",
+  "n",
+  "간략한 설명 회의",
+  "The briefing covers the new safety rules.",
+  2
+ ],
+ [
+  "itemize",
+  "v",
+  "항목별로 나누다",
+  "Please itemize the costs on the form.",
+  3
+ ],
+ [
+  "allocate",
+  "v",
+  "배정하다",
+  "The budget was allocated to three departments.",
+  3
+ ],
+ [
+  "distribute",
+  "v",
+  "배포하다",
+  "Please distribute the handouts before the session.",
+  2
+ ],
+ [
+  "circulate",
+  "v",
+  "회람하다",
+  "Circulate the new schedule to all teams.",
+  3
+ ],
+ [
+  "cancel",
+  "v",
+  "취소하다",
+  "Cancel the order if the item is out of stock.",
+  1
+ ],
+ [
+  "confirmation",
+  "n",
+  "확인, 확정",
+  "You will receive a confirmation email shortly.",
+  2
+ ],
+ [
+  "itinerary notes",
+  "n",
+  "일정 메모",
+  "Keep the itinerary notes in your folder.",
+  3
+ ],
+ [
+  "signature",
+  "n",
+  "서명",
+  "The contract requires a signature on each page.",
+  1
+ ],
+ [
+  "seal",
+  "n",
+  "도장",
+  "The document must carry an official company seal.",
+  3
+ ],
+ [
+  "stamp",
+  "n",
+  "도장, 우표",
+  "Please put the stamp on the approval form.",
+  1
+ ],
+ [
+  "certificate",
+  "n",
+  "증명서",
+  "You will receive a certificate after the course.",
+  2
+ ],
+ [
+  "license",
+  "n",
+  "면허, 자격증",
+  "A driver's license is required for the job.",
+  2
+ ],
+ [
+  "qualification",
+  "n",
+  "자격",
+  "Applicants need the right qualifications.",
+  2
+ ],
+ [
+  "diploma",
+  "n",
+  "졸업장",
+  "She earned a diploma in business administration.",
+  3
+ ],
+ [
+  "training session",
+  "n",
+  "교육 과정",
+  "The training session covers email etiquette.",
+  2
+ ],
+ [
+  "workshop",
+  "n",
+  "워크숍",
+  "The workshop focuses on negotiation skills.",
+  2
+ ],
+ [
+  "seminar",
+  "n",
+  "세미나",
+  "The seminar is free for employees.",
+  2
+ ],
+ [
+  "webinar",
+  "n",
+  "웹 세미나",
+  "The webinar will be recorded for later viewing.",
+  3
+ ],
+ [
+  "orientation",
+  "n",
+  "오리엔테이션",
+  "Orientation begins at 8:30 in the main hall.",
+  2
+ ],
+ [
+  "attachment file",
+  "n",
+  "첨부 파일",
+  "Open the attachment file to see the price list.",
+  2
+ ],
+ [
+  "schedule planner",
+  "n",
+  "일정표",
+  "Keep your schedule planner up to date.",
+  2
+ ],
+ [
+  "to-do list",
+  "n",
+  "할 일 목록",
+  "Write a to-do list before starting the day.",
+  1
+ ],
+ [
+  "work order",
+  "n",
+  "작업 지시서",
+  "The work order must be signed by a supervisor.",
+  3
+ ],
+ [
+  "requisition",
+  "n",
+  "구매 요청서",
+  "A requisition form is needed for new equipment.",
+  3
+ ],
+ [
+  "timesheet",
+  "n",
+  "근무 기록표",
+  "Submit your timesheet every Friday.",
+  2
+ ],
+ [
+  "payroll",
+  "n",
+  "급여 지급",
+  "Payroll is processed on the twenty-fifth.",
+  3
+ ],
+ [
+  "paperwork",
+  "n",
+  "서류 작업",
+  "The paperwork for the move took two days.",
+  2
+ ],
+ [
+  "checklist",
+  "n",
+  "점검표",
+  "Use the checklist before the product is shipped.",
+  2
+ ],
+ [
+  "walkthrough",
+  "n",
+  "시연, 단계별 안내",
+  "The walkthrough shows how to use the new system.",
+  3
+ ],
+ [
+  "handover",
+  "n",
+  "업무 인계",
+  "A proper handover helps the new manager.",
+  3
+ ],
+ [
+  "in-house",
+  "adj",
+  "사내의",
+  "The company has an in-house design team.",
+  3
+ ],
+ [
+  "off-site",
+  "adj",
+  "사외의",
+  "The off-site meeting takes place in a hotel.",
+  3
+ ],
+ [
+  "full-time",
+  "adj",
+  "정규직의, 상근의",
+  "She accepted a full-time position.",
+  2
+ ],
+ [
+  "part-time",
+  "adj",
+  "시간제의",
+  "We need two part-time assistants.",
+  2
+ ],
+ [
+  "freelance",
+  "adj",
+  "프리랜서의",
+  "He works as a freelance translator.",
+  3
+ ],
+ [
+  "onsite",
+  "adj",
+  "현장의",
+  "The onsite support team arrives within an hour.",
+  3
+ ],
+ [
+  "remote",
+  "adj",
+  "원격의",
+  "The job offers remote work two days a week.",
+  2
+ ],
+ [
+  "hybrid",
+  "adj",
+  "혼합형의",
+  "The team uses a hybrid schedule.",
+  3
+ ],
+ [
+  "scheduled",
+  "adj",
+  "예정된",
+  "The scheduled maintenance starts at midnight.",
+  2
+ ],
+ [
+  "unexpected",
+  "adj",
+  "예상치 못한",
+  "An unexpected visitor arrived at noon.",
+  2
+ ],
+ [
+  "detailed",
+  "adj",
+  "상세한",
+  "Please provide a detailed explanation.",
+  2
+ ],
+ [
+  "concise",
+  "adj",
+  "간결한",
+  "A concise report is easier to read.",
+  3
+ ],
+ [
+  "brief",
+  "adj",
+  "짧은",
+  "The manager gave a brief speech.",
+  1
+ ],
+ [
+  "lengthy",
+  "adj",
+  "긴",
+  "The lengthy meeting ran past six.",
+  3
+ ],
+ [
+  "productive",
+  "adj",
+  "생산적인",
+  "It was a productive week for the team.",
+  2
+ ],
+ [
+  "supportive",
+  "adj",
+  "도움이 되는",
+  "The manager is supportive of new ideas.",
+  3
+ ]
+]

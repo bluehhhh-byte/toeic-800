@@ -1,0 +1,722 @@
+[
+  {
+    "id": "p6-01",
+    "docType": "email",
+    "title": "Office relocation notice",
+    "passage": "To: All Staff\nFrom: Ji-won Han, Facilities Manager\nSubject: Move to the Seoul Office on May 12\n\nDear colleagues,\n\nAs of May 12, our department [131] to the fourth floor of the Mapo building. Desks, computers, and telephones will be moved over the weekend, so please [132] all personal belongings in your drawers before Friday evening.\n\nThe new floor has more meeting rooms, which [133] to reserve through the online booking system. Please note that the old parking area will be closed for repairs until June. [134] any questions, contact my office at extension 215.\n\nThank you for your patience during the move.",
+    "questions": [
+      {
+        "id": "p6-01-131",
+        "part": "6",
+        "type": "시제·태",
+        "difficulty": 2,
+        "n": 131,
+        "q": "빈칸 [131]",
+        "c": [
+          "will be relocated",
+          "relocates",
+          "has been relocating since",
+          "is relocated yesterday"
+        ],
+        "a": 0,
+        "ex": "As of May 12라는 미래 시점에 이전된다는 수동 의미이므로 will be relocated가 맞습니다."
+      },
+      {
+        "id": "p6-01-132",
+        "part": "6",
+        "type": "어휘",
+        "difficulty": 1,
+        "n": 132,
+        "q": "빈칸 [132]",
+        "c": [
+          "remove",
+          "remember",
+          "receive",
+          "reserve"
+        ],
+        "a": 0,
+        "ex": "소지품을 치운다는 의미이므로 remove(치우다)가 맞습니다. 문맥상 서랍에 있는 물건을 옮기기 전에 꺼내라는 뜻입니다."
+      },
+      {
+        "id": "p6-01-133",
+        "part": "6",
+        "type": "관계사",
+        "difficulty": 2,
+        "n": 133,
+        "q": "빈칸 [133]",
+        "c": [
+          "which",
+          "who",
+          "whose",
+          "where"
+        ],
+        "a": 0,
+        "ex": "선행사가 앞 문장 전체(사물)이고 뒤 절에 주어가 없어 주격 관계대명사 which가 맞습니다. 계속적 용법입니다."
+      },
+      {
+        "id": "p6-01-134",
+        "part": "6",
+        "type": "문장 삽입",
+        "difficulty": 2,
+        "n": 134,
+        "q": "빈칸 [134]에 들어갈 가장 알맞은 문장은?",
+        "c": [
+          "If you have any questions, contact my office at extension 215.",
+          "The new floor is larger than the old one, and it has more windows.",
+          "Parking permits will be sent to you by the end of the month.",
+          "Our department will hire two new assistants next month."
+        ],
+        "a": 0,
+        "ex": "문장 삽입 문제: 앞 문장에서 이전에 관한 안내가 끝났고, 빈칸 뒤 문장이 감사 인사이므로 질문이 있을 때 연락하라는 안내가 자연스럽습니다. 나머지 보기는 흐름과 맞지 않습니다."
+      }
+    ]
+  },
+  {
+    "id": "p6-02",
+    "docType": "notice",
+    "title": "Training schedule notice",
+    "passage": "Attention all sales representatives\n\nThe quarterly product training will take place on Thursday, July 9, in Conference Room B. The session will focus on the new subscription plans. [135] attendance is mandatory for all representatives, those who cannot attend should inform their team leader in advance.\n\nParticipants are asked to bring their tablets, as the trainer will [136] interactive demonstrations. Lunch will be provided, [137] dietary requests must be sent to the events office by July 5.\n\nA certificate of completion will be issued to everyone who [138] the full session.",
+    "questions": [
+      {
+        "id": "p6-02-135",
+        "part": "6",
+        "type": "문법",
+        "difficulty": 2,
+        "n": 135,
+        "q": "빈칸 [135]",
+        "c": [
+          "Although",
+          "Because of",
+          "Unless",
+          "Despite"
+        ],
+        "a": 0,
+        "ex": "두 절을 잇는 접속사가 필요합니다. 참석이 필수이지만 불참자는 알려야 한다는 대조 관계이므로 Although가 맞습니다."
+      },
+      {
+        "id": "p6-02-136",
+        "part": "6",
+        "type": "어휘",
+        "difficulty": 2,
+        "n": 136,
+        "q": "빈칸 [136]",
+        "c": [
+          "conduct",
+          "conduction",
+          "conducive",
+          "conductor"
+        ],
+        "a": 0,
+        "ex": "조동사 will 뒤에는 동사원형이 옵니다. 시연을 진행한다는 의미로 목적어 demonstrations를 받는 conduct가 맞습니다."
+      },
+      {
+        "id": "p6-02-137",
+        "part": "6",
+        "type": "접속사",
+        "difficulty": 2,
+        "n": 137,
+        "q": "빈칸 [137]",
+        "c": [
+          "but",
+          "so",
+          "unless",
+          "until"
+        ],
+        "a": 0,
+        "ex": "점심은 제공되지만 식이 요청은 따로 보내야 한다는 대조 관계이므로 but이 맞습니다."
+      },
+      {
+        "id": "p6-02-138",
+        "part": "6",
+        "type": "관계사·시제",
+        "difficulty": 3,
+        "n": 138,
+        "q": "빈칸 [138]",
+        "c": [
+          "completes",
+          "completing",
+          "has completed",
+          "will be completed"
+        ],
+        "a": 0,
+        "ex": "선행사 everyone 뒤에 동사가 와야 하므로 관계대명사 who 뒤의 동사 completes가 맞습니다. 교육을 마치는 사람이 증명서를 받습니다."
+      }
+    ]
+  },
+  {
+    "id": "p6-03",
+    "docType": "article",
+    "title": "Company newsletter article",
+    "passage": "Harbor Logistics Opens New Warehouse\n\nHarbor Logistics announced yesterday that its new distribution center in Gimpo will begin operations next month. The facility, which covers 45,000 square meters, [139] to handle online orders for the company's retail partners. Executives say the center will reduce delivery times by nearly a day in the metropolitan area.\n\nThe company has [140] hiring for about 200 positions, including forklift operators and inventory specialists. Applicants are encouraged to apply through the company's website, [141] they can find the job descriptions and submission deadlines.\n\nAccording to the chief operating officer, the expansion [142] the company's commitment to fast and reliable service.",
+    "questions": [
+      {
+        "id": "p6-03-139",
+        "part": "6",
+        "type": "시제·태",
+        "difficulty": 2,
+        "n": 139,
+        "q": "빈칸 [139]",
+        "c": [
+          "has been designed",
+          "designed",
+          "designs",
+          "will design"
+        ],
+        "a": 0,
+        "ex": "시설이 설계된 상태이며 관계절의 동사 자리입니다. 수동의 현재완료 has been designed가 맞습니다. 주어 which는 the facility입니다."
+      },
+      {
+        "id": "p6-03-140",
+        "part": "6",
+        "type": "문법",
+        "difficulty": 2,
+        "n": 140,
+        "q": "빈칸 [140]",
+        "c": [
+          "begun",
+          "began",
+          "beginning",
+          "begin"
+        ],
+        "a": 0,
+        "ex": "has 뒤에는 과거분사가 와서 현재완료를 이룹니다. 'has begun hiring'은 채용을 시작했다는 의미입니다."
+      },
+      {
+        "id": "p6-03-141",
+        "part": "6",
+        "type": "접속사",
+        "difficulty": 2,
+        "n": 141,
+        "q": "빈칸 [141]",
+        "c": [
+          "where",
+          "who",
+          "which",
+          "whom"
+        ],
+        "a": 0,
+        "ex": "선행사 website가 장소 개념이고 뒤에 완전한 절이 오므로 관계부사 where가 맞습니다."
+      },
+      {
+        "id": "p6-03-142",
+        "part": "6",
+        "type": "문장 삽입",
+        "difficulty": 3,
+        "n": 142,
+        "q": "빈칸 [142]에 들어갈 가장 알맞은 문장은?",
+        "c": [
+          "The expansion reflects the company's commitment to fast and reliable service.",
+          "The warehouse was closed last year due to a flood in the region.",
+          "Harbor Logistics will sell its shares to a foreign investor next month.",
+          "Parking near the entrance is limited for visitors without a pass."
+        ],
+        "a": 0,
+        "ex": "문장 삽입 문제: 앞 문장에서 채용과 지원 안내가 끝났고, 마지막 문단에서 최고운영책임자의 발언으로 확장이 기업의 서비스 철학을 보여준다는 내용이 자연스럽습니다. 다른 보기는 기사 흐름과 관계가 없습니다."
+      }
+    ]
+  },
+  {
+    "id": "p6-04",
+    "docType": "memo",
+    "title": "Internal memo on expense reports",
+    "passage": "MEMO\nTo: Department Heads\nFrom: Accounting Office\nDate: March 3\nRe: Revised expense report procedures\n\nBeginning April 1, all expense reports must be submitted electronically through the finance portal. Paper forms [143] be accepted after that date. Each report must include original receipts, which should be scanned and attached to the online form.\n\nReimbursements [144] within ten business days of approval. Please note that claims submitted more than sixty days after the expense date will not be processed [145] an exception has been approved in advance. The new system will be tested next week, and staff members are encouraged to attend a short demonstration on March 10 in Room 105.\n\nIf you have questions about these changes, please [146] the accounting office directly.",
+    "questions": [
+      {
+        "id": "p6-04-143",
+        "part": "6",
+        "type": "조동사",
+        "difficulty": 1,
+        "n": 143,
+        "q": "빈칸 [143]",
+        "c": [
+          "will not",
+          "not will",
+          "are not",
+          "have not been"
+        ],
+        "a": 0,
+        "ex": "미래 시점 after that date에 받지 않게 된다는 의미이므로 will not이 맞습니다. 조동사 뒤에는 not이 옵니다."
+      },
+      {
+        "id": "p6-04-144",
+        "part": "6",
+        "type": "수동태",
+        "difficulty": 2,
+        "n": 144,
+        "q": "빈칸 [144]",
+        "c": [
+          "will be paid",
+          "will pay",
+          "are paying",
+          "have paid"
+        ],
+        "a": 0,
+        "ex": "환급금은 지급되는 대상이므로 수동태 will be paid가 맞습니다."
+      },
+      {
+        "id": "p6-04-145",
+        "part": "6",
+        "type": "접속사",
+        "difficulty": 2,
+        "n": 145,
+        "q": "빈칸 [145]",
+        "c": [
+          "unless",
+          "although",
+          "until",
+          "because"
+        ],
+        "a": 0,
+        "ex": "예외가 미리 승인되지 않는 한 처리되지 않는다는 조건 관계이므로 unless(~하지 않는 한)가 맞습니다. 나머지 접속사는 의미가 맞지 않습니다."
+      },
+      {
+        "id": "p6-04-146",
+        "part": "6",
+        "type": "어휘",
+        "difficulty": 1,
+        "n": 146,
+        "q": "빈칸 [146]",
+        "c": [
+          "contact",
+          "contacts",
+          "contacted",
+          "contacting"
+        ],
+        "a": 0,
+        "ex": "조동사 please 뒤에는 동사원형이 옵니다. 회계팀에 직접 연락하라는 의미입니다."
+      }
+    ]
+  },
+  {
+    "id": "p6-05",
+    "docType": "letter",
+    "title": "Letter to a customer about a delayed order",
+    "passage": "Dear Mr. Serrano,\n\nThank you for your order of June 2. We regret to inform you that your shipment has been delayed due to a shortage of packaging materials at our supplier's plant. [147] we expect to ship your order by June 20, we are arranging an alternative supplier to speed up the process.\n\nAs a gesture of goodwill, we have applied a ten percent discount to your next purchase. This discount [148] automatically when you log in to your account.\n\nWe appreciate your understanding and [149] our apologies for the inconvenience. Should you wish to discuss the matter further, please feel free to call our customer service team at any time. [150] we look forward to serving you again.\n\nSincerely,\nAnna Kowalski\nCustomer Relations Manager",
+    "questions": [
+      {
+        "id": "p6-05-147",
+        "part": "6",
+        "type": "접속사",
+        "difficulty": 2,
+        "n": 147,
+        "q": "빈칸 [147]",
+        "c": [
+          "Although",
+          "Since",
+          "Unless",
+          "Therefore"
+        ],
+        "a": 0,
+        "ex": "배송이 지연되었지만 6월 20일까지 발송할 것으로 예상한다는 대조 관계이므로 Although가 맞습니다. 'Therefore'는 부사이므로 절을 연결하려면 세미콜론이 필요합니다."
+      },
+      {
+        "id": "p6-05-148",
+        "part": "6",
+        "type": "어휘",
+        "difficulty": 2,
+        "n": 148,
+        "q": "빈칸 [148]",
+        "c": [
+          "will be applied",
+          "applies",
+          "has applied",
+          "is applying for"
+        ],
+        "a": 0,
+        "ex": "할인이 적용되는 대상이고 미래의 다음 구매에 해당하므로 수동 미래 will be applied가 맞습니다."
+      },
+      {
+        "id": "p6-05-149",
+        "part": "6",
+        "type": "어휘",
+        "difficulty": 1,
+        "n": 149,
+        "q": "빈칸 [149]",
+        "c": [
+          "offer",
+          "offering",
+          "offered",
+          "offers"
+        ],
+        "a": 0,
+        "ex": "and 뒤에 we appreciate와 병렬되는 동사원형 offer가 맞습니다. 'offer our apologies'는 사과를 전한다는 고정 표현입니다."
+      },
+      {
+        "id": "p6-05-150",
+        "part": "6",
+        "type": "문장 삽입",
+        "difficulty": 3,
+        "n": 150,
+        "q": "빈칸 [150]에 들어갈 가장 알맞은 문장은?",
+        "c": [
+          "We value your business and look forward to serving you again.",
+          "The shipping label was printed incorrectly on the original invoice.",
+          "Our warehouse in Ohio will be closed for inventory next week.",
+          "Packaging materials are now available at a lower price from new suppliers."
+        ],
+        "a": 0,
+        "ex": "문장 삽입 문제: 편지 마무리 부분이므로 고객과의 관계를 이어 가겠다는 인사말이 자연스럽습니다. 다른 보기는 편지의 맺음말과 맞지 않습니다."
+      }
+    ]
+  },
+  {
+    "id": "p6-06",
+    "docType": "advertisement",
+    "title": "Advertisement for a language course",
+    "passage": "Improve Your Business English in Just Eight Weeks!\n\nThe Riverside Language Center is now enrolling students for its intensive business English course. Classes meet on weekday evenings and focus on email writing, presentations, and telephone skills. Each student [151] a personal tutor who will review progress every week.\n\nCourse fees include all textbooks and [152] access to our online practice library. Early registration is encouraged, as seats are limited to twelve students per class.\n\nSpecial offer: Anyone who [153] before March 31 will receive a free placement test. [154] scores in the test, students are placed in the correct level. Visit our website or call 555-0182 for more information.",
+    "questions": [
+      {
+        "id": "p6-06-151",
+        "part": "6",
+        "type": "문법",
+        "difficulty": 1,
+        "n": 151,
+        "q": "빈칸 [151]",
+        "c": [
+          "is assigned",
+          "assigns",
+          "is assigning",
+          "has assigned"
+        ],
+        "a": 0,
+        "ex": "학생이 튜터를 배정받는 수동 관계이므로 is assigned가 맞습니다. 주어 Each student는 단수입니다."
+      },
+      {
+        "id": "p6-06-152",
+        "part": "6",
+        "type": "어휘",
+        "difficulty": 2,
+        "n": 152,
+        "q": "빈칸 [152]",
+        "c": [
+          "unlimited",
+          "unlimit",
+          "unlimiting",
+          "unlimitedly"
+        ],
+        "a": 0,
+        "ex": "명사 access를 꾸미는 형용사 unlimited(무제한의)가 맞습니다. 부사 unlimitedly는 명사를 꾸밀 수 없습니다."
+      },
+      {
+        "id": "p6-06-153",
+        "part": "6",
+        "type": "관계사·시제",
+        "difficulty": 2,
+        "n": 153,
+        "q": "빈칸 [153]",
+        "c": [
+          "registers",
+          "register",
+          "is registering",
+          "has been registered"
+        ],
+        "a": 0,
+        "ex": "선행사 Anyone이 단수 취급되고 뒤 절의 주어가 되므로 관계대명사 who 뒤에 단수 동사 registers가 맞습니다."
+      },
+      {
+        "id": "p6-06-154",
+        "part": "6",
+        "type": "문장 삽입",
+        "difficulty": 3,
+        "n": 154,
+        "q": "빈칸 [154]에 들어갈 가장 알맞은 문장은?",
+        "c": [
+          "Based on their scores in the test, students are placed in the correct level.",
+          "The course was originally scheduled to end in December of last year.",
+          "Many former students have found jobs at international companies.",
+          "The center is located on the third floor of the old town hall."
+        ],
+        "a": 0,
+        "ex": "문장 삽입 문제: 앞 문장이 무료 배치고사 혜택을 말하므로, 빈칸에는 시험 결과에 따른 반 배정 설명이 이어지는 것이 자연스럽습니다. 'Based on ~'가 시험 결과를 받는 구조입니다."
+      }
+    ]
+  },
+  {
+    "id": "p6-07",
+    "docType": "notice",
+    "title": "Building maintenance notice",
+    "passage": "NOTICE TO TENANTS\n\nThe building management office will [155] an inspection of the elevator system on Saturday, August 16, from 8:00 a.m. to 1:00 p.m. During this period, elevators will be unavailable. Tenants who need access to upper floors should use the stairwell on the east side.\n\nThe repair crew [156] the emergency generator at the same time, so a brief power interruption may occur around noon. Please save your work and [157] all electronic equipment before then.\n\nWe apologize for any [158] this may cause. Thank you for your understanding and cooperation.",
+    "questions": [
+      {
+        "id": "p6-07-155",
+        "part": "6",
+        "type": "어휘",
+        "difficulty": 2,
+        "n": 155,
+        "q": "빈칸 [155]",
+        "c": [
+          "conduct",
+          "conduction",
+          "conductive",
+          "conductor"
+        ],
+        "a": 0,
+        "ex": "조동사 will 뒤에는 동사원형이 옵니다. 점검을 실시한다는 의미로 conduct가 맞습니다."
+      },
+      {
+        "id": "p6-07-156",
+        "part": "6",
+        "type": "시제",
+        "difficulty": 2,
+        "n": 156,
+        "q": "빈칸 [156]",
+        "c": [
+          "will also be testing",
+          "also tests yesterday",
+          "has tested since",
+          "tested last week"
+        ],
+        "a": 0,
+        "ex": "같은 시간대에 진행될 예정인 미래 작업이므로 미래 진행형 will also be testing이 자연스럽습니다. 과거 시점 표현과 함께 쓸 수 없는 보기는 제외됩니다."
+      },
+      {
+        "id": "p6-07-157",
+        "part": "6",
+        "type": "어휘·준동사",
+        "difficulty": 2,
+        "n": 157,
+        "q": "빈칸 [157]",
+        "c": [
+          "turn off",
+          "turning off",
+          "turn on",
+          "turns off"
+        ],
+        "a": 0,
+        "ex": "조동사 please와 and로 연결된 병렬 구조이므로 동사원형 turn off(끄다)가 맞습니다."
+      },
+      {
+        "id": "p6-07-158",
+        "part": "6",
+        "type": "어휘",
+        "difficulty": 1,
+        "n": 158,
+        "q": "빈칸 [158]",
+        "c": [
+          "inconvenience",
+          "convenient",
+          "conveniently",
+          "convenience"
+        ],
+        "a": 0,
+        "ex": "전치사 any 뒤에 명사가 오므로 불편(inconvenience)이 맞습니다. 사과 문장의 흐름에도 맞습니다."
+      }
+    ]
+  },
+  {
+    "id": "p6-08",
+    "docType": "email",
+    "title": "Email about a vendor contract",
+    "passage": "From: Daniel Ruiz\nTo: Sales Team\nSubject: Renewal of the Pacific Packaging contract\n\nHi everyone,\n\nThe contract with Pacific Packaging [159] at the end of this quarter. I have spoken with their representative, and they have agreed to a price reduction of three percent. The revised agreement is currently being reviewed by our legal department.\n\nIt is important that we [160] the new terms before the signing date. Please review the attached summary and let me know if you have any concerns. [161] it is approved, the new rates will apply to all orders placed after July 1.\n\nI [162] that the negotiations have gone so well.\n\nBest regards,\nDaniel",
+    "questions": [
+      {
+        "id": "p6-08-159",
+        "part": "6",
+        "type": "시제·태",
+        "difficulty": 2,
+        "n": 159,
+        "q": "빈칸 [159]",
+        "c": [
+          "expires",
+          "has expired",
+          "expiring",
+          "expired"
+        ],
+        "a": 0,
+        "ex": "계약 종료가 이번 분기 말로 예정되어 있으므로 현재형 expires(만료된다)가 맞습니다. has expired는 이미 끝났다는 뜻이라 맞지 않습니다."
+      },
+      {
+        "id": "p6-08-160",
+        "part": "6",
+        "type": "준동사·어휘",
+        "difficulty": 2,
+        "n": 160,
+        "q": "빈칸 [160]",
+        "c": [
+          "understand",
+          "understanding",
+          "understood",
+          "understands"
+        ],
+        "a": 0,
+        "ex": "조동사처럼 쓰인 that 절이 아니라 It is important that we 뒤에는 동사원형이 옵니다. 따라서 understand가 맞습니다."
+      },
+      {
+        "id": "p6-08-161",
+        "part": "6",
+        "type": "접속사",
+        "difficulty": 2,
+        "n": 161,
+        "q": "빈칸 [161]",
+        "c": [
+          "Once",
+          "Until",
+          "Unless",
+          "Despite"
+        ],
+        "a": 0,
+        "ex": "승인이 되면 새 요율이 적용된다는 시간 관계이므로 Once(일단 ~하면)가 맞습니다."
+      },
+      {
+        "id": "p6-08-162",
+        "part": "6",
+        "type": "문장 삽입",
+        "difficulty": 3,
+        "n": 162,
+        "q": "빈칸 [162]에 들어갈 가장 알맞은 문장은?",
+        "c": [
+          "I am pleased to report that the negotiations have gone so well.",
+          "The packaging design was originally created by our former intern.",
+          "Please ignore the previous email, since it contained an incorrect date.",
+          "The warehouse will be closed on Friday for an annual safety audit."
+        ],
+        "a": 0,
+        "ex": "문장 삽입 문제: 계약 협상 결과와 감사, 흐름상 협상이 잘 진행되었다는 보고가 자연스럽습니다. I am pleased to report that ~는 이메일에서 쓰이는 고정 표현입니다."
+      }
+    ]
+  },
+  {
+    "id": "p6-09",
+    "docType": "article",
+    "title": "Article about a city library program",
+    "passage": "Library Launches Free Language Exchange Program\n\nThe Central City Library has launched a free language exchange program for adult residents. Participants meet in small groups twice a week to practice speaking with native speakers of other languages. The program is open to anyone over eighteen, [163] of their current skill level.\n\nLibrarian Sarah Lee, who [164] the program, said the goal is to build confidence rather than perfect grammar. Organizers also plan to add workshops on job interview skills [165] next spring.\n\nRegistration opens on September 1 at the library's front desk or on its website. Space is limited, so residents are advised to sign up early. [166]",
+    "questions": [
+      {
+        "id": "p6-09-163",
+        "part": "6",
+        "type": "문법",
+        "difficulty": 2,
+        "n": 163,
+        "q": "빈칸 [163]",
+        "c": [
+          "regardless",
+          "regarding",
+          "regard",
+          "regarded"
+        ],
+        "a": 0,
+        "ex": "'regardless of ~와 관계없이'는 고정 표현입니다. 빈칸 뒤 of current skill level과 맞습니다."
+      },
+      {
+        "id": "p6-09-164",
+        "part": "6",
+        "type": "관계사·시제",
+        "difficulty": 2,
+        "n": 164,
+        "q": "빈칸 [164]",
+        "c": [
+          "designed",
+          "designing",
+          "design",
+          "designs"
+        ],
+        "a": 0,
+        "ex": "Sarah Lee는 프로그램을 설계한 사람이므로 관계절 who designed가 맞습니다. 과거 분사 형태가 아니라 주어를 설명하는 과거 동사가 필요합니다."
+      },
+      {
+        "id": "p6-09-165",
+        "part": "6",
+        "type": "어휘·시제",
+        "difficulty": 2,
+        "n": 165,
+        "q": "빈칸 [165]",
+        "c": [
+          "beginning",
+          "began",
+          "begin",
+          "begun"
+        ],
+        "a": 0,
+        "ex": "next spring과 맞물리는 미래 계획을 나타내므로 beginning(시작할 예정인)이 자연스럽습니다. 'plan to add ~ beginning next spring' 구조입니다."
+      },
+      {
+        "id": "p6-09-166",
+        "part": "6",
+        "type": "문장 삽입",
+        "difficulty": 3,
+        "n": 166,
+        "q": "빈칸 [166]에 들어갈 가장 알맞은 문장은?",
+        "c": [
+          "Residents who cannot attend in person may join the online sessions instead.",
+          "The library's café will reopen next month with a new menu.",
+          "The parking garage beneath the building is scheduled for repairs.",
+          "Most of the books in the children's section were donated last year."
+        ],
+        "a": 0,
+        "ex": "문장 삽입 문제: 등록 안내 뒤에 온라인 참여 방법을 덧붙이는 것이 기사의 흐름과 맞습니다. 다른 보기는 프로그램과 관련이 없습니다."
+      }
+    ]
+  },
+  {
+    "id": "p6-10",
+    "docType": "instructions",
+    "title": "Instructions for using the copy room",
+    "passage": "Copy Room Guidelines\n\nTo keep the copy room running smoothly, please follow these instructions. Always log your name and department in the usage book before making copies. The machine [167] automatically after ten minutes of inactivity, so please do not leave documents unattended on the glass.\n\nIf the paper tray is empty, please refill it with paper from the supply cabinet. Do not [168] the cartridges yourself; report any problems to the help desk instead.\n\nLarge print jobs of more than one hundred pages [169] the office manager at least one day in advance. This allows the team to [170] the workload efficiently.",
+    "questions": [
+      {
+        "id": "p6-10-167",
+        "part": "6",
+        "type": "시제·태",
+        "difficulty": 2,
+        "n": 167,
+        "q": "빈칸 [167]",
+        "c": [
+          "switches off",
+          "is switched off yesterday",
+          "has switched",
+          "will be switching"
+        ],
+        "a": 0,
+        "ex": "기계가 자동으로 꺼지는 일반적 사실을 말하므로 현재 능동형 switches off가 맞습니다. 주어 The machine은 단수입니다."
+      },
+      {
+        "id": "p6-10-168",
+        "part": "6",
+        "type": "어휘",
+        "difficulty": 1,
+        "n": 168,
+        "q": "빈칸 [168]",
+        "c": [
+          "replace",
+          "replacement",
+          "replaceable",
+          "replaced"
+        ],
+        "a": 0,
+        "ex": "조동사 Do not 뒤에는 동사원형이 옵니다. 카트리지를 직접 교체하지 말라는 의미로 replace가 맞습니다."
+      },
+      {
+        "id": "p6-10-169",
+        "part": "6",
+        "type": "어휘",
+        "difficulty": 2,
+        "n": 169,
+        "q": "빈칸 [169]",
+        "c": [
+          "should notify",
+          "notifying",
+          "are notified",
+          "notified to"
+        ],
+        "a": 0,
+        "ex": "지시문의 주어 Large print jobs 뒤 동사 자리이며 should notify가 조언의 의미로 맞습니다. 'notified' 형태는 주어 뒤 본동사로 쓰기 어렵습니다."
+      },
+      {
+        "id": "p6-10-170",
+        "part": "6",
+        "type": "준동사",
+        "difficulty": 3,
+        "n": 170,
+        "q": "빈칸 [170]",
+        "c": [
+          "manage",
+          "managing",
+          "managed",
+          "to managing"
+        ],
+        "a": 0,
+        "ex": "allows 목적어 to 동사원형 구조의 to 뒤에 와서 '업무량을 관리할 수 있도록'을 뜻하는 manage가 맞습니다."
+      }
+    ]
+  }
+]

@@ -7,6 +7,7 @@ import Flashcards from './views/Flashcards.jsx';
 import Quiz from './views/Quiz.jsx';
 import Notebook from './views/Notebook.jsx';
 import Listening from './views/Listening.jsx';
+import Mock from './views/Mock.jsx';
 import Settings from './views/Settings.jsx';
 
 const TABS = [
@@ -16,6 +17,7 @@ const TABS = [
   { key: 'quiz', label: '문법 퀴즈', View: Quiz },
   { key: 'notebook', label: '오답노트', View: Notebook },
   { key: 'listen', label: '듣기 연습', View: Listening },
+  { key: 'mock', label: '모의고사', View: Mock },
   { key: 'settings', label: '설정·백업', View: Settings },
 ];
 
@@ -61,7 +63,7 @@ export default function App() {
         <Active state={state} update={update} today={today} goTo={setTab} />
       </main>
       <footer className="footer muted">
-        모든 문제와 단어는 학습용으로 직접 작성했습니다. ETS 등의 공식 자료는 포함하지 않습니다.
+        문제와 단어는 실제 시험 유형을 참고해 직접 작성한 학습용 자료이며, 공식 기출문제가 아닙니다. (original questions based on exam patterns, not official past papers)
       </footer>
     </div>
   );

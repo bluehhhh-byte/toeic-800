@@ -126,3 +126,16 @@ table.words tbody tr:nth-child(odd) { background: #fafbfd; }
   .choices { grid-template-columns: 1fr; }
   .word { font-size: 1.8rem; }
 }
+
+/* 지문·대본 */
+.context { background: #f7f9fc; border: 1px solid var(--border); border-radius: 10px; padding: 8px 12px; }
+.context summary { cursor: pointer; font-weight: 600; }
+.passage { white-space: pre-wrap; font-family: inherit; font-size: 0.95rem; line-height: 1.6; margin: 8px 0 0; }
+
+/* 모의고사 문항 번호 */
+.navgrid button { min-width: 40px; padding: 6px 0; }
+.navgrid button.answered { background: var(--ok-soft); border-color: var(--ok); }
+
+/* 스와이프 카드 */
+.swipe { user-select: none; transition: transform 0.15s ease-out; will-change: transform; }
+.swipe-hint { min-height: 1.2em; font-weight: 600; }

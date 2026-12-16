@@ -4,12 +4,21 @@ export function speechSupported() {
   return typeof window !== 'undefined' && 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
 }
 
+function utter(text, rate) {
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = 'en-US';
+  u.rate = rate;
+  return u;
+}
+
 export function speak(text, rate = 1) {
+  return speakAll([text], rate);
+}
+
+// 여러 줄을 차례로 읽는다(Part 1 보기 4개, Part 2 질문+응답 등).
+export function speakAll(texts, rate = 1) {
   if (!speechSupported()) return false;
   window.speechSynthesis.cancel();
-  const utterance = new SpeechSynthesisUtterance(text);
-  utterance.lang = 'en-US';
-  utterance.rate = rate;
-  window.speechSynthesis.speak(utterance);
+  for (const t of texts) window.speechSynthesis.speak(utter(t, rate));
   return true;
 }

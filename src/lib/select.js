@@ -1,0 +1,122 @@
+// 연습 문제 선택과 모의고사 구성, 점수 계산을 담당하는 순수 함수 모음.
+
+export const GROUP_PARTS = ['3', '4', '6', '7'];
+
+export const MOCK_SPECS = {
+  short: {
+    label: '단축형 48문항 (약 30분)',
+    minutes: 30,
+    parts: [
+      ['1', { items: 4 }],
+      ['2', { items: 8 }],
+      ['3', { sets: 2 }],
+      ['4', { sets: 2 }],
+      ['5', { items: 12 }],
+      ['6', { sets: 1 }],
+      ['7s', { items: 3 }],
+      ['7m', { sets: 1 }],
+    ],
+  },
+  full: {
+    label: '전체형 200문항 (120분)',
+    minutes: 120,
+    parts: [
+      ['1', { items: 6 }],
+      ['2', { items: 25 }],
+      ['3', { sets: 13 }],
+      ['4', { sets: 10 }],
+      ['5', { items: 30 }],
+      ['6', { sets: 4 }],
+      ['7s', { items: 29 }],
+      ['7m', { sets: 5 }],
+    ],
+  },
+};
+
+export function shuffle(list, rand = Math.random) {
+  const copy = [...list];
+  for (let i = copy.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(rand() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
+const matchesPool = (i, { part, type, difficulty }) =>
+  i.part === part &&
+  (!type || type === 'all' || i.type === type) &&
+  (!difficulty || difficulty === 'all' || i.difficulty === Number(difficulty));
+
+// 연습용 선택. 지문형 파트(3,4,6,7)는 세트 단위로, 나머지는 문항 단위로 고른다.
+export function pickPractice({ items, groups, itemById, part, type = 'all', difficulty = 'all', setType = 'all', count, rand = Math.random }) {
+  if (!GROUP_PARTS.includes(part)) {
+    return shuffle(items.filter((i) => matchesPool(i, { part, type, difficulty })), rand).slice(0, count);
+  }
+  const pool = groups.filter((g) => g.part === part && (setType === 'all' || g.setType === setType));
+  return shuffle(pool, rand)
+    .slice(0, count)
+    .flatMap((g) => g.itemIds.map((id) => itemById[id]));
+}
+
+// 주어진 문항 수에 정확히 맞도록 세트를 고른다(Part 7 단일 지문 29문항 등).
+// 세트 수가 적으므로 백트래킹으로 합이 target이 되는 조합을 찾는다.
+function pickExactSets(groups, target, rand) {
+  const order = shuffle(groups, rand);
+  const chosen = [];
+  const dfs = (i, remaining) => {
+    if (remaining === 0) return true;
+    if (i >= order.length) return false;
+    const size = order[i].itemIds.length;
+    if (size <= remaining) {
+      chosen.push(order[i]);
+      if (dfs(i + 1, remaining - size)) return true;
+      chosen.pop();
+    }
+    return dfs(i + 1, remaining);
+  };
+  if (!dfs(0, target)) throw new Error(`세트를 조합해 ${target}문항을 채울 수 없습니다`);
+  return chosen;
+}
+
+// 모의고사 구성. 실제 시험 순서(1→7)를 따르고, 7은 단일 지문 다음에 복수 지문을 둔다.
+export function buildMock({ mode, items, groups, itemById, rand = Math.random }) {
+  const spec = MOCK_SPECS[mode];
+  if (!spec) throw new Error(`알 수 없는 모의고사 형식: ${mode}`);
+  const ordered = [];
+  for (const [key, need] of spec.parts) {
+    const part = key[0];
+    const setType = key === '7s' ? 'single' : key === '7m' ? 'multi' : 'all';
+    if (need.items !== undefined && GROUP_PARTS.includes(part)) {
+      const sets = pickExactSets(groups.filter((g) => g.part === part && (setType === 'all' || g.setType === setType)), need.items, rand);
+      ordered.push(...sets.flatMap((g) => g.itemIds.map((id) => itemById[id])));
+    } else if (need.items !== undefined) {
+      ordered.push(...pickPractice({ items, groups, itemById, part, count: need.items, rand }));
+    } else {
+      ordered.push(...pickPractice({ items, groups, itemById, part, setType, count: need.sets, rand }));
+    }
+  }
+  return { spec, items: ordered };
+}
+
+// 파트별 정답 수. answers: { [itemId]: 선택한 보기 번호 }
+export function scoreByPart(items, answers) {
+  const byPart = {};
+  for (const it of items) {
+    const row = (byPart[it.part] ??= { total: 0, correct: 0 });
+    row.total += 1;
+    if (answers[it.id] === it.a) row.correct += 1;
+  }
+  return byPart;
+}
+
+// 참고용 환산 점수. 공식 환산표가 아니며 듣기·독해 각 495점에 정답 비율을 곱한 선형 근사다.
+export function approximateScore(byPart) {
+  const sum = (parts) => parts.reduce((acc, p) => {
+    const r = byPart[p] ?? { total: 0, correct: 0 };
+    return { total: acc.total + r.total, correct: acc.correct + r.correct };
+  }, { total: 0, correct: 0 });
+  const lc = sum(['1', '2', '3', '4']);
+  const rc = sum(['5', '6', '7']);
+  const scale = (r) => (r.total ? Math.round((r.correct / r.total) * 495) : 0);
+  return { listening: scale(lc), reading: scale(rc), total: scale(lc) + scale(rc) };
+}

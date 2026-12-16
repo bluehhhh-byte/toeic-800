@@ -1,0 +1,954 @@
+[
+ [
+  "accounts payable",
+  "n",
+  "미지급금",
+  "The accounts payable team pays suppliers every Friday.",
+  3
+ ],
+ [
+  "accounts receivable",
+  "n",
+  "미수금",
+  "Accounts receivable rose after the holiday sales.",
+  3
+ ],
+ [
+  "balance",
+  "n",
+  "잔액, 균형",
+  "Your account balance is shown on the statement.",
+  1
+ ],
+ [
+  "statement",
+  "n",
+  "명세서, 거래 내역서",
+  "The monthly bank statement arrived today.",
+  2
+ ],
+ [
+  "deposit",
+  "n",
+  "보증금, 입금",
+  "A security deposit is due before you move in.",
+  2
+ ],
+ [
+  "deposit",
+  "v",
+  "입금하다",
+  "Please deposit the check at the bank.",
+  2
+ ],
+ [
+  "withdraw",
+  "v",
+  "인출하다",
+  "You can withdraw cash at any ATM.",
+  2
+ ],
+ [
+  "transfer funds",
+  "v",
+  "송금하다",
+  "Please transfer funds to the supplier by Friday.",
+  3
+ ],
+ [
+  "installment",
+  "n",
+  "할부금",
+  "The laptop can be paid in twelve installments.",
+  2
+ ],
+ [
+  "interest rate",
+  "n",
+  "이자율",
+  "The interest rate rose by half a percent.",
+  2
+ ],
+ [
+  "mortgage",
+  "n",
+  "주택 담보 대출",
+  "They applied for a mortgage to buy a house.",
+  3
+ ],
+ [
+  "collateral",
+  "n",
+  "담보",
+  "The loan requires collateral worth twice the amount.",
+  3
+ ],
+ [
+  "dividend",
+  "n",
+  "배당금",
+  "Shareholders receive a dividend every quarter.",
+  3
+ ],
+ [
+  "asset",
+  "n",
+  "자산",
+  "The company sold some assets to pay its debts.",
+  3
+ ],
+ [
+  "liability",
+  "n",
+  "부채, 책임",
+  "Liabilities must be listed on the balance sheet.",
+  3
+ ],
+ [
+  "equity",
+  "n",
+  "자기 자본, 지분",
+  "Equity investors receive a share of the profits.",
+  3
+ ],
+ [
+  "budget forecast",
+  "n",
+  "예산 전망",
+  "The budget forecast was revised upward.",
+  3
+ ],
+ [
+  "fiscal year",
+  "n",
+  "회계연도",
+  "The fiscal year ends on December 31.",
+  2
+ ],
+ [
+  "quarter",
+  "n",
+  "분기",
+  "Sales grew in the second quarter.",
+  1
+ ],
+ [
+  "earnings",
+  "n",
+  "수익, 실적",
+  "Quarterly earnings beat expectations.",
+  3
+ ],
+ [
+  "surplus",
+  "n",
+  "흑자, 잉여",
+  "The city reported a surplus this year.",
+  3
+ ],
+ [
+  "deficit",
+  "n",
+  "적자, 부족액",
+  "The company reduced its deficit by half.",
+  3
+ ],
+ [
+  "margin",
+  "n",
+  "이윤폭",
+  "Profit margins are higher on online orders.",
+  3
+ ],
+ [
+  "gross",
+  "adj",
+  "총, 전체의",
+  "Gross sales rose by eight percent.",
+  2
+ ],
+ [
+  "net",
+  "adj",
+  "순, 최종의",
+  "The net income after taxes was smaller.",
+  2
+ ],
+ [
+  "tax return",
+  "n",
+  "세금 신고서",
+  "She filed her tax return in April.",
+  2
+ ],
+ [
+  "tax deduction",
+  "n",
+  "세금 공제",
+  "Business travel expenses can be a tax deduction.",
+  3
+ ],
+ [
+  "withholding",
+  "n",
+  "원천 징수",
+  "Tax withholding is taken from every paycheck.",
+  3
+ ],
+ [
+  "audit",
+  "n",
+  "회계 감사",
+  "The annual audit found no major problems.",
+  3
+ ],
+ [
+  "auditor",
+  "n",
+  "회계 감사관",
+  "The external auditor reviewed the accounts.",
+  3
+ ],
+ [
+  "accountant",
+  "n",
+  "회계사",
+  "Our accountant prepares the monthly reports.",
+  2
+ ],
+ [
+  "treasurer",
+  "n",
+  "재무 담당자",
+  "The treasurer manages the club's money.",
+  3
+ ],
+ [
+  "bookkeeping",
+  "n",
+  "장부 기록",
+  "Bookkeeping is handled by a small team.",
+  3
+ ],
+ [
+  "ledger",
+  "n",
+  "원장",
+  "Every transaction is recorded in the ledger.",
+  3
+ ],
+ [
+  "invoice number",
+  "n",
+  "송장 번호",
+  "Please quote the invoice number in all payments.",
+  2
+ ],
+ [
+  "purchase order",
+  "n",
+  "구매 주문서",
+  "Send the purchase order before shipping.",
+  3
+ ],
+ [
+  "credit card",
+  "n",
+  "신용카드",
+  "We accept all major credit cards.",
+  1
+ ],
+ [
+  "debit card",
+  "n",
+  "체크카드",
+  "Pay with your debit card at the counter.",
+  2
+ ],
+ [
+  "cash flow",
+  "n",
+  "현금 흐름",
+  "Good cash flow keeps the business running.",
+  3
+ ],
+ [
+  "working capital",
+  "n",
+  "운전 자본",
+  "Working capital is needed for daily operations.",
+  3
+ ],
+ [
+  "bankruptcy",
+  "n",
+  "파산",
+  "The company filed for bankruptcy last year.",
+  3
+ ],
+ [
+  "insolvent",
+  "adj",
+  "지급 불능의",
+  "The firm was insolvent after the crisis.",
+  3
+ ],
+ [
+  "solvent",
+  "adj",
+  "지급 능력이 있는",
+  "The bank remains solvent despite losses.",
+  3
+ ],
+ [
+  "bond",
+  "n",
+  "채권",
+  "Government bonds are considered low-risk.",
+  3
+ ],
+ [
+  "yield",
+  "n",
+  "수익률",
+  "The bond yield increased this month.",
+  3
+ ],
+ [
+  "portfolio",
+  "n",
+  "투자 포트폴리오",
+  "Her portfolio includes stocks and bonds.",
+  3
+ ],
+ [
+  "broker",
+  "n",
+  "중개인, 증권 중개인",
+  "A broker handled the property sale.",
+  2
+ ],
+ [
+  "exchange",
+  "n",
+  "환전, 교환",
+  "The currency exchange charges a small fee.",
+  2
+ ],
+ [
+  "exchange",
+  "v",
+  "교환하다, 환전하다",
+  "You can exchange dollars at the airport.",
+  2
+ ],
+ [
+  "inflation",
+  "n",
+  "물가 상승",
+  "Inflation makes everyday goods more expensive.",
+  3
+ ],
+ [
+  "recession",
+  "n",
+  "경기 침체",
+  "The country entered a recession last year.",
+  3
+ ],
+ [
+  "unemployment",
+  "n",
+  "실업",
+  "Unemployment fell to a five-year low.",
+  3
+ ],
+ [
+  "stimulus",
+  "n",
+  "경기 부양책",
+  "The government announced a stimulus package.",
+  3
+ ],
+ [
+  "subsidy",
+  "n",
+  "보조금",
+  "Farmers receive a subsidy for new equipment.",
+  3
+ ],
+ [
+  "grant",
+  "n",
+  "보조금, 지원금",
+  "The university received a research grant.",
+  3
+ ],
+ [
+  "royalty",
+  "n",
+  "사용료, 저작권료",
+  "The author earns royalties on every book sold.",
+  3
+ ],
+ [
+  "commission",
+  "n",
+  "수수료",
+  "The agent earns a five percent commission.",
+  2
+ ],
+ [
+  "fee",
+  "n",
+  "수수료, 요금",
+  "There is a service fee for each transaction.",
+  1
+ ],
+ [
+  "penalty",
+  "n",
+  "벌금, 위약금",
+  "A late payment penalty applies after thirty days.",
+  2
+ ],
+ [
+  "surcharge",
+  "n",
+  "추가 요금",
+  "A fuel surcharge is added to the bill.",
+  3
+ ],
+ [
+  "coupon",
+  "n",
+  "쿠폰",
+  "Use the coupon to get ten percent off.",
+  1
+ ],
+ [
+  "bargain",
+  "n",
+  "특가 상품",
+  "The coat was a real bargain.",
+  2
+ ],
+ [
+  "markdown",
+  "n",
+  "가격 인하",
+  "Winter items have a fifty percent markdown.",
+  3
+ ],
+ [
+  "price increase",
+  "n",
+  "가격 인상",
+  "The price increase takes effect in June.",
+  2
+ ],
+ [
+  "cost-effective",
+  "adj",
+  "비용 효율이 높은",
+  "Bulk buying is cost-effective for offices.",
+  3
+ ],
+ [
+  "affordable",
+  "adj",
+  "저렴한",
+  "The hotel offers affordable rooms.",
+  2
+ ],
+ [
+  "overpriced",
+  "adj",
+  "가격이 비싼",
+  "The snacks at the airport are overpriced.",
+  3
+ ],
+ [
+  "financial",
+  "adj",
+  "재정의",
+  "The financial report was approved by the board.",
+  2
+ ],
+ [
+  "monetary",
+  "adj",
+  "금전의",
+  "The monetary policy aims to control inflation.",
+  3
+ ],
+ [
+  "solvency",
+  "n",
+  "지급 능력",
+  "Solvency is a key measure for lenders.",
+  3
+ ],
+ [
+  "liquidity",
+  "n",
+  "유동성",
+  "The firm needs more liquidity to pay salaries.",
+  3
+ ],
+ [
+  "profitability",
+  "n",
+  "수익성",
+  "Profitability improved after the restructuring.",
+  3
+ ],
+ [
+  "stakeholder",
+  "n",
+  "이해관계자",
+  "Stakeholders will vote on the merger.",
+  3
+ ],
+ [
+  "shareholder",
+  "n",
+  "주주",
+  "Shareholders attended the annual meeting.",
+  3
+ ],
+ [
+  "investor",
+  "n",
+  "투자자",
+  "Investors welcomed the new product line.",
+  2
+ ],
+ [
+  "venture capital",
+  "n",
+  "벤처 투자",
+  "The startup raised venture capital last spring.",
+  3
+ ],
+ [
+  "initial public offering",
+  "n",
+  "기업 공개",
+  "The company plans an initial public offering next year.",
+  3
+ ],
+ [
+  "forecasting",
+  "n",
+  "예측",
+  "Sales forecasting helps plan inventory.",
+  3
+ ],
+ [
+  "projection",
+  "n",
+  "예상치, 전망",
+  "The projection shows steady growth.",
+  3
+ ],
+ [
+  "estimate",
+  "n",
+  "견적, 추정치",
+  "Please send me a written estimate.",
+  2
+ ],
+ [
+  "estimate",
+  "v",
+  "추정하다",
+  "We estimate the repairs will take a week.",
+  2
+ ],
+ [
+  "quote",
+  "n",
+  "견적",
+  "The contractor gave a quote for the repairs.",
+  2
+ ],
+ [
+  "quote",
+  "v",
+  "견적을 내다, 인용하다",
+  "The supplier quoted a lower price.",
+  2
+ ],
+ [
+  "discount rate",
+  "n",
+  "할인율",
+  "The discount rate affects the present value.",
+  3
+ ],
+ [
+  "present value",
+  "n",
+  "현재 가치",
+  "The present value of the payment is lower.",
+  3
+ ],
+ [
+  "break-even",
+  "n",
+  "손익 분기점",
+  "The break-even point is 500 units a month.",
+  3
+ ],
+ [
+  "overhead",
+  "n",
+  "간접비",
+  "Overhead costs include rent and utilities.",
+  3
+ ],
+ [
+  "depreciation",
+  "n",
+  "감가상각",
+  "Depreciation reduces the value of equipment.",
+  3
+ ],
+ [
+  "amortize",
+  "v",
+  "분할 상환하다",
+  "The loan is amortized over twenty years.",
+  3
+ ],
+ [
+  "reimburse",
+  "v",
+  "상환하다, 환급하다",
+  "The company will reimburse your travel costs.",
+  3
+ ],
+ [
+  "reimbursement",
+  "n",
+  "상환, 환급",
+  "Submit receipts to get reimbursement.",
+  3
+ ],
+ [
+  "allowance",
+  "n",
+  "수당, 용돈",
+  "The travel allowance covers hotel and meals.",
+  2
+ ],
+ [
+  "overdraft",
+  "n",
+  "당좌 대월",
+  "His account went into overdraft last month.",
+  3
+ ],
+ [
+  "check",
+  "n",
+  "수표",
+  "Please make the check payable to our company.",
+  1
+ ],
+ [
+  "currency converter",
+  "n",
+  "환율 계산기",
+  "Use the currency converter before you travel.",
+  2
+ ],
+ [
+  "wire transfer",
+  "n",
+  "전신 송금",
+  "The payment was sent by wire transfer.",
+  3
+ ],
+ [
+  "payment terms",
+  "n",
+  "지급 조건",
+  "Our payment terms are thirty days after delivery.",
+  3
+ ],
+ [
+  "due date",
+  "n",
+  "지급 기한",
+  "The due date for the invoice is May 10.",
+  2
+ ],
+ [
+  "past due",
+  "adj",
+  "기한이 지난",
+  "Two bills are past due and need attention.",
+  3
+ ],
+ [
+  "bill of sale",
+  "n",
+  "매매 계약서",
+  "Keep the bill of sale for your records.",
+  3
+ ],
+ [
+  "pricing",
+  "n",
+  "가격 책정",
+  "Pricing for the new model is still under review.",
+  2
+ ],
+ [
+  "budget cut",
+  "n",
+  "예산 삭감",
+  "The budget cut affects all training programs.",
+  3
+ ],
+ [
+  "expenditure",
+  "n",
+  "지출",
+  "Public expenditure on roads increased.",
+  3
+ ],
+ [
+  "revenue stream",
+  "n",
+  "수입원",
+  "Advertising is a major revenue stream.",
+  3
+ ],
+ [
+  "savings account",
+  "n",
+  "예금 계좌",
+  "Open a savings account to earn interest.",
+  1
+ ],
+ [
+  "financial statement",
+  "n",
+  "재무제표",
+  "Read the financial statement before investing.",
+  3
+ ],
+ [
+  "annual report",
+  "n",
+  "연간 보고서",
+  "The annual report lists all major expenses.",
+  2
+ ],
+ [
+  "fiscal policy",
+  "n",
+  "재정 정책",
+  "Fiscal policy changed after the election.",
+  3
+ ],
+ [
+  "wealth",
+  "n",
+  "부, 재산",
+  "Wealth is not the same as income.",
+  2
+ ],
+ [
+  "thrifty",
+  "adj",
+  "검소한",
+  "She is thrifty and saves most of her salary.",
+  3
+ ],
+ [
+  "lucrative",
+  "adj",
+  "수익성이 좋은",
+  "The contract is very lucrative for the firm.",
+  3
+ ],
+ [
+  "bankrupt",
+  "adj",
+  "파산한",
+  "The shop went bankrupt after two years.",
+  3
+ ],
+ [
+  "sound",
+  "adj",
+  "건전한",
+  "The company has a sound financial base.",
+  3
+ ],
+ [
+  "volatile",
+  "adj",
+  "변동이 심한",
+  "Oil prices are volatile this year.",
+  3
+ ],
+ [
+  "stable",
+  "adj",
+  "안정적인",
+  "Prices have been stable for months.",
+  2
+ ],
+ [
+  "lending",
+  "n",
+  "대출 업무",
+  "The bank increased its lending to small firms.",
+  3
+ ],
+ [
+  "borrower",
+  "n",
+  "차입자",
+  "The borrower must repay the loan monthly.",
+  3
+ ],
+ [
+  "lender",
+  "n",
+  "대출 기관",
+  "The lender approved the business loan quickly.",
+  3
+ ],
+ [
+  "interest-free",
+  "adj",
+  "무이자의",
+  "The store offers an interest-free plan.",
+  2
+ ],
+ [
+  "refinance",
+  "v",
+  "재융자하다",
+  "They refinanced the house to get a lower rate.",
+  3
+ ],
+ [
+  "settle",
+  "v",
+  "정산하다, 해결하다",
+  "Please settle the balance by Friday.",
+  2
+ ],
+ [
+  "itemized bill",
+  "n",
+  "항목별 청구서",
+  "The hotel sent an itemized bill for our stay.",
+  3
+ ],
+ [
+  "cashback",
+  "n",
+  "캐시백",
+  "The card offers cashback on fuel purchases.",
+  2
+ ],
+ [
+  "rebate",
+  "n",
+  "환급금",
+  "You can claim a rebate on the appliance.",
+  3
+ ],
+ [
+  "surplus cash",
+  "n",
+  "여유 자금",
+  "The company invested its surplus cash.",
+  3
+ ],
+ [
+  "fund transfer",
+  "n",
+  "자금 이체",
+  "A fund transfer takes one business day.",
+  3
+ ],
+ [
+  "financial year",
+  "n",
+  "재무 연도",
+  "The financial year starts in April.",
+  3
+ ],
+ [
+  "expense report",
+  "n",
+  "비용 보고서",
+  "Submit your expense report within a week.",
+  2
+ ],
+ [
+  "cost center",
+  "n",
+  "원가 센터",
+  "Each department has its own cost center.",
+  3
+ ],
+ [
+  "profit and loss",
+  "n",
+  "손익",
+  "The profit and loss statement shows a gain.",
+  3
+ ],
+ [
+  "fiscal deficit",
+  "n",
+  "재정 적자",
+  "The fiscal deficit grew this year.",
+  3
+ ],
+ [
+  "currency risk",
+  "n",
+  "환율 위험",
+  "Currency risk affects importers the most.",
+  3
+ ],
+ [
+  "hedge",
+  "v",
+  "위험을 회피하다",
+  "The company hedges against rising fuel prices.",
+  3
+ ],
+ [
+  "diversify",
+  "v",
+  "다변화하다",
+  "Investors diversify to reduce risk.",
+  3
+ ],
+ [
+  "appreciate",
+  "v",
+  "가치가 오르다",
+  "The yen appreciated against the dollar.",
+  2
+ ],
+ [
+  "depreciate",
+  "v",
+  "가치가 떨어지다",
+  "The car depreciates quickly in the first year.",
+  3
+ ]
+]

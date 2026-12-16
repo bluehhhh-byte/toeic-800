@@ -1,0 +1,261 @@
+[
+ [
+  "reservation",
+  "n",
+  "예약",
+  "Your reservation is confirmed for two nights.",
+  3
+ ],
+ [
+  "reserve",
+  "v",
+  "예약하다",
+  "I would like to reserve a table for four.",
+  2
+ ],
+ [
+  "itinerary",
+  "n",
+  "여행 일정표",
+  "The itinerary includes a visit to the museum.",
+  2
+ ],
+ [
+  "departure",
+  "n",
+  "출발",
+  "The departure time has changed to 9 a.m.",
+  2
+ ],
+ [
+  "arrival",
+  "n",
+  "도착",
+  "Arrival at the airport is usually two hours before boarding.",
+  2
+ ],
+ [
+  "delay",
+  "n",
+  "지연",
+  "The flight delay lasted almost three hours.",
+  1
+ ],
+ [
+  "boarding",
+  "n",
+  "탑승",
+  "Boarding will begin at gate twelve.",
+  2
+ ],
+ [
+  "passport",
+  "n",
+  "여권",
+  "Do not forget to bring your passport.",
+  2
+ ],
+ [
+  "luggage",
+  "n",
+  "짐, 수하물",
+  "My luggage did not arrive with the plane.",
+  2
+ ],
+ [
+  "carry-on",
+  "n",
+  "기내 반입 가방",
+  "You can take one carry-on bag on board.",
+  2
+ ],
+ [
+  "customs",
+  "n",
+  "세관",
+  "We waited in line at customs for an hour.",
+  2
+ ],
+ [
+  "terminal",
+  "n",
+  "터미널",
+  "Our bus leaves from Terminal 2.",
+  2
+ ],
+ [
+  "aisle",
+  "n",
+  "통로",
+  "Please keep the aisle clear for passengers.",
+  1
+ ],
+ [
+  "destination",
+  "n",
+  "목적지",
+  "Our final destination is Jeju Island.",
+  3
+ ],
+ [
+  "tour",
+  "n",
+  "관광, 투어",
+  "We took a city tour on the first day.",
+  1
+ ],
+ [
+  "guide",
+  "n",
+  "안내원, 안내서",
+  "The tour guide spoke three languages.",
+  1
+ ],
+ [
+  "currency",
+  "n",
+  "통화",
+  "Which currency do they use in Japan?",
+  2
+ ],
+ [
+  "exchange rate",
+  "n",
+  "환율",
+  "The exchange rate is better today.",
+  3
+ ],
+ [
+  "directions",
+  "n",
+  "길 안내",
+  "Could you give me directions to the station?",
+  3
+ ],
+ [
+  "nearby",
+  "adj",
+  "근처의",
+  "There is a good café nearby.",
+  1
+ ],
+ [
+  "route",
+  "n",
+  "경로, 노선",
+  "The fastest route avoids the city center.",
+  1
+ ],
+ [
+  "transit",
+  "n",
+  "환승, 교통",
+  "Public transit is cheap and convenient here.",
+  2
+ ],
+ [
+  "tourist",
+  "n",
+  "관광객",
+  "Thousands of tourists visit the palace each day.",
+  2
+ ],
+ [
+  "souvenir",
+  "n",
+  "기념품",
+  "I bought a small souvenir for my sister.",
+  2
+ ],
+ [
+  "climate",
+  "n",
+  "기후",
+  "The climate in this region is very dry.",
+  2
+ ],
+ [
+  "forecast",
+  "n",
+  "예보",
+  "The weather forecast predicts heavy rain.",
+  2
+ ],
+ [
+  "fare",
+  "n",
+  "요금",
+  "The taxi fare was higher than expected.",
+  1
+ ],
+ [
+  "subway",
+  "n",
+  "지하철",
+  "The subway is the quickest way to the hotel.",
+  1
+ ],
+ [
+  "rental car",
+  "n",
+  "렌터카",
+  "We picked up a rental car at the airport.",
+  3
+ ],
+ [
+  "valid",
+  "adj",
+  "유효한",
+  "Your ticket is valid for one year.",
+  1
+ ],
+ [
+  "check in",
+  "v",
+  "체크인하다",
+  "You can check in online the day before.",
+  2
+ ],
+ [
+  "check out",
+  "v",
+  "체크아웃하다, 확인하다",
+  "Guests must check out by noon.",
+  2
+ ],
+ [
+  "depart",
+  "v",
+  "출발하다",
+  "The train will depart in five minutes.",
+  1
+ ],
+ [
+  "arrive",
+  "v",
+  "도착하다",
+  "We arrive in Seoul early tomorrow morning.",
+  1
+ ],
+ [
+  "sightseeing",
+  "n",
+  "관광",
+  "We spent the afternoon sightseeing downtown.",
+  3
+ ],
+ [
+  "umbrella",
+  "n",
+  "우산",
+  "Please take an umbrella because it may rain.",
+  2
+ ],
+ [
+  "ticket",
+  "n",
+  "표, 티켓",
+  "The concert ticket costs forty dollars.",
+  1
+ ]
+]

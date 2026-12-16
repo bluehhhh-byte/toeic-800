@@ -1,0 +1,674 @@
+[
+ [
+  "repair",
+  "v",
+  "수리하다",
+  "The mechanic will repair the car tomorrow.",
+  1
+ ],
+ [
+  "install",
+  "v",
+  "설치하다",
+  "A technician will install the new software.",
+  2
+ ],
+ [
+  "maintenance",
+  "n",
+  "유지 보수",
+  "Regular maintenance keeps the machine running.",
+  3
+ ],
+ [
+  "library",
+  "n",
+  "도서관",
+  "The library has a quiet study room.",
+  2
+ ],
+ [
+  "deliver",
+  "v",
+  "배달하다",
+  "The store will deliver the table on Monday.",
+  2
+ ],
+ [
+  "schedule a visit",
+  "v",
+  "방문 일정을 잡다",
+  "We will schedule a visit to the factory.",
+  3
+ ],
+ [
+  "complaint",
+  "n",
+  "불만, 항의",
+  "The hotel received a complaint about the noise.",
+  2
+ ],
+ [
+  "important",
+  "adj",
+  "중요한",
+  "It is important to arrive on time.",
+  2
+ ],
+ [
+  "necessary",
+  "adj",
+  "필요한",
+  "Is a visa necessary for this trip?",
+  2
+ ],
+ [
+  "possible",
+  "adj",
+  "가능한",
+  "Is it possible to change the flight?",
+  2
+ ],
+ [
+  "previous",
+  "adj",
+  "이전의",
+  "The previous manager left in March.",
+  2
+ ],
+ [
+  "recent",
+  "adj",
+  "최근의",
+  "Recent sales results are encouraging.",
+  1
+ ],
+ [
+  "current",
+  "adj",
+  "현재의",
+  "The current policy will remain in effect.",
+  2
+ ],
+ [
+  "additional",
+  "adj",
+  "추가의",
+  "There is an additional charge for late checkout.",
+  3
+ ],
+ [
+  "sufficient",
+  "adj",
+  "충분한",
+  "We have sufficient time to finish the report.",
+  3
+ ],
+ [
+  "similar",
+  "adj",
+  "비슷한",
+  "The two products have similar designs.",
+  2
+ ],
+ [
+  "responsible",
+  "adj",
+  "책임이 있는",
+  "She is responsible for the marketing budget.",
+  3
+ ],
+ [
+  "familiar",
+  "adj",
+  "익숙한, 잘 아는",
+  "Are you familiar with this software?",
+  2
+ ],
+ [
+  "convenient",
+  "adj",
+  "편리한",
+  "The office is convenient to the subway.",
+  3
+ ],
+ [
+  "popular",
+  "adj",
+  "인기 있는",
+  "This restaurant is popular with office workers.",
+  2
+ ],
+ [
+  "effective",
+  "adj",
+  "효과적인",
+  "The new method is very effective.",
+  2
+ ],
+ [
+  "efficient",
+  "adj",
+  "효율적인",
+  "An efficient system saves time and money.",
+  2
+ ],
+ [
+  "reliable",
+  "adj",
+  "믿을 수 있는",
+  "This supplier is reliable and fast.",
+  2
+ ],
+ [
+  "flexible",
+  "adj",
+  "융통성 있는",
+  "The company offers flexible working hours.",
+  2
+ ],
+ [
+  "temporary",
+  "adj",
+  "임시의",
+  "We hired temporary workers for the summer.",
+  2
+ ],
+ [
+  "permanent",
+  "adj",
+  "정규직의, 영구적인",
+  "She got a permanent position last month.",
+  2
+ ],
+ [
+  "complete",
+  "v",
+  "완료하다",
+  "Please complete the survey before Friday.",
+  2
+ ],
+ [
+  "accurate",
+  "adj",
+  "정확한",
+  "The accurate date is written on the form.",
+  2
+ ],
+ [
+  "urgent",
+  "adj",
+  "긴급한",
+  "This matter is urgent, so please call me.",
+  1
+ ],
+ [
+  "frequently",
+  "adv",
+  "자주",
+  "The manager frequently works late.",
+  3
+ ],
+ [
+  "immediately",
+  "adv",
+  "즉시",
+  "Please report any damage immediately.",
+  3
+ ],
+ [
+  "recently",
+  "adv",
+  "최근에",
+  "We recently moved to a larger office.",
+  2
+ ],
+ [
+  "currently",
+  "adv",
+  "현재",
+  "The store is currently closed for repairs.",
+  2
+ ],
+ [
+  "typically",
+  "adv",
+  "보통",
+  "Meetings typically last one hour.",
+  2
+ ],
+ [
+  "carefully",
+  "adv",
+  "주의 깊게",
+  "Please read the contract carefully.",
+  2
+ ],
+ [
+  "instead",
+  "adv",
+  "대신에",
+  "Let us take the train instead of driving.",
+  2
+ ],
+ [
+  "already",
+  "adv",
+  "이미",
+  "The package has already been shipped.",
+  2
+ ],
+ [
+  "nearly",
+  "adv",
+  "거의",
+  "The project is nearly finished.",
+  1
+ ],
+ [
+  "ahead",
+  "adv",
+  "앞서, 미리",
+  "Please plan ahead for the holiday.",
+  1
+ ],
+ [
+  "however",
+  "adv",
+  "그러나",
+  "The price is high; however, the quality is excellent.",
+  2
+ ],
+ [
+  "therefore",
+  "adv",
+  "그러므로",
+  "The road is closed; therefore, we must take another route.",
+  2
+ ],
+ [
+  "otherwise",
+  "adv",
+  "그렇지 않으면",
+  "Hurry, otherwise you will miss the bus.",
+  2
+ ],
+ [
+  "especially",
+  "adv",
+  "특히",
+  "The staff especially appreciated the free lunch.",
+  3
+ ],
+ [
+  "approximately",
+  "adv",
+  "대략",
+  "The trip takes approximately two hours.",
+  3
+ ],
+ [
+  "eventually",
+  "adv",
+  "결국",
+  "The team eventually found a solution.",
+  3
+ ],
+ [
+  "generally",
+  "adv",
+  "일반적으로",
+  "Generally, the office opens at nine.",
+  2
+ ],
+ [
+  "previously",
+  "adv",
+  "이전에",
+  "He previously worked for a bank.",
+  3
+ ],
+ [
+  "simply",
+  "adv",
+  "간단히, 그저",
+  "The form can be completed simply by clicking.",
+  1
+ ],
+ [
+  "almost",
+  "adv",
+  "거의",
+  "Almost everyone attended the party.",
+  1
+ ],
+ [
+  "provide",
+  "v",
+  "제공하다",
+  "We provide free parking for guests.",
+  2
+ ],
+ [
+  "require",
+  "v",
+  "요구하다, 필요로 하다",
+  "This job requires a university degree.",
+  2
+ ],
+ [
+  "obtain",
+  "v",
+  "얻다, 확보하다",
+  "You must obtain a permit before building.",
+  1
+ ],
+ [
+  "maintain",
+  "v",
+  "유지하다",
+  "Please maintain a clean workspace.",
+  2
+ ],
+ [
+  "handle",
+  "v",
+  "처리하다, 다루다",
+  "She handles all customer complaints.",
+  1
+ ],
+ [
+  "replace",
+  "v",
+  "교체하다",
+  "We will replace the broken chair.",
+  2
+ ],
+ [
+  "include",
+  "v",
+  "포함하다",
+  "The price includes breakfast and tax.",
+  2
+ ],
+ [
+  "exceed",
+  "v",
+  "초과하다",
+  "Sales exceeded our expectations.",
+  1
+ ],
+ [
+  "organize",
+  "v",
+  "조직하다, 준비하다",
+  "She organized the company dinner.",
+  2
+ ],
+ [
+  "prepare",
+  "v",
+  "준비하다",
+  "Please prepare the documents for the meeting.",
+  2
+ ],
+ [
+  "expect",
+  "v",
+  "기대하다, 예상하다",
+  "We expect a large crowd tomorrow.",
+  1
+ ],
+ [
+  "depend",
+  "v",
+  "~에 달려 있다",
+  "The schedule depends on the weather.",
+  1
+ ],
+ [
+  "gather",
+  "v",
+  "모으다, 모이다",
+  "Employees gathered in the hall for the speech.",
+  1
+ ],
+ [
+  "realize",
+  "v",
+  "깨닫다, 알아차리다",
+  "I did not realize the meeting was canceled.",
+  2
+ ],
+ [
+  "recognize",
+  "v",
+  "알아보다, 인정하다",
+  "The company recognized her hard work.",
+  2
+ ],
+ [
+  "schedule",
+  "v",
+  "일정을 잡다",
+  "We scheduled the meeting for 3 p.m.",
+  2
+ ],
+ [
+  "detail",
+  "n",
+  "세부 사항",
+  "Please check every detail before you sign.",
+  1
+ ],
+ [
+  "location",
+  "n",
+  "위치, 장소",
+  "The new store is in a convenient location.",
+  2
+ ],
+ [
+  "option",
+  "n",
+  "선택지",
+  "We have three options for the trip.",
+  1
+ ],
+ [
+  "result",
+  "n",
+  "결과",
+  "The test results will arrive next week.",
+  1
+ ],
+ [
+  "condition",
+  "n",
+  "조건, 상태",
+  "The car is in good condition.",
+  2
+ ],
+ [
+  "process",
+  "n",
+  "과정, 절차",
+  "The approval process takes about two weeks.",
+  2
+ ],
+ [
+  "sample",
+  "n",
+  "견본, 샘플",
+  "Please send a sample of the fabric.",
+  1
+ ],
+ [
+  "purchase",
+  "n",
+  "구매",
+  "Keep your receipt for any purchase over fifty dollars.",
+  2
+ ],
+ [
+  "purchase",
+  "v",
+  "구입하다",
+  "The company will purchase new computers.",
+  2
+ ],
+ [
+  "selection",
+  "n",
+  "선택, 선정",
+  "The store has a wide selection of shoes.",
+  2
+ ],
+ [
+  "opportunity",
+  "n",
+  "기회",
+  "This job is a great opportunity for her.",
+  3
+ ],
+ [
+  "challenge",
+  "n",
+  "도전, 어려움",
+  "Learning a new language is a big challenge.",
+  2
+ ],
+ [
+  "improvement",
+  "n",
+  "개선",
+  "There was a clear improvement in service.",
+  3
+ ],
+ [
+  "schedule conflict",
+  "n",
+  "일정 충돌",
+  "I have a schedule conflict on Monday.",
+  3
+ ],
+ [
+  "accomplish",
+  "v",
+  "성취하다, 완수하다",
+  "We accomplished a lot this year.",
+  3
+ ],
+ [
+  "reputation",
+  "n",
+  "평판",
+  "The hotel has an excellent reputation.",
+  3
+ ],
+ [
+  "demand",
+  "n",
+  "수요",
+  "Demand for electric cars is rising.",
+  1
+ ],
+ [
+  "supply",
+  "n",
+  "공급",
+  "The supply of fresh vegetables is limited in winter.",
+  1
+ ],
+ [
+  "shortage",
+  "n",
+  "부족",
+  "There is a shortage of skilled workers.",
+  2
+ ],
+ [
+  "warning",
+  "n",
+  "경고",
+  "The sign gives a warning about the wet floor.",
+  2
+ ],
+ [
+  "general",
+  "adj",
+  "일반적인",
+  "The general manager will visit on Friday.",
+  2
+ ],
+ [
+  "specific",
+  "adj",
+  "구체적인",
+  "Please give me a specific example.",
+  2
+ ],
+ [
+  "strict",
+  "adj",
+  "엄격한",
+  "The school has strict rules about phones.",
+  1
+ ],
+ [
+  "mandatory",
+  "adj",
+  "의무적인",
+  "Attendance at the training is mandatory.",
+  2
+ ],
+ [
+  "optional",
+  "adj",
+  "선택 사항의",
+  "The lunch session is optional.",
+  2
+ ],
+ [
+  "ready",
+  "adj",
+  "준비된",
+  "Are the slides ready for the presentation?",
+  1
+ ],
+ [
+  "certain",
+  "adj",
+  "확실한, 어떤",
+  "I am certain the meeting starts at ten.",
+  2
+ ],
+ [
+  "ordinary",
+  "adj",
+  "보통의",
+  "The ordinary price is twenty dollars.",
+  2
+ ],
+ [
+  "extra",
+  "adj",
+  "여분의, 추가의",
+  "Please bring an extra pen to the exam.",
+  1
+ ],
+ [
+  "public",
+  "adj",
+  "공공의",
+  "The public library is open on Sundays.",
+  1
+ ],
+ [
+  "private",
+  "adj",
+  "개인의, 사적인",
+  "This is a private meeting for managers only.",
+  2
+ ]
+]

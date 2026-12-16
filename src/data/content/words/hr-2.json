@@ -1,0 +1,989 @@
+[
+ [
+  "human resources",
+  "n",
+  "인사부",
+  "Human resources will call you to confirm the start date.",
+  2
+ ],
+ [
+  "recruitment",
+  "n",
+  "채용",
+  "Recruitment for the summer interns begins in May.",
+  3
+ ],
+ [
+  "recruiter",
+  "n",
+  "채용 담당자",
+  "The recruiter contacted me about a sales position.",
+  2
+ ],
+ [
+  "job posting",
+  "n",
+  "채용 공고",
+  "The job posting closes on Friday.",
+  2
+ ],
+ [
+  "job description",
+  "n",
+  "직무 기술서",
+  "Read the job description carefully before you apply.",
+  2
+ ],
+ [
+  "job offer",
+  "n",
+  "입사 제안",
+  "She accepted the job offer on Monday.",
+  2
+ ],
+ [
+  "starting salary",
+  "n",
+  "초봉",
+  "The starting salary depends on experience.",
+  2
+ ],
+ [
+  "pay raise",
+  "n",
+  "임금 인상",
+  "Employees will receive a pay raise next year.",
+  1
+ ],
+ [
+  "pay scale",
+  "n",
+  "임금 체계",
+  "The pay scale is published on the intranet.",
+  3
+ ],
+ [
+  "compensation",
+  "n",
+  "보상, 보수",
+  "Total compensation includes bonuses and insurance.",
+  3
+ ],
+ [
+  "incentive",
+  "n",
+  "인센티브, 장려금",
+  "The sales incentive doubles in the fourth quarter.",
+  3
+ ],
+ [
+  "retirement plan",
+  "n",
+  "퇴직 연금",
+  "Join the retirement plan during your first year.",
+  3
+ ],
+ [
+  "health plan",
+  "n",
+  "건강 보험 계획",
+  "The health plan covers dental care.",
+  2
+ ],
+ [
+  "dental coverage",
+  "n",
+  "치과 보장",
+  "Dental coverage starts after three months.",
+  3
+ ],
+ [
+  "paid holiday",
+  "n",
+  "유급 휴일",
+  "Employees get five paid holidays a year.",
+  2
+ ],
+ [
+  "vacation policy",
+  "n",
+  "휴가 규정",
+  "Our vacation policy allows two weeks in summer.",
+  2
+ ],
+ [
+  "personal day",
+  "n",
+  "개인 휴가",
+  "Take a personal day when you need one.",
+  2
+ ],
+ [
+  "overtime pay",
+  "n",
+  "초과 근무 수당",
+  "Overtime pay is calculated by the hour.",
+  2
+ ],
+ [
+  "work schedule",
+  "n",
+  "근무 일정",
+  "The work schedule changes every quarter.",
+  1
+ ],
+ [
+  "time off",
+  "n",
+  "휴식 시간, 휴가",
+  "Request time off at least two weeks ahead.",
+  1
+ ],
+ [
+  "day off",
+  "n",
+  "쉬는 날",
+  "Monday is my regular day off.",
+  1
+ ],
+ [
+  "promotion",
+  "n",
+  "승진",
+  "Her promotion was announced at the meeting.",
+  1
+ ],
+ [
+  "demotion",
+  "n",
+  "강등",
+  "A demotion can be stressful for employees.",
+  3
+ ],
+ [
+  "transfer request",
+  "n",
+  "전근 요청",
+  "He submitted a transfer request last week.",
+  3
+ ],
+ [
+  "termination",
+  "n",
+  "해고, 계약 종료",
+  "Termination of the contract takes effect in June.",
+  3
+ ],
+ [
+  "dismiss",
+  "v",
+  "해고하다",
+  "The company dismissed two employees for fraud.",
+  3
+ ],
+ [
+  "lay off",
+  "v",
+  "해고하다",
+  "The firm had to lay off staff during the slowdown.",
+  2
+ ],
+ [
+  "retire",
+  "v",
+  "은퇴하다",
+  "He will retire at the end of the year.",
+  1
+ ],
+ [
+  "quit",
+  "v",
+  "그만두다",
+  "She quit her job to start a business.",
+  1
+ ],
+ [
+  "hire",
+  "n",
+  "신규 채용자",
+  "The new hire starts on the first day of the month.",
+  3
+ ],
+ [
+  "probationary",
+  "adj",
+  "수습의",
+  "The probationary period lasts six months.",
+  3
+ ],
+ [
+  "permanent staff",
+  "n",
+  "정규 직원",
+  "Permanent staff receive full benefits.",
+  3
+ ],
+ [
+  "contract staff",
+  "n",
+  "계약직 직원",
+  "Contract staff are hired for one project.",
+  3
+ ],
+ [
+  "labor union",
+  "n",
+  "노동조합",
+  "The labor union negotiated better hours.",
+  3
+ ],
+ [
+  "labor law",
+  "n",
+  "노동법",
+  "Labor law sets the maximum working hours.",
+  3
+ ],
+ [
+  "employment contract",
+  "n",
+  "고용 계약서",
+  "Sign the employment contract on your first day.",
+  2
+ ],
+ [
+  "non-disclosure agreement",
+  "n",
+  "비밀 유지 계약",
+  "Every employee signs a non-disclosure agreement.",
+  3
+ ],
+ [
+  "grievance",
+  "n",
+  "고충, 불만",
+  "She filed a grievance about the schedule.",
+  3
+ ],
+ [
+  "harassment",
+  "n",
+  "괴롭힘",
+  "The company has a strict policy against harassment.",
+  3
+ ],
+ [
+  "diversity",
+  "n",
+  "다양성",
+  "Diversity in the workplace helps creativity.",
+  2
+ ],
+ [
+  "inclusion",
+  "n",
+  "포용",
+  "Inclusion programs support all employees.",
+  3
+ ],
+ [
+  "gender equality",
+  "n",
+  "성평등",
+  "The firm promotes gender equality in hiring.",
+  3
+ ],
+ [
+  "employee benefit",
+  "n",
+  "직원 복지",
+  "A gym membership is an employee benefit.",
+  2
+ ],
+ [
+  "wellness program",
+  "n",
+  "웰니스 프로그램",
+  "The wellness program includes yoga classes.",
+  3
+ ],
+ [
+  "employee assistance",
+  "n",
+  "직원 지원 서비스",
+  "Employee assistance is available free of charge.",
+  3
+ ],
+ [
+  "referral",
+  "n",
+  "추천",
+  "Employee referrals bring good candidates.",
+  3
+ ],
+ [
+  "referral bonus",
+  "n",
+  "추천 보너스",
+  "The referral bonus is paid after three months.",
+  3
+ ],
+ [
+  "background check",
+  "n",
+  "신원 조회",
+  "A background check is required for all hires.",
+  3
+ ],
+ [
+  "reference check",
+  "n",
+  "경력 조회",
+  "The reference check was positive.",
+  3
+ ],
+ [
+  "reference letter",
+  "n",
+  "추천서",
+  "Ask your professor for a reference letter.",
+  2
+ ],
+ [
+  "cover letter",
+  "n",
+  "자기소개서",
+  "Attach a cover letter to your resume.",
+  1
+ ],
+ [
+  "qualified",
+  "adj",
+  "자격을 갖춘",
+  "Only qualified applicants will be contacted.",
+  2
+ ],
+ [
+  "experienced",
+  "adj",
+  "경험이 많은",
+  "We are looking for an experienced accountant.",
+  2
+ ],
+ [
+  "motivated",
+  "adj",
+  "의욕적인",
+  "Motivated staff produce better results.",
+  2
+ ],
+ [
+  "enthusiastic",
+  "adj",
+  "열정적인",
+  "The new intern is enthusiastic about marketing.",
+  2
+ ],
+ [
+  "punctual",
+  "adj",
+  "시간을 지키는",
+  "He is always punctual for meetings.",
+  3
+ ],
+ [
+  "well-qualified",
+  "adj",
+  "자격이 충분한",
+  "The well-qualified team delivered results early.",
+  3
+ ],
+ [
+  "talented",
+  "adj",
+  "재능 있는",
+  "The company hires talented designers.",
+  2
+ ],
+ [
+  "competent",
+  "adj",
+  "유능한",
+  "She is a competent manager with strong skills.",
+  3
+ ],
+ [
+  "candidacy",
+  "n",
+  "입후보, 지원",
+  "Her candidacy for the post was confirmed.",
+  3
+ ],
+ [
+  "shortlist",
+  "v",
+  "최종 후보로 추리다",
+  "We will shortlist five candidates this week.",
+  3
+ ],
+ [
+  "interviewer",
+  "n",
+  "면접관",
+  "The interviewer asked about my past projects.",
+  2
+ ],
+ [
+  "interviewee",
+  "n",
+  "면접 대상자",
+  "The interviewee was asked to wait in the lobby.",
+  3
+ ],
+ [
+  "hiring manager",
+  "n",
+  "채용 책임자",
+  "The hiring manager will call you next week.",
+  3
+ ],
+ [
+  "screening",
+  "n",
+  "심사, 선별",
+  "Resume screening takes about two days.",
+  3
+ ],
+ [
+  "aptitude test",
+  "n",
+  "적성 검사",
+  "Candidates must take an aptitude test.",
+  3
+ ],
+ [
+  "assessment",
+  "n",
+  "평가",
+  "The assessment measures communication skills.",
+  3
+ ],
+ [
+  "feedback session",
+  "n",
+  "피드백 면담",
+  "The feedback session is held every quarter.",
+  2
+ ],
+ [
+  "mentor",
+  "n",
+  "멘토",
+  "My mentor helped me prepare for the exam.",
+  2
+ ],
+ [
+  "mentoring",
+  "n",
+  "멘토링",
+  "Mentoring programs help new staff adjust.",
+  3
+ ],
+ [
+  "career path",
+  "n",
+  "경력 경로",
+  "The career path includes three levels.",
+  3
+ ],
+ [
+  "career development",
+  "n",
+  "경력 개발",
+  "Career development courses are free.",
+  3
+ ],
+ [
+  "skill set",
+  "n",
+  "기술 역량",
+  "Her skill set fits the new role.",
+  3
+ ],
+ [
+  "job title",
+  "n",
+  "직함",
+  "What is your job title in the new company?",
+  1
+ ],
+ [
+  "job security",
+  "n",
+  "고용 안정",
+  "Many people value job security.",
+  3
+ ],
+ [
+  "workplace",
+  "n",
+  "직장",
+  "A safe workplace is every manager's duty.",
+  1
+ ],
+ [
+  "work-life balance",
+  "n",
+  "일과 삶의 균형",
+  "Flexible hours improve work-life balance.",
+  3
+ ],
+ [
+  "flextime",
+  "n",
+  "시차 출퇴근제",
+  "Flextime lets staff start work at 8 or 10.",
+  3
+ ],
+ [
+  "shift work",
+  "n",
+  "교대 근무",
+  "Shift work is common in hospitals.",
+  2
+ ],
+ [
+  "on call",
+  "adj",
+  "대기 중인",
+  "The technician is on call this weekend.",
+  2
+ ],
+ [
+  "attendance record",
+  "n",
+  "출근 기록",
+  "Your attendance record is checked monthly.",
+  2
+ ],
+ [
+  "absence",
+  "n",
+  "결근, 부재",
+  "Absence without notice is not allowed.",
+  2
+ ],
+ [
+  "tardiness",
+  "n",
+  "지각",
+  "Repeated tardiness leads to a warning.",
+  3
+ ],
+ [
+  "disciplinary action",
+  "n",
+  "징계 조치",
+  "Disciplinary action may follow a serious violation.",
+  3
+ ],
+ [
+  "warning letter",
+  "n",
+  "경고장",
+  "He received a warning letter about his behavior.",
+  3
+ ],
+ [
+  "code of conduct",
+  "n",
+  "행동 강령",
+  "Read the code of conduct before you start work.",
+  3
+ ],
+ [
+  "ethics",
+  "n",
+  "윤리",
+  "The company values honesty and ethics.",
+  3
+ ],
+ [
+  "whistleblower",
+  "n",
+  "내부 고발자",
+  "The whistleblower reported the accounting fraud.",
+  3
+ ],
+ [
+  "employee handbook",
+  "n",
+  "직원 안내서",
+  "The employee handbook answers most questions.",
+  2
+ ],
+ [
+  "induction",
+  "n",
+  "입사 교육",
+  "Induction covers the company's history and values.",
+  3
+ ],
+ [
+  "team building",
+  "n",
+  "팀 빌딩",
+  "The team building day was held at the lake.",
+  2
+ ],
+ [
+  "recognition",
+  "n",
+  "인정, 표창",
+  "Employee recognition takes place every month.",
+  2
+ ],
+ [
+  "award",
+  "n",
+  "상, 수여",
+  "She received an award for outstanding service.",
+  1
+ ],
+ [
+  "reward",
+  "v",
+  "보상하다",
+  "The firm rewards excellent performance.",
+  2
+ ],
+ [
+  "encourage",
+  "v",
+  "격려하다",
+  "Managers should encourage open communication.",
+  2
+ ],
+ [
+  "mediate",
+  "v",
+  "중재하다",
+  "The HR officer mediated the dispute.",
+  3
+ ],
+ [
+  "resolve",
+  "v",
+  "해결하다",
+  "The manager resolved the conflict quickly.",
+  2
+ ],
+ [
+  "hire out",
+  "v",
+  "임대하다, 외주로 맡기다",
+  "The firm hires out its staff to other companies.",
+  3
+ ],
+ [
+  "screen",
+  "v",
+  "심사하다",
+  "The software screens resumes for keywords.",
+  2
+ ],
+ [
+  "interview",
+  "v",
+  "면접하다",
+  "They will interview three finalists on Tuesday.",
+  2
+ ],
+ [
+  "assign shifts",
+  "v",
+  "교대를 배정하다",
+  "The supervisor assigns shifts every Monday.",
+  3
+ ],
+ [
+  "report to",
+  "v",
+  "~에게 보고하다",
+  "She reports to the regional director.",
+  2
+ ],
+ [
+  "take over",
+  "v",
+  "인수하다, 맡다",
+  "He will take over the accounts next month.",
+  2
+ ],
+ [
+  "step down",
+  "v",
+  "물러나다",
+  "The chief executive will step down in June.",
+  3
+ ],
+ [
+  "succeed",
+  "v",
+  "뒤를 잇다",
+  "She will succeed him as team leader.",
+  3
+ ],
+ [
+  "orientation program",
+  "n",
+  "입문 교육 과정",
+  "The orientation program lasts one week.",
+  3
+ ],
+ [
+  "staff turnover",
+  "n",
+  "직원 이직률",
+  "High staff turnover increases training costs.",
+  3
+ ],
+ [
+  "headcount",
+  "n",
+  "인원수",
+  "The headcount was reduced after the restructuring.",
+  3
+ ],
+ [
+  "workforce",
+  "n",
+  "노동력, 전체 직원",
+  "The workforce grew by twenty percent.",
+  2
+ ],
+ [
+  "labor shortage",
+  "n",
+  "인력 부족",
+  "A labor shortage slowed construction.",
+  3
+ ],
+ [
+  "staffing",
+  "n",
+  "인력 배치",
+  "Staffing levels are reviewed every month.",
+  3
+ ],
+ [
+  "vacancy notice",
+  "n",
+  "채용 공고문",
+  "The vacancy notice was posted yesterday.",
+  3
+ ],
+ [
+  "employee satisfaction",
+  "n",
+  "직원 만족도",
+  "Employee satisfaction rose after the new policy.",
+  3
+ ],
+ [
+  "exit interview",
+  "n",
+  "퇴사 면담",
+  "Every leaving employee has an exit interview.",
+  3
+ ],
+ [
+  "sabbatical",
+  "n",
+  "안식 휴가",
+  "She took a sabbatical to study abroad.",
+  3
+ ],
+ [
+  "holiday pay",
+  "n",
+  "휴일 수당",
+  "Holiday pay is double the normal rate.",
+  3
+ ],
+ [
+  "pay stub",
+  "n",
+  "급여 명세서",
+  "Check your pay stub for deductions.",
+  3
+ ],
+ [
+  "bonus scheme",
+  "n",
+  "보너스 제도",
+  "The bonus scheme rewards team goals.",
+  3
+ ],
+ [
+  "salary review",
+  "n",
+  "연봉 검토",
+  "The salary review takes place in March.",
+  3
+ ],
+ [
+  "job rotation",
+  "n",
+  "직무 순환",
+  "Job rotation helps staff learn new skills.",
+  3
+ ],
+ [
+  "succession plan",
+  "n",
+  "후계 계획",
+  "A succession plan prepares the next leaders.",
+  3
+ ],
+ [
+  "talent pool",
+  "n",
+  "인재 풀",
+  "We are building a talent pool for future openings.",
+  3
+ ],
+ [
+  "headhunter",
+  "n",
+  "헤드헌터",
+  "A headhunter found the candidate for us.",
+  3
+ ],
+ [
+  "employment agency",
+  "n",
+  "직업 소개소",
+  "An employment agency sent three candidates.",
+  2
+ ],
+ [
+  "internship",
+  "n",
+  "인턴십",
+  "The internship lasts three months.",
+  1
+ ],
+ [
+  "intern",
+  "n",
+  "인턴",
+  "The intern helped with the new campaign.",
+  1
+ ],
+ [
+  "trainee",
+  "n",
+  "수습생, 교육생",
+  "The trainee will shadow a senior engineer.",
+  2
+ ],
+ [
+  "apprentice",
+  "n",
+  "견습생",
+  "The apprentice learned the trade from her uncle.",
+  3
+ ],
+ [
+  "seniority",
+  "n",
+  "근속 연수",
+  "Promotion is based on seniority and merit.",
+  3
+ ],
+ [
+  "experienced hire",
+  "n",
+  "경력직 채용",
+  "The firm prefers experienced hires for this role.",
+  3
+ ],
+ [
+  "staff directory",
+  "n",
+  "직원 명부",
+  "Check the staff directory for extension numbers.",
+  2
+ ],
+ [
+  "org chart",
+  "n",
+  "조직도",
+  "The org chart shows who reports to whom.",
+  3
+ ],
+ [
+  "department head",
+  "n",
+  "부서장",
+  "The department head approved the leave request.",
+  2
+ ],
+ [
+  "general manager",
+  "n",
+  "총괄 관리자",
+  "The general manager visits the factory monthly.",
+  2
+ ],
+ [
+  "vice president",
+  "n",
+  "부사장",
+  "The vice president will chair the session.",
+  2
+ ],
+ [
+  "chief executive",
+  "n",
+  "최고 경영자",
+  "The chief executive spoke at the ceremony.",
+  2
+ ],
+ [
+  "chief financial officer",
+  "n",
+  "최고 재무 책임자",
+  "The chief financial officer approved the budget.",
+  3
+ ],
+ [
+  "bonus payment",
+  "n",
+  "보너스 지급",
+  "The bonus payment is made in December.",
+  2
+ ],
+ [
+  "employee turnover",
+  "n",
+  "직원 이탈률",
+  "Employee turnover fell by five percent.",
+  3
+ ],
+ [
+  "resignation letter",
+  "n",
+  "사직서",
+  "Submit a resignation letter one month in advance.",
+  2
+ ],
+ [
+  "retirement age",
+  "n",
+  "정년",
+  "The retirement age is sixty in this company.",
+  3
+ ]
+]

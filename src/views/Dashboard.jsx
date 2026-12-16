@@ -1,9 +1,13 @@
 import { addDays, diffDays, currentStreak } from '../lib/dates.js';
-import { accuracy, setTaskDone } from '../lib/actions.js';
+import { accuracy, breakdown, setTaskDone } from '../lib/actions.js';
 import { dueCardIds, isLearned } from '../lib/srs.js';
 import { currentPlan, allPlanDays } from '../lib/planState.js';
 import { completionOf } from '../lib/plan.js';
-import { WORDS } from '../data/words.js';
+import { WORDS, ITEMS } from '../data/index.js';
+import { PART_LABEL } from '../lib/content.js';
+
+const DIFF = { 1: '쉬움', 2: '보통', 3: '어려움' };
+const pctNum = (n) => Math.round(n * 100) + '%';
 
 export default function Dashboard({ state, update, today, goTo }) {
   const streak = currentStreak(state.activeDays, today);
@@ -19,6 +23,16 @@ export default function Dashboard({ state, update, today, goTo }) {
 
   const toggle = (taskId, on) => update((s) => setTaskDone(s, today, taskId, on));
 
+  // 파트별·유형별 약점. 유형은 3문제 이상 푼 것 중 정답률이 낮은 순서로 보여 준다.
+  const byPart = breakdown(state.quizLog, 'part');
+  const byDiff = breakdown(state.quizLog, 'difficulty');
+  const byType = Object.entries(breakdown(state.quizLog, 'type'))
+    .filter(([, r]) => r.total >= 3)
+    .sort(([, a], [, b]) => a.rate - b.rate)
+    .slice(0, 8);
+  const lastMocks = [...state.mockResults].slice(-3).reverse();
+  const itemCount = ITEMS.length;
+
   return (
     <section>
       <h2>대시보드</h2>
@@ -28,6 +42,7 @@ export default function Dashboard({ state, update, today, goTo }) {
         <Stat label="전체 정답률" value={pct(all.rate)} hint={`${all.total}문제 풀이`} />
         <Stat label="최근 7일 정답률" value={pct(week.rate)} hint={`${week.total}문제 풀이`} />
         <Stat label="외운 단어" value={`${learned} / ${WORDS.length}`} hint="연속 2번 이상 맞힌 단어" />
+        <Stat label="콘텐츠" value={`${itemCount}문항`} hint={`단어 ${WORDS.length}개 포함`} />
         <Stat label="오늘 복습할 카드" value={`${dueCount}장`} hint="예정일이 지난 카드" />
         <Stat
           label="시험까지"
@@ -77,12 +92,62 @@ export default function Dashboard({ state, update, today, goTo }) {
       </div>
 
       <div className="card">
+        <h3>파트별 정답률</h3>
+        {Object.keys(PART_LABEL).every((p) => !byPart[p]) && <p className="muted">아직 기록이 없습니다.</p>}
+        <table className="words">
+          <tbody>
+            {Object.keys(PART_LABEL)
+              .filter((p) => byPart[p])
+              .map((p) => (
+                <tr key={p}>
+                  <td>{PART_LABEL[p]}</td>
+                  <td>
+                    {byPart[p].correct} / {byPart[p].total}
+                  </td>
+                  <td>{pctNum(byPart[p].rate)}</td>
+                </tr>
+              ))}
+          </tbody>
+        </table>
+        {Object.keys(byDiff).length > 0 && (
+          <p className="muted">
+            난이도별: {Object.entries(byDiff).map(([d, r]) => DIFF[d] + ' ' + pctNum(r.rate) + '(' + r.total + '문제)').join(' · ')}
+          </p>
+        )}
+      </div>
+
+      <div className="card">
+        <h3>약한 유형 (3문제 이상, 정답률 낮은 순)</h3>
+        {byType.length === 0 && <p className="muted">유형별 기록이 3문제 이상 쌓이면 약한 유형이 나옵니다.</p>}
+        <ul>
+          {byType.map(([t, r]) => (
+            <li key={t}>
+              {t}: {pctNum(r.rate)} ({r.correct}/{r.total})
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <div className="card">
+        <h3>최근 모의고사</h3>
+        {lastMocks.length === 0 && <p className="muted">아직 모의고사 기록이 없습니다.</p>}
+        <ul>
+          {lastMocks.map((m, i) => (
+            <li key={i}>
+              {m.date} · {m.mode === 'full' ? '전체형' : '단축형'} · 정답 {m.correct}/{m.total} · 참고 환산 {m.approx.total}점
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <div className="card">
         <h3>빠른 이동</h3>
         <div className="row wrap">
           <button onClick={() => goTo('words')}>단어 암기 시작</button>
           <button onClick={() => goTo('quiz')}>문법 퀴즈 풀기</button>
           <button onClick={() => goTo('notebook')}>오답노트 보기</button>
           <button onClick={() => goTo('listen')}>듣기 연습</button>
+          <button onClick={() => goTo('mock')}>모의고사</button>
         </div>
       </div>
     </section>

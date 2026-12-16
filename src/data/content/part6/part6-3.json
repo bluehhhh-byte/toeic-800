@@ -1,0 +1,722 @@
+[
+  {
+    "id": "p6-21",
+    "docType": "email",
+    "title": "Email about a delayed training session",
+    "passage": "To: New Hires\nFrom: Training Department\nSubject: Orientation schedule change\n\nDear new employees,\n\nThe orientation session originally planned for Monday, September 7, [211] to Wednesday, September 9, due to a scheduling conflict with the building inspection. We apologize for the short notice. All sessions will take place in the main auditorium on the second floor.\n\nPlease note that the new start time is 9:30 a.m. rather than 9:00 a.m. Those who [212] this change should bring their identification badges and a completed health form. [213] you have questions, reply to this email or visit the training office on the first floor.\n\nWe are excited to welcome you to the company, and we [214] forward to working with you.\n\nRegards,\nTraining Department",
+    "questions": [
+      {
+        "id": "p6-21-211",
+        "part": "6",
+        "type": "시제·태",
+        "difficulty": 2,
+        "n": 211,
+        "q": "빈칸 [211]",
+        "c": [
+          "has been moved",
+          "moves",
+          "is moving since",
+          "will move yesterday"
+        ],
+        "a": 0,
+        "ex": "일정이 옮겨진 상태이므로 수동의 현재완료 has been moved가 맞습니다. 'has been moved to'는 날짜가 바뀌었다는 표현입니다."
+      },
+      {
+        "id": "p6-21-212",
+        "part": "6",
+        "type": "관계사·시제",
+        "difficulty": 2,
+        "n": 212,
+        "q": "빈칸 [212]",
+        "c": [
+          "are affected by",
+          "affect",
+          "affected",
+          "are affecting"
+        ],
+        "a": 0,
+        "ex": "선행사 Those(사람)가 관계절의 주어이므로 Those who 뒤에 동사가 옵니다. 복수 주어이므로 are affected by가 맞습니다. 이 변경의 영향을 받는 사람들을 가리킵니다."
+      },
+      {
+        "id": "p6-21-213",
+        "part": "6",
+        "type": "접속사",
+        "difficulty": 1,
+        "n": 213,
+        "q": "빈칸 [213]",
+        "c": [
+          "If",
+          "Unless",
+          "Although",
+          "Despite"
+        ],
+        "a": 0,
+        "ex": "빈칸 뒤 you have questions(질문이 있다면)와 맞는 조건 접속사 If가 맞습니다. Unless는 \"질문이 없다면\"이 되어 문맥에 맞지 않고, Although는 뜻이 어긋나며, Despite는 뒤에 절이 아니라 명사가 와야 합니다."
+      },
+      {
+        "id": "p6-21-214",
+        "part": "6",
+        "type": "어휘",
+        "difficulty": 1,
+        "n": 214,
+        "q": "빈칸 [214]",
+        "c": [
+          "look",
+          "looks",
+          "looking",
+          "looked"
+        ],
+        "a": 0,
+        "ex": "we 뒤의 현재 동사 자리이며 'look forward to ~'의 원형 look이 맞습니다. 'and we look forward to'의 병렬 구조입니다."
+      }
+    ]
+  },
+  {
+    "id": "p6-22",
+    "docType": "notice",
+    "title": "Notice about library renovations",
+    "passage": "NOTICE TO PATRONS\n\nThe Eastside Public Library will close its second-floor reading room from July 10 to August 2 for renovations. During this period, [215] books from that section can still be requested through the online catalog and picked up at the main desk.\n\nThe library is pleased to announce that new study pods [216] installed on the first floor. Patrons may reserve a pod for up to two hours each day. Reservations [217] made at the information desk.\n\nWe thank you for your patience. [218] renovation work is complete, the reading room will reopen with new lighting and furniture.",
+    "questions": [
+      {
+        "id": "p6-22-215",
+        "part": "6",
+        "type": "문법",
+        "difficulty": 2,
+        "n": 215,
+        "q": "빈칸 [215]",
+        "c": [
+          "although",
+          "however",
+          "moreover",
+          "otherwise"
+        ],
+        "a": 1,
+        "ex": "During this period, however, books ... 문장에서 앞 내용과 반대되는 추가 정보를 이어 주는 부사 however(그러나)가 맞습니다. although는 주절이 없어 문장이 성립하지 않습니다."
+      },
+      {
+        "id": "p6-22-216",
+        "part": "6",
+        "type": "시제·태",
+        "difficulty": 2,
+        "n": 216,
+        "q": "빈칸 [216]",
+        "c": [
+          "have been",
+          "has",
+          "was",
+          "being"
+        ],
+        "a": 0,
+        "ex": "새 학습 공간이 설치된 상태를 나타내는 현재완료 have been installed의 일부입니다. 주어 pods는 복수이므로 have been이 맞습니다."
+      },
+      {
+        "id": "p6-22-217",
+        "part": "6",
+        "type": "시제·태",
+        "difficulty": 2,
+        "n": 217,
+        "q": "빈칸 [217]",
+        "c": [
+          "can be",
+          "can",
+          "are can",
+          "can to be"
+        ],
+        "a": 0,
+        "ex": "예약이 이루어지는 수동 관계이므로 can be made의 be가 필요합니다. 보기 can be가 조동사 can과 수동 be를 모두 제공합니다."
+      },
+      {
+        "id": "p6-22-218",
+        "part": "6",
+        "type": "접속사",
+        "difficulty": 3,
+        "n": 218,
+        "q": "빈칸 [218]",
+        "c": [
+          "Once",
+          "During",
+          "Despite",
+          "Instead"
+        ],
+        "a": 0,
+        "ex": "공사가 끝나는 것을 조건으로 열람실이 다시 열린다는 시간 관계이므로 Once(~하면 곧)가 맞습니다. 뒤 절이 완전한 절입니다."
+      }
+    ]
+  },
+  {
+    "id": "p6-23",
+    "docType": "article",
+    "title": "Article about a city marathon",
+    "passage": "City Marathon Draws Record Crowd\n\nMore than 12,000 runners took part in the annual city marathon on Sunday, making it the largest event in the race's history. Organizers said the weather was ideal, and [219] of the participants finished the course within six hours.\n\nThe winner, a local runner named Kim Min-soo, crossed the finish line in two hours and eleven minutes. He credited the support of volunteers along the route. Many volunteers [220] water stations and handing out medals.\n\nOrganizers are already planning next year's race. They have announced that the course will be extended to include the riverside park, [221] the event will be held one week earlier. [222] registration will open in January.",
+    "questions": [
+      {
+        "id": "p6-23-219",
+        "part": "6",
+        "type": "수량",
+        "difficulty": 2,
+        "n": 219,
+        "q": "빈칸 [219]",
+        "c": [
+          "most",
+          "almost",
+          "mostly",
+          "most of it"
+        ],
+        "a": 0,
+        "ex": "most of 뒤에 복수 명사(participants)가 오는 형태로 'most of the participants'가 가능한 most가 맞습니다. 대부분의 참가자가 6시간 안에 완주했다는 뜻입니다."
+      },
+      {
+        "id": "p6-23-220",
+        "part": "6",
+        "type": "시제",
+        "difficulty": 2,
+        "n": 220,
+        "q": "빈칸 [220]",
+        "c": [
+          "managed",
+          "manage",
+          "managing",
+          "manager"
+        ],
+        "a": 0,
+        "ex": "앞 문장들의 과거 흐름에 맞춰 과거형 managed(운영했다)가 맞습니다. 관계절 없이 주절의 본동사 자리입니다."
+      },
+      {
+        "id": "p6-23-221",
+        "part": "6",
+        "type": "접속사",
+        "difficulty": 2,
+        "n": 221,
+        "q": "빈칸 [221]",
+        "c": [
+          "and",
+          "so",
+          "although",
+          "unless"
+        ],
+        "a": 0,
+        "ex": "코스 확장과 행사 시기 변경이 함께 제시되는 병렬 정보이므로 and가 맞습니다."
+      },
+      {
+        "id": "p6-23-222",
+        "part": "6",
+        "type": "문장 삽입",
+        "difficulty": 3,
+        "n": 222,
+        "q": "빈칸 [222]에 들어갈 가장 알맞은 문장은?",
+        "c": [
+          "Runners who wish to participate can sign up on the official website.",
+          "The city's bus service will be expanded to reach the start line.",
+          "Last year's winner has announced that he will retire from racing.",
+          "The riverside park was closed for four months during the spring."
+        ],
+        "a": 0,
+        "ex": "문장 삽입 문제: 다음 해 계획을 말한 뒤 참가 신청 시기를 안내하는 빈칸 뒤 문장과 이어져, 참가 방법을 설명하는 문장이 자연스럽습니다. 'Runners who wish to participate'는 참가 대상을 말합니다."
+      }
+    ]
+  },
+  {
+    "id": "p6-24",
+    "docType": "memo",
+    "title": "Memo about a shared printer",
+    "passage": "MEMO\n\nTo: Administrative Staff\nFrom: Office Services\nRe: Replacement of the shared printer\n\nThe large printer on the third floor [223] replaced next Monday. The new model is faster and uses less energy. Until the installation is complete, please use the printer in Room 210.\n\nPlease remember that the new printer requires a staff access code. Codes [224] by the IT department and can be found in your welcome packet. If you have lost your code, contact the help desk rather than [225] to guess.\n\nOld toner cartridges [226] in the blue bin beside the copier. Please do not place them in the regular trash.",
+    "questions": [
+      {
+        "id": "p6-24-223",
+        "part": "6",
+        "type": "수동태",
+        "difficulty": 1,
+        "n": 223,
+        "q": "빈칸 [223]",
+        "c": [
+          "will be",
+          "will",
+          "is being",
+          "was been"
+        ],
+        "a": 0,
+        "ex": "프린터가 교체되는 대상이므로 미래 수동 will be replaced의 be가 맞습니다. 빈칸에는 will be가 들어갑니다."
+      },
+      {
+        "id": "p6-24-224",
+        "part": "6",
+        "type": "수동태",
+        "difficulty": 2,
+        "n": 224,
+        "q": "빈칸 [224]",
+        "c": [
+          "are issued",
+          "issue",
+          "are issuing",
+          "have issued"
+        ],
+        "a": 0,
+        "ex": "코드가 IT 부서에 의해 발급되는 대상이므로 수동 are issued가 맞습니다. 복수 주어 Codes에 맞춘 are가 필요합니다."
+      },
+      {
+        "id": "p6-24-225",
+        "part": "6",
+        "type": "준동사",
+        "difficulty": 2,
+        "n": 225,
+        "q": "빈칸 [225]",
+        "c": [
+          "trying",
+          "try",
+          "to try",
+          "tried"
+        ],
+        "a": 0,
+        "ex": "rather than 뒤에는 동사원형이나 동명사가 올 수 있으며, 병렬 구조에서 'rather than trying to guess'로 동명사가 맞습니다. 추측하지 말고 문의하라는 의미입니다."
+      },
+      {
+        "id": "p6-24-226",
+        "part": "6",
+        "type": "시제·태",
+        "difficulty": 1,
+        "n": 226,
+        "q": "빈칸 [226]",
+        "c": [
+          "should be placed",
+          "should place",
+          "should placing",
+          "placed"
+        ],
+        "a": 0,
+        "ex": "토너 카트리지가 파란 통에 놓이는 대상이므로 should be placed가 맞습니다. 조동사 뒤에는 수동 be가 필요합니다."
+      }
+    ]
+  },
+  {
+    "id": "p6-25",
+    "docType": "advertisement",
+    "title": "Advertisement for a summer cooking class",
+    "passage": "Summer Cooking Classes at the Riverside Kitchen\n\nLearn to prepare fresh, seasonal meals with our professional chefs. Each class lasts three hours and [227] of a demonstration followed by hands-on practice. Participants will leave with recipes and a full meal to enjoy.\n\nClasses are offered every weekday evening in July and August. Seats are limited, so [228] early is recommended. Group bookings of five or more people [229] a ten percent discount.\n\nOur kitchen is fully equipped and [230] accessible to guests with mobility needs. For registration details, please visit our website.",
+    "questions": [
+      {
+        "id": "p6-25-227",
+        "part": "6",
+        "type": "동사 형태",
+        "difficulty": 2,
+        "n": 227,
+        "q": "빈칸 [227]",
+        "c": [
+          "consists",
+          "consisting",
+          "consist",
+          "consisted"
+        ],
+        "a": 0,
+        "ex": "주어 Each class는 단수이고, 같은 문장의 lasts와 나란히 현재 시제 본동사가 필요하므로 consists(~로 구성되다)가 맞습니다. consisting은 본동사 자리에 올 수 없고, consisted는 과거 시제입니다."
+      },
+      {
+        "id": "p6-25-228",
+        "part": "6",
+        "type": "준동사",
+        "difficulty": 2,
+        "n": 228,
+        "q": "빈칸 [228]",
+        "c": [
+          "booking",
+          "to book",
+          "book",
+          "booked"
+        ],
+        "a": 0,
+        "ex": "so 뒤의 주어 자리 역할을 하는 동명사 booking이 맞습니다. 'booking early is recommended'는 일찍 예약하는 것이 권장된다는 뜻입니다."
+      },
+      {
+        "id": "p6-25-229",
+        "part": "6",
+        "type": "어휘·시제",
+        "difficulty": 2,
+        "n": 229,
+        "q": "빈칸 [229]",
+        "c": [
+          "receive",
+          "receives",
+          "receiving",
+          "received"
+        ],
+        "a": 0,
+        "ex": "복수 주어 Group bookings 뒤의 본동사 자리이므로 복수 동사 원형 receive가 맞습니다. 할인을 받는다는 의미입니다."
+      },
+      {
+        "id": "p6-25-230",
+        "part": "6",
+        "type": "부사",
+        "difficulty": 2,
+        "n": 230,
+        "q": "빈칸 [230]",
+        "c": [
+          "also",
+          "already",
+          "rather",
+          "instead"
+        ],
+        "a": 0,
+        "ex": "and 뒤에서 장비가 잘 갖춰져 있고 '또한' 접근성도 좋다는 의미이므로 부사 also가 맞습니다. 문맥상 추가 정보를 이어 줍니다."
+      }
+    ]
+  },
+  {
+    "id": "p6-26",
+    "docType": "notice",
+    "title": "Notice about a new visitor policy",
+    "passage": "NOTICE TO ALL EMPLOYEES\n\nEffective immediately, all visitors to the main office must [231] in at the reception desk and wear a visitor badge. Visitors who [232] a meeting must be accompanied by a staff member at all times.\n\nThis policy is being introduced to improve security [233] the building. We appreciate your cooperation in helping [234] that all guests feel welcome while they are here.\n\nIf you have any questions about the new procedure, please contact the Security Office.",
+    "questions": [
+      {
+        "id": "p6-26-231",
+        "part": "6",
+        "type": "어휘",
+        "difficulty": 1,
+        "n": 231,
+        "q": "빈칸 [231]",
+        "c": [
+          "sign",
+          "signs",
+          "signing",
+          "signed"
+        ],
+        "a": 0,
+        "ex": "조동사 must 뒤에는 동사원형이 옵니다. 방문객이 명부에 서명해야 한다는 의미입니다."
+      },
+      {
+        "id": "p6-26-232",
+        "part": "6",
+        "type": "관계사·시제",
+        "difficulty": 2,
+        "n": 232,
+        "q": "빈칸 [232]",
+        "c": [
+          "attend",
+          "attends",
+          "attending",
+          "attended"
+        ],
+        "a": 0,
+        "ex": "선행사 Visitors가 복수이므로 관계절 동사는 attend입니다. attends는 단수형이라 틀리고, attending은 동사 자리에 쓸 수 없으며, attended는 과거라 앞으로 있을 회의에 적용되는 규정과 맞지 않습니다."
+      },
+      {
+        "id": "p6-26-233",
+        "part": "6",
+        "type": "전치사",
+        "difficulty": 1,
+        "n": 233,
+        "q": "빈칸 [233]",
+        "c": [
+          "throughout",
+          "among",
+          "beside",
+          "until"
+        ],
+        "a": 0,
+        "ex": "건물 전체에 걸쳐 보안을 강화한다는 의미로 throughout(~ 전역에 걸쳐)이 맞습니다. among(~ 사이에), beside(~ 옆에), until(~까지)은 문맥에 맞지 않습니다."
+      },
+      {
+        "id": "p6-26-234",
+        "part": "6",
+        "type": "준동사",
+        "difficulty": 2,
+        "n": 234,
+        "q": "빈칸 [234]",
+        "c": [
+          "ensure",
+          "ensuring",
+          "ensured",
+          "ensures"
+        ],
+        "a": 0,
+        "ex": "helping 뒤에는 목적어 역할의 동사 원형이 아니라 'help + 목적어 + 동사원형' 구조가 옵니다. 'helping ensure'는 확보하도록 돕다라는 의미입니다."
+      }
+    ]
+  },
+  {
+    "id": "p6-27",
+    "docType": "letter",
+    "title": "Letter to a supplier about a quality issue",
+    "passage": "Dear Mr. Novak,\n\nWe received the latest shipment of steel brackets on March 3. Unfortunately, a large portion of the items [235] to meet our specifications. The measurements were off by nearly two millimeters, which [236] our assembly line.\n\nWe would like to [237] a replacement shipment as soon as possible. Please also confirm whether your team can provide a written report explaining the cause of the error. [238] this issue is resolved quickly, we are willing to consider a long-term partnership.\n\nWe look forward to your response.\n\nSincerely,\nLuisa Ferrante\nProcurement Manager",
+    "questions": [
+      {
+        "id": "p6-27-235",
+        "part": "6",
+        "type": "시제·준동사",
+        "difficulty": 2,
+        "n": 235,
+        "q": "빈칸 [235]",
+        "c": [
+          "failed",
+          "failing",
+          "fail",
+          "to fail"
+        ],
+        "a": 0,
+        "ex": "앞에 주어 a large portion of the items 뒤의 본동사 자리이며 과거 사실을 말하므로 과거형 failed가 맞습니다. 'failed to meet'는 규격에 맞지 않았다는 뜻입니다."
+      },
+      {
+        "id": "p6-27-236",
+        "part": "6",
+        "type": "관계사",
+        "difficulty": 2,
+        "n": 236,
+        "q": "빈칸 [236]",
+        "c": [
+          "has delayed",
+          "delay",
+          "delaying",
+          "delayed"
+        ],
+        "a": 0,
+        "ex": "which의 선행사는 앞 문장 전체(사실)이며, 주어 which 뒤에 단수 동사가 와야 합니다. 조립 라인을 지연시켰다는 현재완료형 has delayed가 맞습니다."
+      },
+      {
+        "id": "p6-27-237",
+        "part": "6",
+        "type": "어휘",
+        "difficulty": 1,
+        "n": 237,
+        "q": "빈칸 [237]",
+        "c": [
+          "request",
+          "requests",
+          "requesting",
+          "requested"
+        ],
+        "a": 0,
+        "ex": "would like to 뒤에는 동사원형이 옵니다. 교체품을 요청한다는 의미로 request가 맞습니다."
+      },
+      {
+        "id": "p6-27-238",
+        "part": "6",
+        "type": "접속사",
+        "difficulty": 2,
+        "n": 238,
+        "q": "빈칸 [238]",
+        "c": [
+          "If",
+          "Although",
+          "Because",
+          "Unless"
+        ],
+        "a": 0,
+        "ex": "빈칸 뒤 절이 조건을 나타내고 '이 문제가 빨리 해결된다면'이라는 의미이므로 If가 맞습니다."
+      }
+    ]
+  },
+  {
+    "id": "p6-28",
+    "docType": "article",
+    "title": "Article about a retail store opening",
+    "passage": "Fashion Retailer Expands to Riverside Mall\n\nThe clothing company Lumen & Co. will open its largest store in the region at Riverside Mall next month. The three-story location will [239] more than four hundred items, including a new line of sustainable clothing made from recycled materials.\n\nCompany officials said the store was designed to [240] the growing number of customers who shop both in person and online. Shoppers will be able to pick up online orders at a dedicated counter on the ground floor.\n\nThe opening event is scheduled for June 12. Shoppers who [241] the store on that day will receive a gift card worth twenty dollars. [242] the new location creates about one hundred jobs for local residents.",
+    "questions": [
+      {
+        "id": "p6-28-239",
+        "part": "6",
+        "type": "어휘",
+        "difficulty": 2,
+        "n": 239,
+        "q": "빈칸 [239]",
+        "c": [
+          "feature",
+          "featuring",
+          "featured",
+          "features"
+        ],
+        "a": 0,
+        "ex": "조동사 will 뒤에는 동사원형이 옵니다. 매장이 상품을 진열한다는 의미의 feature(특별히 소개하다, 갖추다)가 맞습니다."
+      },
+      {
+        "id": "p6-28-240",
+        "part": "6",
+        "type": "어휘",
+        "difficulty": 2,
+        "n": 240,
+        "q": "빈칸 [240]",
+        "c": [
+          "accommodate",
+          "accommodation",
+          "accommodating",
+          "accommodated"
+        ],
+        "a": 0,
+        "ex": "to 뒤에 동사원형이 옵니다. 늘어나는 고객을 수용하도록 설계되었다는 의미로 accommodate가 맞습니다."
+      },
+      {
+        "id": "p6-28-241",
+        "part": "6",
+        "type": "관계사·시제",
+        "difficulty": 2,
+        "n": 241,
+        "q": "빈칸 [241]",
+        "c": [
+          "visit",
+          "visits",
+          "visited",
+          "visiting"
+        ],
+        "a": 0,
+        "ex": "선행사 Shoppers가 복수이고 관계절 안의 동사이므로 복수 동사 원형 visit이 맞습니다. 'Shoppers who visit the store'는 매장을 방문하는 쇼핑객입니다."
+      },
+      {
+        "id": "p6-28-242",
+        "part": "6",
+        "type": "문장 삽입",
+        "difficulty": 3,
+        "n": 242,
+        "q": "빈칸 [242]에 들어갈 가장 알맞은 문장은?",
+        "c": [
+          "In addition, the new location creates about one hundred jobs for local residents.",
+          "The store's previous location near the train station will close next year.",
+          "Lumen & Co. was founded by two designers from Milan in 1998.",
+          "Gift cards can be used only on items that are not on sale."
+        ],
+        "a": 0,
+        "ex": "문장 삽입 문제: 개장 행사와 혜택을 말한 뒤, 지역 고용 효과를 덧붙이는 In addition 문장이 자연스럽습니다. 기사의 마무리에 어울리는 추가 정보입니다."
+      }
+    ]
+  },
+  {
+    "id": "p6-29",
+    "docType": "email",
+    "title": "Email about a team building event",
+    "passage": "From: Sofia Martins\nTo: Marketing Team\nSubject: Team outing on Friday\n\nHi all,\n\nAs a thank-you for our hard work this quarter, we will be [243] a team outing to the Lakeside Resort on Friday, October 18. The bus will leave the office at 1:00 p.m., and we will return by 7:00 p.m. Lunch and a few planned activities [244] included.\n\nPlease let me know by Wednesday [245] you plan to attend, so I can finalize the headcount. If you have any dietary restrictions, [246] mention them in your reply.\n\nLooking forward to seeing everyone there!\n\nBest,\nSofia",
+    "questions": [
+      {
+        "id": "p6-29-243",
+        "part": "6",
+        "type": "준동사",
+        "difficulty": 2,
+        "n": 243,
+        "q": "빈칸 [243]",
+        "c": [
+          "organizing",
+          "organize",
+          "to organize",
+          "organized"
+        ],
+        "a": 0,
+        "ex": "be동사 뒤의 진행형 we will be ~ing 구조이므로 동명사가 아닌 현재분사 organizing이 맞습니다. 진행형 'will be organizing'은 준비하고 있을 예정이라는 뜻입니다."
+      },
+      {
+        "id": "p6-29-244",
+        "part": "6",
+        "type": "수동태",
+        "difficulty": 1,
+        "n": 244,
+        "q": "빈칸 [244]",
+        "c": [
+          "are",
+          "is",
+          "be",
+          "being"
+        ],
+        "a": 0,
+        "ex": "주어 Lunch and a few planned activities가 복수이므로 복수 동사 are가 맞습니다. 'are included'는 포함되어 있다는 뜻입니다."
+      },
+      {
+        "id": "p6-29-245",
+        "part": "6",
+        "type": "접속사",
+        "difficulty": 2,
+        "n": 245,
+        "q": "빈칸 [245]",
+        "c": [
+          "whether",
+          "unless",
+          "although",
+          "because"
+        ],
+        "a": 0,
+        "ex": "'알려 달라'는 말 뒤의 명사절에서 참석 여부를 나타내는 whether가 맞습니다. 'whether you plan to attend'는 참석할지 여부를 뜻합니다."
+      },
+      {
+        "id": "p6-29-246",
+        "part": "6",
+        "type": "어휘",
+        "difficulty": 1,
+        "n": 246,
+        "q": "빈칸 [246]",
+        "c": [
+          "please",
+          "pleasing",
+          "pleasant",
+          "pleasure"
+        ],
+        "a": 0,
+        "ex": "빈칸 앞의 콤마 뒤 주절에서 조동사 없이 동사 자리가 필요하므로 명령문 형태의 please가 맞습니다. 'please mention them'은 말씀해 달라는 뜻입니다."
+      }
+    ]
+  },
+  {
+    "id": "p6-30",
+    "docType": "notice",
+    "title": "Notice about recycling changes",
+    "passage": "RECYCLING UPDATE\n\nStarting next month, the city will [247] a new recycling schedule for apartment complexes. Glass and plastic containers will be collected on Tuesdays, while paper and cardboard will be picked up every Thursday. Residents should [248] their recyclables in clear bags so that collectors can inspect them easily.\n\nBags that contain food waste or other non-recyclable items [249] left behind. Collectors will attach a warning tag to these bags, [250] residents can correct the problem before the next pickup.\n\nFor more information, please visit the city website or call the environmental office.",
+    "questions": [
+      {
+        "id": "p6-30-247",
+        "part": "6",
+        "type": "어휘",
+        "difficulty": 1,
+        "n": 247,
+        "q": "빈칸 [247]",
+        "c": [
+          "introduce",
+          "introduction",
+          "introduced",
+          "introducing"
+        ],
+        "a": 0,
+        "ex": "조동사 will 뒤에는 동사원형이 옵니다. 새 일정을 도입한다는 의미로 introduce가 맞습니다."
+      },
+      {
+        "id": "p6-30-248",
+        "part": "6",
+        "type": "어휘",
+        "difficulty": 1,
+        "n": 248,
+        "q": "빈칸 [248]",
+        "c": [
+          "place",
+          "placed",
+          "placing",
+          "places"
+        ],
+        "a": 0,
+        "ex": "조동사 should 뒤에는 동사원형이 옵니다. 재활용품을 투명 봉투에 넣어야 한다는 의미로 place가 맞습니다."
+      },
+      {
+        "id": "p6-30-249",
+        "part": "6",
+        "type": "수동태",
+        "difficulty": 2,
+        "n": 249,
+        "q": "빈칸 [249]",
+        "c": [
+          "will be",
+          "will",
+          "are being",
+          "have been"
+        ],
+        "a": 0,
+        "ex": "봉투가 수거되지 않고 남겨지는 대상이므로 미래 수동 will be left behind가 맞습니다. 빈칸에는 will be가 들어갑니다."
+      },
+      {
+        "id": "p6-30-250",
+        "part": "6",
+        "type": "접속사",
+        "difficulty": 2,
+        "n": 250,
+        "q": "빈칸 [250]",
+        "c": [
+          "so that",
+          "although",
+          "unless",
+          "despite"
+        ],
+        "a": 0,
+        "ex": "경고 태그를 붙이는 목적은 다음 수거 전에 주민이 문제를 고칠 수 있도록 하는 것이므로 목적을 나타내는 so that이 맞습니다."
+      }
+    ]
+  }
+]
