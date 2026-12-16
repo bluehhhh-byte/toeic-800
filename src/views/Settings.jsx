@@ -1,12 +1,14 @@
 import { useRef, useState } from 'react';
 import { exportState, importState, defaultState } from '../lib/storage.js';
+import { haptic } from '../lib/haptics.js';
 import { WORDS } from '../data/words.js';
 
-export default function Settings({ state, update, today }) {
+export default function Settings({ state, update, today, goTo }) {
   const fileRef = useRef(null);
   const [status, setStatus] = useState({ type: '', text: '' });
 
   function download() {
+    haptic('good');
     const blob = new Blob([exportState(state)], { type: 'application/json' });
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
@@ -27,6 +29,7 @@ export default function Settings({ state, update, today }) {
       const text = await file.text();
       const next = importState(text);
       if (!window.confirm('현재 기록을 가져온 파일로 바꿉니다. 계속할까요?')) return;
+      haptic('good');
       update(() => next);
       setStatus({ type: 'ok', text: '가져오기가 완료되었습니다.' });
     } catch (err) {
@@ -36,6 +39,7 @@ export default function Settings({ state, update, today }) {
 
   function reset() {
     if (!window.confirm('모든 학습 기록과 계획을 지웁니다. 먼저 백업을 받아 두셨나요?')) return;
+    haptic('again');
     update(() => defaultState());
     setStatus({ type: 'ok', text: '초기화했습니다.' });
   }
@@ -44,35 +48,59 @@ export default function Settings({ state, update, today }) {
 
   return (
     <section>
-      <h2>설정·백업</h2>
+      <div className="row between" style={{ marginBottom: 12 }}>
+        <h2 style={{ margin: 0 }}>설정·백업</h2>
+        {goTo && (
+          <button type="button" className="chip-btn" onClick={() => goTo('dash')}>
+            대시보드로
+          </button>
+        )}
+      </div>
 
       <div className="card">
         <h3>현재 저장된 데이터</h3>
-        <ul>
-          <li>학습한 단어 카드: {cardCount} / {WORDS.length}개</li>
-          <li>문법 풀이 기록: {state.quizLog.length}건</li>
-          <li>오답노트: {Object.keys(state.notebook).length}문제</li>
-          <li>학습한 날: {state.activeDays.length}일</li>
+        <ul className="settings-metrics">
+          <li>
+            <span className="muted">학습한 단어</span>
+            <strong>
+              {cardCount} / {WORDS.length}
+            </strong>
+          </li>
+          <li>
+            <span className="muted">문법 풀이 기록</span>
+            <strong>{state.quizLog.length}건</strong>
+          </li>
+          <li>
+            <span className="muted">오답노트</span>
+            <strong>{Object.keys(state.notebook).length}문제</strong>
+          </li>
+          <li>
+            <span className="muted">학습한 날</span>
+            <strong>{state.activeDays.length}일</strong>
+          </li>
         </ul>
-        <p className="muted">
-          이 데이터는 브라우저 저장소(localStorage)에만 있습니다. 브라우저 데이터를 지우거나 다른 기기에서 쓰려면 백업 파일을 사용하세요.
+        <p className="muted" style={{ margin: 0 }}>
+          데이터는 이 기기 브라우저(localStorage)에 저장됩니다. 기기를 바꾸기 전에 JSON 백업을 받아 두세요.
         </p>
       </div>
 
-      <div className="card">
-        <h3>백업 내보내기 · 가져오기</h3>
-        <div className="row wrap">
-          <button className="primary" onClick={download}>
-            백업 파일 내려받기 (JSON)
-          </button>
-          <button onClick={() => fileRef.current?.click()}>백업 파일 가져오기</button>
-          <input ref={fileRef} type="file" accept="application/json,.json" onChange={onFile} hidden />
-        </div>
+      <div className="card form">
+        <h3 style={{ margin: 0 }}>백업 내보내기 · 가져오기</h3>
+        <button type="button" className="primary full" onClick={download}>
+          백업 파일 내려받기 (JSON)
+        </button>
+        <button type="button" className="secondary full" onClick={() => fileRef.current?.click()}>
+          백업 파일 가져오기
+        </button>
+        <input ref={fileRef} type="file" accept="application/json,.json" onChange={onFile} hidden />
       </div>
 
-      <div className="card">
-        <h3>초기화</h3>
-        <button className="danger" onClick={reset}>
+      <div className="card form">
+        <h3 style={{ margin: 0 }}>초기화</h3>
+        <p className="muted" style={{ margin: 0 }}>
+          모든 단어 진행률, 퀴즈 기록, 학습 계획을 초기화합니다.
+        </p>
+        <button type="button" className="danger full" onClick={reset}>
           모든 데이터 지우기
         </button>
       </div>
