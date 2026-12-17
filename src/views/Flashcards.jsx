@@ -2,7 +2,9 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { WORDS } from '../data/index.js';
 import { THEMES, LEVEL_LABEL } from '../lib/content.js';
 import { dueCardIds, isLearned } from '../lib/srs.js';
-import { recordCardGrade, setTaskDone } from '../lib/actions.js';
+import { recordCardGrade, setTaskDone, undoCardGrade } from '../lib/actions.js';
+import { buildInitialSession, emptySession, applyGrade, DEFAULT_NEW_PER_DAY } from '../lib/flashSession.js';
+import { hotkeyAction } from '../lib/keys.js';
 import { speak, speechSupported } from '../lib/speech.js';
 import { swipeGradeForDirection } from '../lib/gamification.js';
 import { haptic } from '../lib/haptics.js';
@@ -11,9 +13,6 @@ import SwipeCard from '../components/SwipeCard.jsx';
 
 const WORD_BY_ID = Object.fromEntries(WORDS.map((w) => [w.id, w]));
 const THEME_LABEL = Object.fromEntries(THEMES.map((t) => [t.key, t.label]));
-const MAX_DUE = 40;
-const DEFAULT_NEW_PER_DAY = 20;
-
 // 주제·레벨 필터로 고른 단어 묶음
 function filterWords(filter) {
   return WORDS.filter(
@@ -21,27 +20,7 @@ function filterWords(filter) {
   );
 }
 
-// 세션 큐: 복습 카드(예정일 지남) + 오늘 남은 신규 단어. 신규는 설정한 하루 한도에서 오늘 이미 시작한 수를 뺀다.
-function buildInitialSession(state, today, pool) {
-  const poolIds = new Set(pool.map((w) => w.id));
-  const dueIds = dueCardIds(state.cards, today).filter((id) => poolIds.has(id)).slice(0, MAX_DUE);
-  const newPerDay = state.settings.newPerDay ?? DEFAULT_NEW_PER_DAY;
-  const newLeft = Math.max(0, newPerDay - (state.introduced?.[today] ?? 0));
-  const newIds = pool.filter((w) => !state.cards[w.id]).slice(0, newLeft).map((w) => w.id);
-  const queue = [...dueIds, ...newIds];
-  return {
-    queue,
-    index: 0,
-    dueCount: dueIds.length,
-    newCount: newIds.length,
-    requeued: [],
-    saved: false,
-    graded: 0,
-    knownCount: 0,
-  };
-}
-
-export default function Flashcards({ state, update, today, onBrowseChange }) {
+export default function Flashcards({ state, update, today, onBrowseChange, onNext }) {
   const [filter, setFilter] = useState({ theme: 'all', level: 'all' });
   const pool = useMemo(() => filterWords(filter), [filter]);
   const [session, setSession] = useState(() => buildInitialSession(state, today, filterWords({ theme: 'all', level: 'all' })));
@@ -49,6 +28,7 @@ export default function Flashcards({ state, update, today, onBrowseChange }) {
   const [forcedExit, setForcedExit] = useState(null);
   const [xpToast, setXpToast] = useState(null);
   const [browsing, setBrowsing] = useState(false);
+  const [undo, setUndo] = useState(null); // { prevSession, id, prevCard }
   const [query, setQuery] = useState('');
   const exitTimerRef = useRef(null);
 
@@ -89,6 +69,7 @@ export default function Flashcards({ state, update, today, onBrowseChange }) {
     const nextFilter = { ...filter, ...patch };
     setFilter(nextFilter);
     setSession(buildInitialSession(state, today, filterWords(nextFilter)));
+    setUndo(null);
     setFlipped(false);
     setForcedExit(null);
   }
@@ -96,6 +77,7 @@ export default function Flashcards({ state, update, today, onBrowseChange }) {
   const commitGrade = useCallback(
     (g) => {
       if (!currentId) return;
+      setUndo({ prevSession: session, id: currentId, prevCard: state.cards[currentId] ?? null });
       update((s) => recordCardGrade(s, currentId, g, today));
       if (g === 'good') {
         haptic('good');
@@ -108,20 +90,22 @@ export default function Flashcards({ state, update, today, onBrowseChange }) {
       }
       setFlipped(false);
       setForcedExit(null);
-      setSession((prev) => {
-        const again = g === 'again' && !prev.requeued.includes(currentId);
-        return {
-          ...prev,
-          queue: again ? [...prev.queue, currentId] : prev.queue,
-          requeued: again ? [...prev.requeued, currentId] : prev.requeued,
-          index: prev.index + 1,
-          graded: prev.graded + 1,
-          knownCount: prev.knownCount + (g === 'good' ? 1 : 0),
-        };
-      });
+      setSession((prev) => applyGrade(prev, g));
     },
-    [currentId, today, update],
+    [currentId, session, state.cards, today, update],
   );
+
+  // 방금 한 평가를 되돌린다(실수로 스와이프했을 때).
+  function undoLast() {
+    if (!undo) return;
+    haptic('tap');
+    window.clearTimeout(exitTimerRef.current);
+    update((s) => undoCardGrade(s, undo.id, undo.prevCard, today));
+    setSession(undo.prevSession);
+    setUndo(null);
+    setFlipped(false);
+    setForcedExit(null);
+  }
 
   const handleSwipe = useCallback(
     (direction) => {
@@ -150,26 +134,16 @@ export default function Flashcards({ state, update, today, onBrowseChange }) {
     setFlipped((v) => !v);
   }, [currentId]);
 
-  // 키보드: ← 다시 학습, → 알았어요, ↓ 헷갈림, Space/Enter 뒤집기
+  // 키보드: ← 다시 학습, → 알았어요, ↓ 헷갈림, Space/Enter 뒤집기.
+  // 버튼·링크에 포커스가 있으면 Enter/Space는 그 요소가 처리한다(lib/keys.js).
   useEffect(() => {
     if (browsing || !currentId) return undefined;
     function onKeyDown(e) {
-      if (e.target.tagName === 'INPUT' || e.target.tagName === 'SELECT' || e.target.tagName === 'TEXTAREA') {
-        return;
-      }
-      if (e.key === 'ArrowRight') {
-        e.preventDefault();
-        triggerAnimatedGrade('good');
-      } else if (e.key === 'ArrowLeft') {
-        e.preventDefault();
-        triggerAnimatedGrade('again');
-      } else if (e.key === 'ArrowDown') {
-        e.preventDefault();
-        triggerAnimatedGrade('hard');
-      } else if (e.key === ' ' || e.key === 'Enter') {
-        e.preventDefault();
-        toggleFlip();
-      }
+      const action = hotkeyAction(e.key, e.target);
+      if (!action) return;
+      e.preventDefault();
+      if (action === 'flip') toggleFlip();
+      else triggerAnimatedGrade(action);
     }
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
@@ -181,21 +155,14 @@ export default function Flashcards({ state, update, today, onBrowseChange }) {
     if (fresh.queue.length > 0) {
       setSession(fresh);
       setFlipped(false);
+      setUndo(null);
       return;
     }
     // 오늘 할당량을 다 채웠으면 선택한 범위에서 10장을 복습용으로 뽑는다.
     const extra = [...pool].sort(() => Math.random() - 0.5).slice(0, 10).map((w) => w.id);
-    setSession({
-      queue: extra,
-      index: 0,
-      dueCount: 0,
-      newCount: 0,
-      requeued: [],
-      saved: true,
-      graded: 0,
-      knownCount: 0,
-    });
+    setSession(emptySession(extra, 0, 0, true));
     setFlipped(false);
+    setUndo(null);
   }
 
   const filtered = useMemo(
@@ -308,6 +275,11 @@ export default function Flashcards({ state, update, today, onBrowseChange }) {
         <span className="swipe-count">
           {doneNow}/{total}
         </span>
+        {undo && (
+          <button type="button" className="chip-btn" onClick={undoLast} aria-label="방금 평가 되돌리기">
+            ↩ 되돌리기
+          </button>
+        )}
         <button type="button" className="chip-btn" onClick={() => setBrowsing(true)}>
           단어장
         </button>
@@ -426,7 +398,12 @@ export default function Flashcards({ state, update, today, onBrowseChange }) {
               ? `남은 복습 카드가 없어요. 신규 한도(${newPerDay}개)를 다 채웠다면 내일 다시 시작해요. (대기 복습 ${dueCountNow}장)`
               : `총 ${session.graded}장 완료 · 알았어요 ${session.knownCount}장 (+${session.knownCount * 15} XP)`}
           </p>
-          <button type="button" className="primary full" onClick={startExtraPractice}>
+          {onNext && (
+            <button type="button" className="primary full" onClick={onNext}>
+              오늘 할 일로 돌아가기
+            </button>
+          )}
+          <button type="button" className={onNext ? 'full' : 'primary full'} onClick={startExtraPractice}>
             10장 더 스와이프 연습하기
           </button>
         </div>

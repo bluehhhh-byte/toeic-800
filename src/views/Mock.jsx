@@ -4,18 +4,32 @@ import { buildMock, scoreByPart, approximateScore, MOCK_SPECS } from '../lib/sel
 import { recordMock } from '../lib/actions.js';
 import { formatRemaining, buildMockResult } from '../lib/mockRunner.js';
 import { PART_LABEL } from '../lib/content.js';
+import { saveRun, loadRun, clearRun } from '../lib/mockRun.js';
+import { buildSeen } from '../lib/select.js';
+import { effectiveTextMode } from '../lib/listen.js';
+import { speechSupported } from '../lib/speech.js';
+import { saveSettings } from '../lib/actions.js';
 import ItemPanel from '../components/ItemPanel.jsx';
 
 // 실제 시험 순서(Part 1→7)로 문제를 풀고 제한 시간 안에 제출하는 모의고사 모드.
-export default function Mock({ update, today }) {
-  const [mode, setMode] = useState('short');
-  const [phase, setPhase] = useState('setup'); // setup | run | done
-  const [test, setTest] = useState(null); // { items, startedAt, deadline }
-  const [index, setIndex] = useState(0);
-  const [answers, setAnswers] = useState({});
+export default function Mock({ state, update, today }) {
+  // 진행 중이던 응시가 저장돼 있으면 그대로 이어서 보여 준다(탭 이동·새로고침 후에도 유지).
+  const [saved] = useState(() => loadRun(ITEM_BY_ID));
+  const [mode, setMode] = useState(saved?.mode ?? 'short');
+  const [phase, setPhase] = useState(saved ? 'run' : 'setup'); // setup | run | done
+  const [test, setTest] = useState(saved ? { items: saved.items, startedAt: saved.startedAt, deadline: saved.deadline } : null); // { items, startedAt, deadline }
+  const [index, setIndex] = useState(saved?.index ?? 0);
+  const [answers, setAnswers] = useState(saved?.answers ?? {});
   const [now, setNow] = useState(() => Date.now());
   const [result, setResult] = useState(null);
   const [error, setError] = useState('');
+  const settings = state?.settings ?? {};
+  const textMode = effectiveTextMode(settings, speechSupported());
+
+  // 응시 중에는 답과 위치가 바뀔 때마다 저장한다.
+  useEffect(() => {
+    if (phase === 'run' && test) saveRun({ mode, items: test.items, startedAt: test.startedAt, deadline: test.deadline, answers, index });
+  }, [phase, test, mode, answers, index]);
 
   useEffect(() => {
     if (phase !== 'run') return undefined;
@@ -32,7 +46,7 @@ export default function Mock({ update, today }) {
 
   function start() {
     try {
-      const { items } = buildMock({ mode, items: ITEMS, groups: GROUPS, itemById: ITEM_BY_ID });
+      const { items } = buildMock({ mode, items: ITEMS, groups: GROUPS, itemById: ITEM_BY_ID, seen: buildSeen(state?.quizLog, state?.notebook) });
       const startedAt = Date.now();
       setTest({ items, startedAt, deadline: startedAt + MOCK_SPECS[mode].minutes * 60 * 1000 });
       setAnswers({});
@@ -46,11 +60,20 @@ export default function Mock({ update, today }) {
     }
   }
 
+  function cancelRun() {
+    clearRun();
+    setTest(null);
+    setAnswers({});
+    setIndex(0);
+    setPhase('setup');
+  }
+
   function submit() {
     if (!test) return;
     const byPart = scoreByPart(test.items, answers);
     const approx = approximateScore(byPart);
     const summary = buildMockResult({ mode, items: test.items, answers, startedAt: test.startedAt, now: Date.now(), byPart, approx });
+    clearRun();
     update((s) => recordMock(s, today, summary));
     setResult(summary);
     setPhase('done');
@@ -62,7 +85,7 @@ export default function Mock({ update, today }) {
         <h2>모의고사</h2>
         <p className="muted">
           실제 시험과 같은 파트 순서로 나옵니다. 문제마다 정답을 바로 보여 주지 않고, 제출한 뒤에 파트별 결과와 해설을 확인합니다.
-          응시 중에 탭을 바꾸면 응시가 취소됩니다.
+          응시 중에 다른 탭에 다녀오거나 새로고침해도 남은 시간이 그대로 흐르며 이어서 응시할 수 있습니다.
         </p>
         <div className="card form">
           <label>
@@ -101,9 +124,14 @@ export default function Mock({ update, today }) {
           <span className="muted">
             답한 문항 {answered} / {test.items.length}
           </span>
-          <button className="danger" onClick={() => window.confirm('제출하면 결과를 보게 됩니다. 제출할까요?') && submit()}>
-            제출하기
-          </button>
+          <span className="row" style={{ gap: 6 }}>
+            <button type="button" className="link danger" onClick={() => window.confirm('응시를 취소하면 이 시험 기록이 사라집니다. 취소할까요?') && cancelRun()}>
+              응시 취소
+            </button>
+            <button className="danger" onClick={() => window.confirm('제출하면 결과를 보게 됩니다. 제출할까요?') && submit()}>
+              제출하기
+            </button>
+          </span>
         </div>
 
         <ItemPanel
@@ -114,7 +142,9 @@ export default function Mock({ update, today }) {
           chosen={answers[item.id] ?? null}
           reveal={false}
           onChoose={(i) => setAnswers((a) => ({ ...a, [item.id]: i }))}
-          ttsRate={1}
+          ttsRate={settings.ttsRate ?? 1}
+          textMode={textMode}
+          onToggleText={() => update((s) => saveSettings(s, { listenText: !settings.listenText }))}
         />
 
         <div className="row between wrap">

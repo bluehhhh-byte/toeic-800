@@ -1,13 +1,13 @@
-import { useEffect, useState } from 'react';
-import { recordAnswer, setTaskDone } from '../lib/actions.js';
+import { useEffect, useRef, useState } from 'react';
+import { recordAnswer, saveSettings } from '../lib/actions.js';
 import { haptic } from '../lib/haptics.js';
 import { PART_LABEL } from '../lib/content.js';
-import { speakAll, speechSupported } from '../lib/speech.js';
+import { CHOICE_LETTERS, effectiveTextMode } from '../lib/listen.js';
+import { speechSupported } from '../lib/speech.js';
 import Icon from './Icon.jsx';
+import ItemBody from './ItemBody.jsx';
 
 const CHEERS = ['완벽해요!', '정답이에요!', '멋져요!', '감이 아주 좋아요!'];
-const LETTERS = ['A', 'B', 'C', 'D'];
-const DIFF_LABEL = { 1: '쉬움', 2: '보통', 3: '어려움' };
 
 function renderPrompt(text) {
   const parts = text.split('______');
@@ -22,20 +22,20 @@ function renderPrompt(text) {
 
 // 문항을 차례로 풀게 하는 공통 컴포넌트(연습·듣기·오답노트 재풀이).
 // items는 이미 정렬된 문항 배열이다. 지문형 문항은 같은 지문이 이어질 때 지문을 한 번만 보여 준다.
-export default function QuizRunner({ items, today, update, taskId, ttsRate = 1, onExit }) {
+// 오늘 할 일 완료는 푼 문제 수로 계산하므로(lib/plan.js) 여기서 따로 체크하지 않는다.
+export default function QuizRunner({ items, today, update, settings = {}, onExit, onNext }) {
   const [index, setIndex] = useState(0);
   const [picked, setPicked] = useState(null);
   const [score, setScore] = useState(0);
-  const [saved, setSaved] = useState(false);
 
+  const feedbackRef = useRef(null);
   const finished = index >= items.length;
+  const textMode = effectiveTextMode(settings, speechSupported());
 
+  // 답을 고르면 해설과 '다음 문제' 버튼이 하단 메뉴에 가리지 않도록 화면 안으로 가져온다.
   useEffect(() => {
-    if (!finished || saved || !taskId) return;
-    haptic('celebrate');
-    update((s) => setTaskDone(s, today, taskId, true));
-    setSaved(true);
-  }, [finished, saved, taskId, today, update]);
+    if (picked !== null) feedbackRef.current?.scrollIntoView?.({ block: 'nearest', behavior: 'smooth' });
+  }, [picked]);
 
   if (items.length === 0) {
     return (
@@ -61,7 +61,12 @@ export default function QuizRunner({ items, today, update, taskId, ttsRate = 1, 
             ? '대단해요! 800점 실력에 아주 가까워졌어요.'
             : '틀린 문제는 오답노트에 저장됐어요. 다시 보면 금방 익숙해져요!'}
         </p>
-        <button type="button" className="primary full" onClick={onExit}>
+        {onNext && (
+          <button type="button" className="primary full" onClick={onNext}>
+            오늘 할 일로 돌아가기
+          </button>
+        )}
+        <button type="button" className={onNext ? 'full' : 'primary full'} onClick={onExit}>
           확인
         </button>
       </div>
@@ -73,7 +78,6 @@ export default function QuizRunner({ items, today, update, taskId, ttsRate = 1, 
   const correct = picked === item.a;
   const showContext = item.groupId ? index === 0 || items[index - 1].groupId !== item.groupId : true;
   const progressPct = Math.round(((index + (answered ? 1 : 0)) / items.length) * 100);
-  const stem = item.q || (item.n ? `지문의 [${item.n}]번 빈칸에 들어갈 가장 알맞은 것을 고르세요.` : '');
 
   function choose(i) {
     if (answered) return;
@@ -109,59 +113,25 @@ export default function QuizRunner({ items, today, update, taskId, ttsRate = 1, 
         <div className="bar-fill" style={{ width: `${progressPct}%` }} />
       </div>
 
-      {showContext && item.context && (
-        <details className="context" open>
-          <summary>{item.part === '1' ? '사진 설명' : '지문 보기'}</summary>
-          <pre className="passage">{item.context}</pre>
-        </details>
-      )}
-
-      {item.listen && (
-        <div className="row wrap" style={{ marginTop: 8 }}>
-          <button
-            type="button"
-            className="tts-btn"
-            onClick={() => {
-              haptic('tap');
-              speakAll(item.listen, ttsRate);
-            }}
-            disabled={!speechSupported()}
-          >
-            <Icon name="speaker" size={16} />
-            음성 재생
-          </button>
-          {!speechSupported() && <span className="error">이 브라우저는 음성 재생을 지원하지 않습니다.</span>}
-        </div>
-      )}
-
-      {item.hideChoices ? (
-        <p className="question muted">
-          {item.part === '1' ? '네 가지 설명 중 사진과 가장 맞는 것을 고르세요.' : '질문을 듣고 가장 알맞은 응답을 고르세요.'}
-        </p>
-      ) : (
-        stem && <p className="question">{renderPrompt(stem)}</p>
-      )}
-
-      <div className="choices">
-        {item.c.map((choice, i) => {
-          let cls = 'choice';
-          if (answered && i === item.a) cls += ' right';
-          if (answered && i === picked && i !== item.a) cls += ' wrong';
-          return (
-            <button key={i} type="button" className={cls} onClick={() => choose(i)} disabled={answered}>
-              <span className="num">{item.hideChoices ? LETTERS[i] : i + 1}</span>
-              {!item.hideChoices && <span>{choice}</span>}
-            </button>
-          );
-        })}
-      </div>
+      <ItemBody
+        key={item.id}
+        item={item}
+        showContext={showContext}
+        textMode={textMode}
+        onToggleText={() => update((s) => saveSettings(s, { listenText: !settings.listenText }))}
+        ttsRate={settings.ttsRate ?? 1}
+        revealed={answered}
+        chosen={picked}
+        onChoose={choose}
+        renderStem={renderPrompt}
+      />
 
       {answered && (
-        <div className={correct ? 'feedback ok' : 'feedback ng'} role="status">
+        <div className={correct ? 'feedback ok' : 'feedback ng'} role="status" ref={feedbackRef}>
           <div className="feedback-head">
             <span className="feedback-title">
               <Icon name={correct ? 'check' : 'quiz'} size={20} />
-              {correct ? CHEERS[index % CHEERS.length] : `정답: ${LETTERS[item.a]}. ${item.c[item.a]}`}
+              {correct ? CHEERS[index % CHEERS.length] : `정답: ${CHOICE_LETTERS[item.a]}. ${item.c[item.a]}`}
             </span>
             <span className="xp-chip">{correct ? '+15 XP' : '+5 XP'}</span>
           </div>

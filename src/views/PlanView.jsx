@@ -3,6 +3,7 @@ import { saveSettings, setTaskDone } from '../lib/actions.js';
 import { diffDays } from '../lib/dates.js';
 import { currentPlan } from '../lib/planState.js';
 import { PHASES, completionOf } from '../lib/plan.js';
+import TaskRow from '../components/TaskRow.jsx';
 import { haptic } from '../lib/haptics.js';
 import { WORDS } from '../data/index.js';
 
@@ -102,7 +103,7 @@ export default function PlanView({ state, update, today }) {
       {plan?.ok && (
         <>
           <div className="card">
-            <h3>3단계 800점 로드맵</h3>
+            <h3>4단계 800점 로드맵</h3>
             <ol className="phase-list">
               {PHASES.map((p, idx) => (
                 <li key={p.key} className="phase-step">
@@ -130,7 +131,7 @@ export default function PlanView({ state, update, today }) {
               <p className="muted" style={{ margin: '6px 0 0' }}>{week.goal}</p>
               <div className="days">
                 {week.days.map((day) => {
-                  const r = completionOf(day, state.done);
+                  const r = completionOf(day, state.done, state);
                   const isToday = day.date === today;
                   const pct = r.total ? Math.round((r.count / r.total) * 100) : 0;
                   return (
@@ -147,21 +148,9 @@ export default function PlanView({ state, update, today }) {
                         <div className="bar-fill" style={{ width: `${pct}%` }} />
                       </div>
                       <ul className="checklist">
-                        {day.tasks.map((t) => {
-                          const checked = (state.done[day.date] ?? []).includes(t.id);
-                          return (
-                            <li key={t.id}>
-                              <label>
-                                <input
-                                  type="checkbox"
-                                  checked={checked}
-                                  onChange={(e) => toggle(day.date, t.id, e.target.checked)}
-                                />
-                                <span className={checked ? 'done' : ''}>{t.label}</span>
-                              </label>
-                            </li>
-                          );
-                        })}
+                        {day.tasks.map((t) => (
+                          <TaskRow key={t.id} task={t} state={state} date={day.date} onToggle={(id, on) => toggle(day.date, id, on)} />
+                        ))}
                       </ul>
                     </div>
                   );

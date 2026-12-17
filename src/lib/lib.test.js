@@ -21,8 +21,13 @@ test('SRS: 알았어요를 연속으로 누르면 간격이 늘고, 몰랐어요
   card = review(card, 'good', '2026-12-17');
   assert.equal(card.interval, 3);
   assert.equal(card.reps, 2);
+  // 이틀 연속 맞힌 것만으로는 '외운 단어'가 아니다(간격이 2주 이상이 되어야 한다)
+  assert.equal(isLearned(card), false);
+  card = review(card, 'good', '2026-12-20');
+  card = review(card, 'good', '2026-12-28');
+  assert.ok(card.interval >= 14);
   assert.equal(isLearned(card), true);
-  card = review(card, 'again', '2026-12-20');
+  card = review(card, 'again', '2027-01-20');
   assert.equal(card.reps, 0);
   assert.equal(card.interval, 1);
   assert.equal(isLearned(card), false);

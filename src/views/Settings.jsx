@@ -1,5 +1,7 @@
 import { useRef, useState } from 'react';
-import { exportState, importState, defaultState } from '../lib/storage.js';
+import { importState, defaultState } from '../lib/storage.js';
+import { downloadBackup, canShareBackup, shareBackup } from '../lib/download.js';
+import { backupStatusText } from '../lib/backup.js';
 import { haptic } from '../lib/haptics.js';
 import { WORDS, ITEMS } from '../data/index.js';
 import { saveSettings } from '../lib/actions.js';
@@ -10,16 +12,14 @@ export default function Settings({ state, update, today, goTo }) {
 
   function download() {
     haptic('good');
-    const blob = new Blob([exportState(state)], { type: 'application/json' });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement('a');
-    a.href = url;
-    a.download = `toeic-800-backup-${today}.json`;
-    document.body.appendChild(a);
-    a.click();
-    a.remove();
-    URL.revokeObjectURL(url);
+    downloadBackup(state, today, update);
     setStatus({ type: 'ok', text: '백업 파일을 내려받았습니다.' });
+  }
+
+  async function share() {
+    haptic('good');
+    const ok = await shareBackup(state, today, update);
+    setStatus(ok ? { type: 'ok', text: '백업 파일을 공유했습니다.' } : { type: 'error', text: '공유하지 못했습니다. 내려받기를 써 주세요.' });
   }
 
   async function onFile(e) {
@@ -116,9 +116,17 @@ export default function Settings({ state, update, today, goTo }) {
 
       <div className="card form">
         <h3 style={{ margin: 0 }}>백업 내보내기 · 가져오기</h3>
+        <p className="muted" style={{ margin: 0 }} data-testid="backup-status">
+          {backupStatusText(state.settings, today)}
+        </p>
         <button type="button" className="primary full" onClick={download}>
           백업 파일 내려받기 (JSON)
         </button>
+        {canShareBackup(state, today) && (
+          <button type="button" className="secondary full" onClick={share}>
+            공유로 저장하기 (메일·클라우드·파일 앱)
+          </button>
+        )}
         <button type="button" className="secondary full" onClick={() => fileRef.current?.click()}>
           백업 파일 가져오기
         </button>

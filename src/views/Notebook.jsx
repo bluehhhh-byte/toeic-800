@@ -4,9 +4,9 @@ import { removeNotebookItem } from '../lib/actions.js';
 import { PART_LABEL } from '../lib/content.js';
 import QuizRunner from '../components/QuizRunner.jsx';
 
-const LETTERS = ['A', 'B', 'C', 'D'];
+import { CHOICE_LETTERS as LETTERS } from '../lib/listen.js';
 
-export default function Notebook({ state, update, today }) {
+export default function Notebook({ state, update, today, onNext }) {
   const [session, setSession] = useState(null);
   const [openId, setOpenId] = useState(null);
 
@@ -29,8 +29,8 @@ export default function Notebook({ state, update, today }) {
           items={session.items}
           today={today}
           update={update}
-          taskId={null}
-          ttsRate={state.settings.ttsRate}
+          settings={state.settings}
+          onNext={onNext}
           onExit={() => setSession(null)}
         />
       </section>

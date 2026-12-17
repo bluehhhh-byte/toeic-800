@@ -33,19 +33,35 @@ export function recordCardGrade(state, wordId, grade, today) {
   };
 }
 
+// 방금 한 카드 평가를 되돌린다. prevCard가 null이면 이번이 첫 평가였으므로 카드를 지우고 오늘의 신규 수도 돌려놓는다.
+export function undoCardGrade(state, wordId, prevCard, today) {
+  const cards = { ...state.cards };
+  let introduced = state.introduced;
+  if (prevCard) {
+    cards[wordId] = prevCard;
+  } else {
+    delete cards[wordId];
+    introduced = { ...introduced, [today]: Math.max(0, (introduced[today] ?? 0) - 1) };
+  }
+  return { ...state, cards, introduced };
+}
+
 // 문제 풀이 기록. meta: { part, type, difficulty }. 틀리면 오답노트에 넣고,
 // 맞으면 기존 오답이 있을 때만 '해결됨' 표시한다.
 export function recordAnswer(state, qid, correct, today, meta = {}) {
   const quizLog = [...state.quizLog, { date: today, qid, correct, ...meta }];
+  const prev = state.notebook[qid];
   let notebook = state.notebook;
+  // 이미 오답노트에 있던 문제를 다시 푼 날은 retryDate로 남겨 '오답노트 다시 풀기' 과제를 자동 완료한다.
+  const retry = prev ? { retryDate: today } : {};
   if (!correct) {
-    const prev = notebook[qid] ?? { count: 0, solved: false };
+    const base = prev ?? { count: 0, solved: false };
     notebook = {
       ...notebook,
-      [qid]: { count: prev.count + 1, lastDate: today, solved: false, part: meta.part, type: meta.type },
+      [qid]: { ...base, count: base.count + 1, lastDate: today, solved: false, part: meta.part, type: meta.type, ...retry },
     };
-  } else if (notebook[qid]) {
-    notebook = { ...notebook, [qid]: { ...notebook[qid], lastDate: today, solved: true } };
+  } else if (prev) {
+    notebook = { ...notebook, [qid]: { ...prev, lastDate: today, solved: true, ...retry } };
   }
   return {
     ...state,

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'toeic-800-v3';
+const CACHE_NAME = 'toeic-800-v4';
 const CORE_ASSETS = [
   './',
   './index.html',

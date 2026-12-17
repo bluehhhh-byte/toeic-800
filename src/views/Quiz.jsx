@@ -1,6 +1,7 @@
 import { useMemo, useRef, useState } from 'react';
 import { ITEMS } from '../data/index.js';
-import { accuracy, recordAnswer, setTaskDone } from '../lib/actions.js';
+import { accuracy, recordAnswer } from '../lib/actions.js';
+import { buildSeen, orderByNovelty } from '../lib/select.js';
 import { haptic } from '../lib/haptics.js';
 import Icon from '../components/Icon.jsx';
 import QuizRunner from '../components/QuizRunner.jsx';
@@ -21,15 +22,6 @@ const SUB_TABS = [
   { key: 'mock', label: '모의고사' },
   { key: 'notebook', label: '오답노트' },
 ];
-
-function shuffle(list) {
-  const copy = [...list];
-  for (let i = copy.length - 1; i > 0; i -= 1) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [copy[i], copy[j]] = [copy[j], copy[i]];
-  }
-  return copy;
-}
 
 function buildSwipeQuizItems(questions) {
   return questions.map((q) => {
@@ -70,9 +62,7 @@ function SwipeQuizRunner({ items, today, update, onExit }) {
     }
     const q = current.question;
     update((s) => {
-      let next = recordAnswer(s, q.id, isRight, today, { part: q.part, type: q.type, difficulty: q.difficulty });
-      if (index + 1 >= items.length) next = setTaskDone(next, today, 'grammar', true);
-      return next;
+      return recordAnswer(s, q.id, isRight, today, { part: q.part, type: q.type, difficulty: q.difficulty });
     });
     setLastResult({
       ok: isRight,
@@ -172,7 +162,7 @@ function SwipeQuizRunner({ items, today, update, onExit }) {
   );
 }
 
-export default function Quiz({ state, update, today, subTab = 'quiz', onSubTabChange }) {
+export default function Quiz({ state, update, today, subTab = 'quiz', onSubTabChange, onNext }) {
   const [type, setType] = useState('all');
   const [count, setCount] = useState(10);
   const [mode, setMode] = useState('choice');
@@ -187,7 +177,7 @@ export default function Quiz({ state, update, today, subTab = 'quiz', onSubTabCh
 
   function start() {
     haptic('tap');
-    const picked = shuffle(pool).slice(0, Math.min(count, pool.length));
+    const picked = orderByNovelty(pool, (q) => [q.id], buildSeen(state.quizLog, state.notebook)).slice(0, Math.min(count, pool.length));
     setSession({
       key: Date.now(),
       mode,
@@ -213,20 +203,20 @@ export default function Quiz({ state, update, today, subTab = 'quiz', onSubTabCh
         ))}
       </div>
 
-      {subTab === 'notebook' && <Notebook state={state} update={update} today={today} />}
-      {subTab === 'listen' && <Listening state={state} update={update} today={today} />}
+      {subTab === 'notebook' && <Notebook state={state} update={update} today={today} onNext={onNext} />}
+      {subTab === 'listen' && <Listening state={state} update={update} today={today} onNext={onNext} />}
       {subTab === 'reading' && (
         <Practice
           parts={['6', '7']}
           state={state}
           update={update}
           today={today}
-          taskId="grammar"
+          onNext={onNext}
           title="장문 빈칸 · 독해 (Part 6·7)"
           intro="지문을 읽고 빈칸이나 질문에 맞는 답을 고르세요. 지문형 문제는 세트 단위로 나옵니다."
         />
       )}
-      {subTab === 'mock' && <Mock update={update} today={today} />}
+      {subTab === 'mock' && <Mock state={state} update={update} today={today} />}
 
       {subTab === 'quiz' && (
         <>
@@ -306,7 +296,8 @@ export default function Quiz({ state, update, today, subTab = 'quiz', onSubTabCh
               items={session.questions}
               today={today}
               update={update}
-              taskId="grammar"
+              settings={state.settings}
+              onNext={onNext}
               onExit={() => setSession(null)}
             />
           )}

@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 import { ITEMS, GROUPS, ITEM_BY_ID } from '../data/index.js';
 import { PART_LABEL } from '../lib/content.js';
-import { pickPractice, GROUP_PARTS } from '../lib/select.js';
+import { pickPractice, buildSeen, GROUP_PARTS } from '../lib/select.js';
 import QuizRunner from './QuizRunner.jsx';
 
 const DIFFS = [
@@ -12,7 +12,7 @@ const DIFFS = [
 ];
 
 // 파트를 골라 연습한다. parts 예: ['5','6','7'] 또는 ['1','2','3','4'].
-export default function Practice({ parts, state, update, today, taskId, title, intro }) {
+export default function Practice({ parts, state, update, today, title, intro, onNext }) {
   const [part, setPart] = useState(parts[0]);
   const [type, setTypeFilter] = useState('all');
   const [difficulty, setDifficulty] = useState('all');
@@ -29,7 +29,7 @@ export default function Practice({ parts, state, update, today, taskId, title, i
   const effectiveCount = count ?? countOptions[1];
 
   function start() {
-    const items = pickPractice({ items: ITEMS, groups: GROUPS, itemById: ITEM_BY_ID, part, type, difficulty, setType, count: effectiveCount });
+    const items = pickPractice({ items: ITEMS, groups: GROUPS, itemById: ITEM_BY_ID, part, type, difficulty, setType, count: effectiveCount, seen: buildSeen(state.quizLog, state.notebook) });
     setSession({ key: Date.now(), items });
   }
 
@@ -101,7 +101,7 @@ export default function Practice({ parts, state, update, today, taskId, title, i
             </select>
           </label>
           <p className="muted">
-            조건에 맞는 {isGroup ? '세트' : '문제'} {available}개가 있습니다. 지문형 파트는 세트 단위로 나옵니다.
+            조건에 맞는 {isGroup ? '세트' : '문제'} {available}개가 있습니다. 안 푼 문제부터 나오고, 지문형 파트는 세트 단위로 나옵니다.
           </p>
           <div>
             <button className="primary" onClick={start} disabled={available === 0}>
@@ -117,8 +117,8 @@ export default function Practice({ parts, state, update, today, taskId, title, i
           items={session.items}
           today={today}
           update={update}
-          taskId={taskId}
-          ttsRate={state.settings.ttsRate}
+          settings={state.settings}
+          onNext={onNext}
           onExit={() => setSession(null)}
         />
       )}

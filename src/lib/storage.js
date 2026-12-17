@@ -13,6 +13,10 @@ export function defaultState() {
       startDate: '',
       ttsRate: 1,
       newPerDay: 20, // 하루 신규 단어 한도
+      lastBackupAt: '', // 마지막 백업 날짜(YYYY-MM-DD)
+      listenText: false, // 듣기를 글자로 보기(소리 없이 풀기)
+      onboarded: false, // 첫 실행 안내를 마쳤는지
+      targetScore: 800,
     },
     cards: {}, // wordId -> { ease, interval, reps, due }
     introduced: {}, // 'YYYY-MM-DD' -> 그날 처음 외우기 시작한 단어 수
@@ -65,8 +69,14 @@ export function loadState(storage = globalThis.localStorage) {
   }
 }
 
+// 저장에 성공하면 true. 용량 초과나 사생활 보호 모드에서는 예외 대신 false를 돌려줘 앱이 죽지 않게 한다.
 export function saveState(state, storage = globalThis.localStorage) {
-  storage?.setItem(STORAGE_KEY, JSON.stringify(state));
+  try {
+    storage?.setItem(STORAGE_KEY, JSON.stringify(state));
+    return true;
+  } catch {
+    return false;
+  }
 }
 
 export function exportState(state) {

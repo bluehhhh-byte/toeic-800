@@ -10,15 +10,19 @@ export function newCard() {
 }
 
 // 카드를 한 번 평가한 결과를 새 카드 상태로 돌려준다(원본은 바꾸지 않는다).
+// again: 처음부터 다시(내일 복습). hard: 통과로 치지 않는다 — 횟수(reps)는 그대로 두고 간격만 조금 늘린다.
+// good: 횟수와 간격을 늘린다.
 export function review(card, grade, today) {
   const q = QUALITY[grade];
   if (q === undefined) throw new Error(`알 수 없는 등급: ${grade}`);
   const base = card ?? newCard();
   let { ease, interval, reps } = base;
 
-  if (q < 3) {
+  if (grade === 'again') {
     reps = 0;
     interval = 1;
+  } else if (grade === 'hard') {
+    interval = reps === 0 ? 1 : Math.max(1, Math.round(interval * 1.2));
   } else {
     reps += 1;
     if (reps === 1) interval = 1;
@@ -38,7 +42,8 @@ export function dueCardIds(cards, today) {
     .map(([id]) => id);
 }
 
-// "외운 단어": 연속으로 두 번 이상 맞춘 카드.
+// "외운 단어": 간격이 2주 이상으로 늘어난 카드(연속 3번 이상 맞힌 뒤). 이틀 연속 맞힌 정도로는 세지 않는다.
+export const LEARNED_INTERVAL_DAYS = 14;
 export function isLearned(card) {
-  return Boolean(card && card.reps >= 2);
+  return Boolean(card && card.reps >= 3 && card.interval >= LEARNED_INTERVAL_DAYS);
 }

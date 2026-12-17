@@ -42,26 +42,60 @@ export function shuffle(list, rand = Math.random) {
   return copy;
 }
 
+// 문항별 풀이 이력: { [qid]: { last: 마지막 푼 날짜, wrong: 틀린 적 있고 아직 못 푼지 } }.
+// quizLog는 날짜순으로 쌓이므로 마지막 기록이 현재 상태다.
+export function buildSeen(quizLog = [], notebook = {}) {
+  const seen = {};
+  for (const r of quizLog) {
+    const row = (seen[r.qid] ??= { last: r.date, wrong: false });
+    if (r.date > row.last) row.last = r.date;
+  }
+  for (const [qid, info] of Object.entries(notebook)) {
+    if (!info.solved) (seen[qid] ??= { last: info.lastDate ?? '', wrong: true }).wrong = true;
+  }
+  return seen;
+}
+
+// 안 푼 문제 → 틀리고 못 푼 문제 → 오래전에 푼 문제 순으로 정렬한다. 같은 순위 안에서는 섞는다.
+// ids: 이 후보를 이루는 문항 id들(세트면 여러 개). 세트는 가장 앞선 순위의 문항을 따라간다.
+export function orderByNovelty(list, idsOf, seen, rand = Math.random) {
+  const rank = (entry) => {
+    let best = [3, ''];
+    for (const id of idsOf(entry)) {
+      const s = seen?.[id];
+      const r = !s ? [0, ''] : s.wrong ? [1, s.last ?? ''] : [2, s.last ?? ''];
+      if (r[0] < best[0] || (r[0] === best[0] && r[1] < best[1])) best = r;
+    }
+    return best;
+  };
+  return shuffle(list, rand)
+    .map((entry) => ({ entry, r: rank(entry) }))
+    .sort((a, b) => a.r[0] - b.r[0] || (a.r[1] < b.r[1] ? -1 : a.r[1] > b.r[1] ? 1 : 0))
+    .map((x) => x.entry);
+}
+
 const matchesPool = (i, { part, type, difficulty }) =>
   i.part === part &&
   (!type || type === 'all' || i.type === type) &&
   (!difficulty || difficulty === 'all' || i.difficulty === Number(difficulty));
 
 // 연습용 선택. 지문형 파트(3,4,6,7)는 세트 단위로, 나머지는 문항 단위로 고른다.
-export function pickPractice({ items, groups, itemById, part, type = 'all', difficulty = 'all', setType = 'all', count, rand = Math.random }) {
+// seen(buildSeen 결과)이 있으면 안 푼 문제부터 고른다.
+export function pickPractice({ items, groups, itemById, part, type = 'all', difficulty = 'all', setType = 'all', count, rand = Math.random, seen = null }) {
   if (!GROUP_PARTS.includes(part)) {
-    return shuffle(items.filter((i) => matchesPool(i, { part, type, difficulty })), rand).slice(0, count);
+    const pool = items.filter((i) => matchesPool(i, { part, type, difficulty }));
+    return orderByNovelty(pool, (i) => [i.id], seen, rand).slice(0, count);
   }
   const pool = groups.filter((g) => g.part === part && (setType === 'all' || g.setType === setType));
-  return shuffle(pool, rand)
+  return orderByNovelty(pool, (g) => g.itemIds, seen, rand)
     .slice(0, count)
     .flatMap((g) => g.itemIds.map((id) => itemById[id]));
 }
 
 // 주어진 문항 수에 정확히 맞도록 세트를 고른다(Part 7 단일 지문 29문항 등).
 // 세트 수가 적으므로 백트래킹으로 합이 target이 되는 조합을 찾는다.
-function pickExactSets(groups, target, rand) {
-  const order = shuffle(groups, rand);
+function pickExactSets(groups, target, rand, seen = null) {
+  const order = orderByNovelty(groups, (g) => g.itemIds, seen, rand);
   const chosen = [];
   const dfs = (i, remaining) => {
     if (remaining === 0) return true;
@@ -79,7 +113,7 @@ function pickExactSets(groups, target, rand) {
 }
 
 // 모의고사 구성. 실제 시험 순서(1→7)를 따르고, 7은 단일 지문 다음에 복수 지문을 둔다.
-export function buildMock({ mode, items, groups, itemById, rand = Math.random }) {
+export function buildMock({ mode, items, groups, itemById, rand = Math.random, seen = null }) {
   const spec = MOCK_SPECS[mode];
   if (!spec) throw new Error(`알 수 없는 모의고사 형식: ${mode}`);
   const ordered = [];
@@ -87,12 +121,12 @@ export function buildMock({ mode, items, groups, itemById, rand = Math.random })
     const part = key[0];
     const setType = key === '7s' ? 'single' : key === '7m' ? 'multi' : 'all';
     if (need.items !== undefined && GROUP_PARTS.includes(part)) {
-      const sets = pickExactSets(groups.filter((g) => g.part === part && (setType === 'all' || g.setType === setType)), need.items, rand);
+      const sets = pickExactSets(groups.filter((g) => g.part === part && (setType === 'all' || g.setType === setType)), need.items, rand, seen);
       ordered.push(...sets.flatMap((g) => g.itemIds.map((id) => itemById[id])));
     } else if (need.items !== undefined) {
-      ordered.push(...pickPractice({ items, groups, itemById, part, count: need.items, rand }));
+      ordered.push(...pickPractice({ items, groups, itemById, part, count: need.items, rand, seen }));
     } else {
-      ordered.push(...pickPractice({ items, groups, itemById, part, setType, count: need.sets, rand }));
+      ordered.push(...pickPractice({ items, groups, itemById, part, setType, count: need.sets, rand, seen }));
     }
   }
   return { spec, items: ordered };

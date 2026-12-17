@@ -9,6 +9,8 @@ import PlanView from './views/PlanView.jsx';
 import Flashcards from './views/Flashcards.jsx';
 import Quiz from './views/Quiz.jsx';
 import Settings from './views/Settings.jsx';
+import Onboarding from './components/Onboarding.jsx';
+import { downloadBackup } from './lib/download.js';
 
 const THEME_KEY = 'toeic800-theme';
 
@@ -46,9 +48,16 @@ export default function App() {
     return () => clearInterval(timer);
   }, []);
 
+  // 저장에 실패하면(용량 초과·사생활 보호 모드) 조용히 잃지 않도록 알리고 백업을 권한다.
+  const [saveFailed, setSaveFailed] = useState(false);
   useEffect(() => {
-    saveState(state);
+    setSaveFailed(!saveState(state));
   }, [state]);
+
+  // 브라우저가 저장소를 임의로 지우지 않도록 영속 저장을 요청한다(허용 여부는 브라우저가 정한다).
+  useEffect(() => {
+    navigator.storage?.persist?.().catch(() => {});
+  }, []);
 
   useEffect(() => {
     document.documentElement.dataset.theme = theme;
@@ -76,6 +85,17 @@ export default function App() {
     }
     setTab(target);
   }, []);
+
+  // 처음 쓰는 사람에게만 첫 실행 안내를 보여 준다(이미 학습한 기록이 있으면 건너뛴다).
+  // 안내 도중 설정이 바뀌어도 닫히지 않도록 처음 불러온 상태로만 판단하고, 끝낼 때 닫는다.
+  const [showOnboarding, setShowOnboarding] = useState(
+    () =>
+      !state.settings.onboarded &&
+      state.activeDays.length === 0 &&
+      Object.keys(state.cards).length === 0 &&
+      state.quizLog.length === 0 &&
+      !state.settings.examDate,
+  );
 
   const streak = currentStreak(state.activeDays, today);
   const xp = computeXp(state, today);
@@ -120,6 +140,17 @@ export default function App() {
         </div>
       </header>
 
+      {saveFailed && (
+        <div className="banner error" role="alert">
+          <span>이 기기에 기록을 저장하지 못했어요. 지금 백업 파일을 받아 두세요.</span>
+          <button type="button" className="chip-btn" onClick={() => downloadBackup(state, today, update)}>
+            백업 받기
+          </button>
+        </div>
+      )}
+
+      {showOnboarding && <Onboarding state={state} update={update} today={today} onDone={() => setShowOnboarding(false)} />}
+
       <main className={isNoScroll ? 'content no-scroll' : 'content'}>
         <div key={`${tab}-${quizSub}`} className="screen-anim">
           {tab === 'words' && (
@@ -128,6 +159,7 @@ export default function App() {
               update={update}
               today={today}
               onBrowseChange={setSwipeScrollMode}
+              onNext={() => goTo('dash')}
             />
           )}
           {tab === 'plan' && <PlanView state={state} update={update} today={today} />}
@@ -137,6 +169,7 @@ export default function App() {
               update={update}
               today={today}
               subTab={quizSub}
+              onNext={() => goTo('dash')}
               onSubTabChange={(sub) => {
                 haptic('tap');
                 setQuizSub(sub);

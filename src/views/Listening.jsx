@@ -1,14 +1,14 @@
 import Practice from '../components/Practice.jsx';
 import { speechSupported } from '../lib/speech.js';
 
-export default function Listening({ state, update, today }) {
+export default function Listening({ state, update, today, onNext }) {
   return (
     <Practice
       parts={['1', '2', '3', '4']}
       state={state}
       update={update}
       today={today}
-      taskId="listening"
+      onNext={onNext}
       title="듣기 연습 (Part 1~4)"
       intro={
         speechSupported()

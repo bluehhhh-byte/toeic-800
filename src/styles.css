@@ -1228,6 +1228,11 @@ details.week[open] summary::after {
   margin-right: 4px;
 }
 
+.choice.picked {
+  border-color: var(--color-brand);
+  background: var(--color-surface-subtle);
+}
+
 .choice.right {
   background: var(--color-ok-soft);
   border-color: var(--color-brand);
@@ -1505,7 +1510,7 @@ table.words th {
 }
 
 /* 지문·대본 */
-.context { background: #f7f9fc; border: 1px solid var(--border); border-radius: 10px; padding: 8px 12px; }
+.context { background: var(--color-surface-subtle); color: var(--color-text); border: 1px solid var(--border); border-radius: 10px; padding: 8px 12px; }
 .context summary { cursor: pointer; font-weight: 600; }
 .passage { white-space: pre-wrap; font-family: inherit; font-size: 0.95rem; line-height: 1.6; margin: 8px 0 0; }
 /* 지문은 화면의 일부만 차지하고 안에서 스크롤한다. 그래야 휴대폰에서도 질문과 보기가 첫 화면에 보인다. */
@@ -1530,3 +1535,17 @@ table.words th {
 /* 단어 필터 */
 .filter-row { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; margin-bottom: 8px; }
 .filter-row select { flex: 1 1 120px; min-width: 0; padding: 6px 8px; font-size: 0.85rem; }
+
+/* 첫 실행 안내 */
+.onboarding { position: fixed; inset: 0; z-index: 50; overflow-y: auto; background: var(--color-bg, var(--color-surface-subtle)); padding: 16px; display: flex; align-items: flex-start; justify-content: center; }
+.onboarding-card { width: 100%; max-width: 480px; display: flex; flex-direction: column; gap: 12px; margin: 8px 0 24px; }
+.onboarding-tips { margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 8px; }
+.chip-btn.selected { background: var(--color-brand); color: var(--color-on-brand); border-color: var(--color-brand-ledge); }
+
+/* 상단 알림 띠 */
+.banner { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 14px; font-size: 0.85rem; font-weight: 700; background: var(--color-warn-soft, #fff4d6); color: var(--color-text); border-bottom: 2px solid var(--color-border); }
+.banner.error { background: var(--color-ng-soft, #ffe1e1); }
+
+/* 오늘 할 일 한 줄 */
+.task-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.task-row label { flex: 1; }

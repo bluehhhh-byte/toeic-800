@@ -2,7 +2,9 @@ import { addDays, diffDays, currentStreak } from '../lib/dates.js';
 import { accuracy, breakdown, setTaskDone } from '../lib/actions.js';
 import { dueCardIds, isLearned } from '../lib/srs.js';
 import { currentPlan, allPlanDays } from '../lib/planState.js';
-import { completionOf } from '../lib/plan.js';
+import { completionOf, nextTask, taskLabel, TASK_DEST } from '../lib/plan.js';
+import { needsBackup, backupStatusText } from '../lib/backup.js';
+import TaskRow from '../components/TaskRow.jsx';
 import { computeXp, levelForXp } from '../lib/gamification.js';
 import { haptic } from '../lib/haptics.js';
 import { WORDS, ITEMS } from '../data/index.js';
@@ -19,7 +21,8 @@ export default function Dashboard({ state, update, today, goTo }) {
   const dueCount = dueCardIds(state.cards, today).length;
   const plan = currentPlan(state.settings, today);
   const todayPlan = allPlanDays(plan).find((d) => d.date === today);
-  const progress = todayPlan ? completionOf(todayPlan, state.done) : null;
+  const progress = todayPlan ? completionOf(todayPlan, state.done, state) : null;
+  const upNext = nextTask(todayPlan, state);
   const dday = state.settings.examDate ? diffDays(today, state.settings.examDate) : null;
   const wordPct = WORDS.length ? Math.round((learned / WORDS.length) * 100) : 0;
   const pct = (n) => (n === null ? '-' : `${Math.round(n * 100)}%`);
@@ -77,6 +80,18 @@ export default function Dashboard({ state, update, today, goTo }) {
         </div>
       </div>
 
+      {needsBackup(state, today) && (
+        <div className="card row between wrap" role="status" data-testid="backup-nudge">
+          <div>
+            <strong style={{ display: 'block', fontSize: '0.94rem' }}>기록 백업을 권해요</strong>
+            <span className="muted">기록은 이 기기에만 저장돼요. {backupStatusText(state.settings, today)}</span>
+          </div>
+          <button type="button" className="primary" onClick={() => goTo('settings')}>
+            백업하러 가기
+          </button>
+        </div>
+      )}
+
       <div className="stat-grid">
         <Stat icon="streak" tone="warn" label="연속 학습" value={`${streak}일`} hint="매일 1분이라도 계속!" />
         <Stat icon="xp" tone="xp" label="누적 XP" value={`${xp}`} hint={lvl.nextXp ? `다음 레벨까지 ${lvl.nextXp - xp} XP` : '최고 레벨 달성!'} />
@@ -98,19 +113,20 @@ export default function Dashboard({ state, update, today, goTo }) {
           )}
         </div>
         {todayPlan ? (
-          <ul className="checklist">
-            {todayPlan.tasks.map((t) => {
-              const checked = (state.done[today] ?? []).includes(t.id);
-              return (
-                <li key={t.id}>
-                  <label>
-                    <input type="checkbox" checked={checked} onChange={(e) => toggle(t.id, e.target.checked)} />
-                    <span className={checked ? 'done' : ''}>{t.label}</span>
-                  </label>
-                </li>
-              );
-            })}
-          </ul>
+          <>
+            {upNext ? (
+              <button type="button" className="primary full" style={{ marginBottom: 10 }} onClick={() => goTo(TASK_DEST[upNext.id])}>
+                오늘 시작: {taskLabel(upNext, state, today)}
+              </button>
+            ) : (
+              <p className="ok-text" style={{ margin: '0 0 10px' }}>오늘 할 일을 모두 마쳤어요!</p>
+            )}
+            <ul className="checklist">
+              {todayPlan.tasks.map((t) => (
+                <TaskRow key={t.id} task={t} state={state} date={today} onToggle={toggle} onGo={goTo} />
+              ))}
+            </ul>
+          </>
         ) : (
           <p className="muted" style={{ margin: 0 }}>
             {plan && !plan.ok
