@@ -1,0 +1,362 @@
+[
+ {
+  "id": "lc1-21",
+  "part": "1",
+  "type": "사진 묘사 (1인 인물)",
+  "difficulty": 1,
+  "context": "Photo: A man in a hard hat is carrying a stack of bricks across a construction site.",
+  "c": [
+   "He is carrying some bricks.",
+   "He is climbing a ladder.",
+   "He is driving a truck.",
+   "He is painting a wall."
+  ],
+  "a": 0,
+  "ex": "사진은 안전모를 쓴 남자가 벽돌을 나르는 장면입니다. 'carrying some bricks'가 정답이며 나머지 동작은 사진에 없습니다."
+ },
+ {
+  "id": "lc1-22",
+  "part": "1",
+  "type": "사진 묘사 (1인 인물)",
+  "difficulty": 1,
+  "context": "Photo: A woman is typing on a laptop at a desk near a window.",
+  "c": [
+   "She is closing the window.",
+   "She is answering the telephone.",
+   "She is typing on a computer.",
+   "She is reading a newspaper."
+  ],
+  "a": 2,
+  "ex": "여자가 창가 책상에서 노트북으로 타이핑하는 장면입니다. 'typing on a computer'가 정답입니다."
+ },
+ {
+  "id": "lc1-23",
+  "part": "1",
+  "type": "사진 묘사 (1인 인물)",
+  "difficulty": 2,
+  "context": "Photo: A chef is sprinkling something over a plate of food in a restaurant kitchen.",
+  "c": [
+   "A chef is washing the dishes.",
+   "A chef is chopping some vegetables.",
+   "A chef is taking an order.",
+   "A chef is garnishing a dish."
+  ],
+  "a": 3,
+  "ex": "요리사가 접시 위에 무언가를 뿌리고 있으므로 'garnishing a dish'가 정답입니다. 씻거나 썰고 있는 장면이 아닙니다."
+ },
+ {
+  "id": "lc1-24",
+  "part": "1",
+  "type": "사진 묘사 (1인 인물)",
+  "difficulty": 2,
+  "context": "Photo: A man is holding a clipboard and examining a shelf of boxes in a warehouse.",
+  "c": [
+   "He is sweeping the warehouse floor.",
+   "He is inspecting some merchandise.",
+   "He is loading a delivery truck.",
+   "He is assembling a shelf."
+  ],
+  "a": 1,
+  "ex": "남자가 클립보드를 들고 선반의 상자를 살피고 있으므로 'inspecting some merchandise'가 정답입니다."
+ },
+ {
+  "id": "lc1-25",
+  "part": "1",
+  "type": "사진 묘사 (1인 인물)",
+  "difficulty": 2,
+  "context": "Photo: A woman is leaning over a counter and handing a key to a man at a hotel reception desk.",
+  "c": [
+   "A man is unlocking a door.",
+   "A woman is carrying a suitcase.",
+   "A man is signing a contract.",
+   "A woman is handing a key to a man."
+  ],
+  "a": 3,
+  "ex": "호텔 접수대에서 여자가 남자에게 열쇠를 건네는 장면입니다. 정답은 'handing a key to a man'입니다."
+ },
+ {
+  "id": "lc1-26",
+  "part": "1",
+  "type": "사진 묘사 (1인 인물)",
+  "difficulty": 3,
+  "context": "Photo: A technician is kneeling beside an open printer and pulling out a piece of jammed paper.",
+  "c": [
+   "A technician is putting on a uniform.",
+   "A technician is loading a box onto a cart.",
+   "A technician is removing paper from a machine.",
+   "A technician is plugging in a cable."
+  ],
+  "a": 2,
+  "ex": "기술자가 열린 프린터에서 걸린 종이를 빼내고 있습니다. 'removing paper from a machine'이 정답이며 'plugging in a cable'은 보이지 않는 동작입니다."
+ },
+ {
+  "id": "lc1-27",
+  "part": "1",
+  "type": "사진 묘사 (2인 이상)",
+  "difficulty": 1,
+  "context": "Photo: Two women are shaking hands in front of a conference table.",
+  "c": [
+   "They are shaking hands.",
+   "They are sitting on a sofa.",
+   "They are writing on a board.",
+   "They are carrying folders."
+  ],
+  "a": 0,
+  "ex": "두 여자가 회의 테이블 앞에서 악수하고 있으므로 'shaking hands'가 정답입니다."
+ },
+ {
+  "id": "lc1-28",
+  "part": "1",
+  "type": "사진 묘사 (2인 이상)",
+  "difficulty": 1,
+  "context": "Photo: Several people are seated around a table, looking at a laptop screen.",
+  "c": [
+   "They are standing in a line.",
+   "They are looking at a screen.",
+   "They are moving a table.",
+   "They are eating lunch."
+  ],
+  "a": 1,
+  "ex": "여러 사람이 테이블에 앉아 화면을 보고 있습니다. 'looking at a screen'이 정답입니다."
+ },
+ {
+  "id": "lc1-29",
+  "part": "1",
+  "type": "사진 묘사 (2인 이상)",
+  "difficulty": 2,
+  "context": "Photo: A man and a woman are walking side by side along a path, each carrying a briefcase.",
+  "c": [
+   "They are sitting on a bench.",
+   "They are walking along a path.",
+   "They are opening their briefcases.",
+   "They are boarding a bus."
+  ],
+  "a": 1,
+  "ex": "두 사람이 가방을 들고 길을 걷고 있으므로 'walking along a path'가 정답입니다."
+ },
+ {
+  "id": "lc1-30",
+  "part": "1",
+  "type": "사진 묘사 (2인 이상)",
+  "difficulty": 2,
+  "context": "Photo: A group of workers in vests are gathered around a map spread out on a table.",
+  "c": [
+   "Workers are gathered around a table.",
+   "Workers are planting trees.",
+   "Workers are loading a crate.",
+   "Workers are digging a hole."
+  ],
+  "a": 0,
+  "ex": "조끼를 입은 작업자들이 지도가 놓인 탁자 주변에 모여 있습니다. 'gathered around a table'이 정답입니다."
+ },
+ {
+  "id": "lc1-31",
+  "part": "1",
+  "type": "사진 묘사 (2인 이상)",
+  "difficulty": 3,
+  "context": "Photo: One man is pointing at a chart on a wall while two colleagues are taking notes.",
+  "c": [
+   "Everyone is leaving the room.",
+   "The colleagues are hanging a picture.",
+   "One of the men is indicating a chart.",
+   "The men are rearranging the chairs."
+  ],
+  "a": 2,
+  "ex": "한 남자가 벽의 도표를 가리키고 다른 두 사람은 필기를 합니다. 'indicating a chart'가 정답이며 나머지는 사진에 없습니다."
+ },
+ {
+  "id": "lc1-32",
+  "part": "1",
+  "type": "사진 묘사 (2인 이상)",
+  "difficulty": 3,
+  "context": "Photo: A woman is handing a document to a man while another woman is waiting in line behind them.",
+  "c": [
+   "A line is being painted on the floor.",
+   "A man is entering a building.",
+   "Documents are being shredded.",
+   "Someone is waiting behind two people."
+  ],
+  "a": 3,
+  "ex": "두 사람 뒤에서 다른 여자가 줄을 서서 기다리고 있으므로 첫 번째 보기가 맞습니다. 사진에 없는 동작은 오답입니다."
+ },
+ {
+  "id": "lc1-33",
+  "part": "1",
+  "type": "사물·풍경 묘사",
+  "difficulty": 1,
+  "context": "Photo: A row of bicycles is parked next to a brick wall.",
+  "c": [
+   "Some bicycles are being repaired.",
+   "Some people are riding bicycles.",
+   "A wall is being painted.",
+   "Some bicycles are parked by a wall."
+  ],
+  "a": 3,
+  "ex": "자전거가 벽 옆에 세워져 있으므로 'parked by a wall'이 정답입니다. 사람은 사진에 없습니다."
+ },
+ {
+  "id": "lc1-34",
+  "part": "1",
+  "type": "사물·풍경 묘사",
+  "difficulty": 1,
+  "context": "Photo: A stack of papers and a cup of coffee are on a wooden desk.",
+  "c": [
+   "A cup is next to some papers.",
+   "Some papers are being copied.",
+   "A desk is being moved.",
+   "A coffee machine is being repaired."
+  ],
+  "a": 0,
+  "ex": "컵이 서류 옆에 놓여 있다는 첫 보기가 맞습니다. 'being ...' 동작은 사람이 없는 사진에 맞지 않습니다."
+ },
+ {
+  "id": "lc1-35",
+  "part": "1",
+  "type": "사물·풍경 묘사",
+  "difficulty": 2,
+  "context": "Photo: Several boats are tied to a wooden dock, and no people are visible.",
+  "c": [
+   "People are fishing from a bridge.",
+   "A boat is leaving the harbor.",
+   "Boats are docked at a pier.",
+   "A ship is being unloaded."
+  ],
+  "a": 2,
+  "ex": "배들이 부두에 정박해 있고 사람은 보이지 않습니다. 'docked at a pier'가 정답입니다."
+ },
+ {
+  "id": "lc1-36",
+  "part": "1",
+  "type": "사물·풍경 묘사",
+  "difficulty": 2,
+  "context": "Photo: Rows of chairs are arranged in front of a stage, and a microphone stands at the center.",
+  "c": [
+   "A speaker is addressing an audience.",
+   "A microphone has been placed on a stage.",
+   "The stage is being dismantled.",
+   "Some chairs are being stacked."
+  ],
+  "a": 1,
+  "ex": "무대 중앙에 마이크가 놓여 있다는 보기가 맞습니다. 연설자는 보이지 않습니다."
+ },
+ {
+  "id": "lc1-37",
+  "part": "1",
+  "type": "사물·풍경 묘사",
+  "difficulty": 2,
+  "context": "Photo: Potted plants are lined up along a windowsill in a bright office.",
+  "c": [
+   "The plants are being watered.",
+   "Plants are positioned near a window.",
+   "Some curtains have been drawn.",
+   "A window is being washed."
+  ],
+  "a": 1,
+  "ex": "화분이 창턱을 따라 놓여 있으므로 'positioned near a window'가 정답입니다."
+ },
+ {
+  "id": "lc1-38",
+  "part": "1",
+  "type": "사물·풍경 묘사",
+  "difficulty": 3,
+  "context": "Photo: A bridge crosses a river, and several cars are traveling over it. Buildings are visible in the distance.",
+  "c": [
+   "Pedestrians are waiting at a crosswalk.",
+   "The river is being dredged.",
+   "A road is being repaired.",
+   "Vehicles are crossing a bridge."
+  ],
+  "a": 3,
+  "ex": "차들이 다리를 건너고 있으므로 'Vehicles are crossing a bridge'가 정답입니다."
+ },
+ {
+  "id": "lc1-39",
+  "part": "1",
+  "type": "사물·풍경 묘사",
+  "difficulty": 3,
+  "context": "Photo: A food cart stands on a sidewalk with an umbrella above it, and a customer is receiving a paper cup.",
+  "c": [
+   "A customer is being handed a cup.",
+   "A cart is being pushed along the street.",
+   "Food is being cooked in a restaurant.",
+   "An umbrella is being folded."
+  ],
+  "a": 0,
+  "ex": "손님이 컵을 받고 있다는 수동태 표현 'is being handed a cup'이 정답입니다."
+ },
+ {
+  "id": "lc1-40",
+  "part": "1",
+  "type": "사진 묘사 (1인 인물)",
+  "difficulty": 2,
+  "context": "Photo: A woman is watering plants in a rooftop garden.",
+  "c": [
+   "She is painting a fence.",
+   "She is cutting some grass.",
+   "She is watering some plants.",
+   "She is cleaning a window."
+  ],
+  "a": 2,
+  "ex": "여자가 옥상 정원에서 식물에 물을 주고 있으므로 'watering some plants'가 정답입니다."
+ },
+ {
+  "id": "lc1-41",
+  "part": "1",
+  "type": "사진 묘사 (1인 인물)",
+  "difficulty": 2,
+  "context": "Photo: A man is putting a package onto a scale at a post office counter.",
+  "c": [
+   "He is mailing a letter.",
+   "He is filling out a form.",
+   "He is opening a box.",
+   "He is weighing a package."
+  ],
+  "a": 3,
+  "ex": "남자가 소포를 저울에 올리고 있어 'weighing a package'가 정답입니다."
+ },
+ {
+  "id": "lc1-42",
+  "part": "1",
+  "type": "사진 묘사 (2인 이상)",
+  "difficulty": 2,
+  "context": "Photo: Two men are lifting a sofa and moving it through a doorway.",
+  "c": [
+   "They are painting a door.",
+   "They are moving a piece of furniture.",
+   "They are measuring a room.",
+   "They are sitting on a sofa."
+  ],
+  "a": 1,
+  "ex": "두 남자가 소파를 문으로 옮기고 있으므로 'moving a piece of furniture'가 정답입니다."
+ },
+ {
+  "id": "lc1-43",
+  "part": "1",
+  "type": "사진 묘사 (2인 이상)",
+  "difficulty": 3,
+  "context": "Photo: A waiter is placing a tray of glasses on a table where two customers are seated and looking at menus.",
+  "c": [
+   "Customers are looking at menus.",
+   "Glasses are being washed.",
+   "A waiter is clearing the table.",
+   "Customers are paying the bill."
+  ],
+  "a": 0,
+  "ex": "손님들이 메뉴를 보고 있으므로 첫 번째 보기가 정답입니다. 웨이터는 잔을 놓고 있을 뿐 치우거나 계산하는 장면은 아닙니다."
+ },
+ {
+  "id": "lc1-44",
+  "part": "1",
+  "type": "사진 묘사 (1인 인물)",
+  "difficulty": 3,
+  "context": "Photo: A woman wearing a headset is sitting in front of two monitors and speaking.",
+  "c": [
+   "A woman is reading a book.",
+   "A woman is giving a speech.",
+   "A woman is using a headset.",
+   "A woman is installing a monitor."
+  ],
+  "a": 2,
+  "ex": "여자가 헤드셋을 쓰고 모니터 앞에서 말하고 있으므로 'using a headset'이 정답입니다."
+ }
+]

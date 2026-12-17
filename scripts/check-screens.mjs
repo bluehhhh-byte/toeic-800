@@ -5,6 +5,9 @@
 //   예) npm run preview 로 띄운 주소, 또는 https://bluehhhh-byte.github.io/toeic-800/
 // 브라우저는 CHROME_PATH 환경변수, 없으면 설치된 Chrome(channel 'chrome')을 쓴다.
 // 하나라도 어긋나면 종료 코드 1로 실패한다.
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { chromium } from 'playwright-core';
 
 const url = process.argv[2] ?? 'http://localhost:4173/toeic-800/';
@@ -399,6 +402,63 @@ for (const dark of [true, false]) {
   }
   report(label, `${start} → 평가 → 되돌리기`);
   await ctx.close();
+}
+
+
+// ── 10. 확장 콘텐츠: 표(시각 자료) 문제, 삼중 지문, 문장 삽입이 휴대폰 화면에서 보이는지 ──────
+// 풀어 본 문제로 표시해 둔 상태를 심어, 확인하려는 세트가 먼저 나오게 한다(난수에 기대지 않는다).
+{
+  const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../src/data/content');
+  const readAll = (dir) =>
+    fs.readdirSync(path.join(ROOT, dir)).filter((f) => f.endsWith('.json')).flatMap((f) => JSON.parse(fs.readFileSync(path.join(ROOT, dir, f), 'utf8')));
+  const lcSets = readAll('listening').filter((x) => Array.isArray(x.questions));
+  const p7 = readAll('part7');
+  const idsOf = (sets) => sets.flatMap((x) => x.questions.map((q) => q.id));
+  const seenState = (seenIds) => {
+    const st = seededState();
+    st.quizLog = seenIds.map((qid) => ({ date: dayKey(-1), qid, correct: true, part: '0' }));
+    return st;
+  };
+  const startPart = async (page, tab, part, setType) => {
+    await goQuiz(page, tab);
+    await page.locator('select').first().selectOption(part);
+    if (setType) await page.locator('select').nth(1).selectOption(setType);
+    await page.getByRole('button', { name: '시작' }).click();
+  };
+  // (a) Part 3·4 표 문제
+  const label = '확장 콘텐츠';
+  const hasGraphic = (x) => typeof x.graphic === 'string';
+  const seen34 = idsOf(lcSets.filter((x) => !hasGraphic(x)));
+  const a = await open({ seed: seenState(seen34) });
+  for (const part of ['3', '4']) {
+    await startPart(a.page, '듣기', part);
+    const info = await a.page.evaluate(() => ({
+      summary: document.querySelector('.context summary')?.innerText.trim() ?? '',
+      table: document.querySelector('.context .passage')?.innerText ?? '',
+    }));
+    if (info.summary !== '표 보기') fail(label, `Part ${part}: 표 문제인데 '표 보기'가 안 보임(${info.summary || '없음'})`);
+    if (!info.table.includes('|')) fail(label, `Part ${part}: 표 내용이 비어 있음`);
+    await inspect(a.page, `${label} Part ${part} 표 문제`, { minChoices: 4 });
+  }
+  if (a.errors.length) fail(label, `JS 오류: ${a.errors.join(' | ')}`);
+  await a.ctx.close();
+  // (b) 삼중 지문 복수 지문: 삼중 지문 세트만 안 푼 상태로 남긴다
+  const triples = p7.filter((x) => x.setType === 'multi' && x.docs.length >= 3);
+  const b = await open({ seed: seenState(idsOf(p7.filter((x) => !triples.includes(x)))) });
+  await startPart(b.page, '독해', '7', 'multi');
+  const docs = await b.page.evaluate(() => document.querySelector('.context .passage')?.innerText.split('【').length - 1);
+  if (docs < 3) fail(label, `삼중 지문인데 지문 제목이 ${docs}개뿐`);
+  await inspect(b.page, `${label} Part 7 삼중 지문`, { minChoices: 4 });
+  if (b.errors.length) fail(label, `JS 오류: ${b.errors.join(' | ')}`);
+  await b.ctx.close();
+  // (c) 문장 삽입 단일 지문: [1]~[4] 표시가 지문에 그대로 보이고 보기가 [1]~[4]
+  const inserts = p7.filter((x) => x.setType === 'single' && x.questions.some((q) => q.type === '문장 삽입'));
+  const c = await open({ seed: seenState(idsOf(p7.filter((x) => !inserts.includes(x)))) });
+  await startPart(c.page, '독해', '7', 'single');
+  const marks = await c.page.evaluate(() => ['[1]', '[2]', '[3]', '[4]'].every((m) => (document.querySelector('.context .passage')?.innerText ?? '').includes(m)));
+  if (!marks) fail(label, '문장 삽입 지문에 [1]~[4] 표시가 안 보임');
+  report(label, `표 문제 ${lcSets.filter(hasGraphic).length}세트 · 삼중 지문 ${triples.length}세트 · 문장 삽입 단일 ${inserts.length}세트`);
+  await c.ctx.close();
 }
 
 await browser.close();

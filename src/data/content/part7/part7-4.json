@@ -1,0 +1,2261 @@
+[
+ {
+  "id": "p7-21",
+  "setType": "single",
+  "title": "Text messages about a delivery",
+  "docs": [
+   {
+    "kind": "text messages",
+    "title": "Text message chain",
+    "body": "Rina Patel (9:12 A.M.): Hi Josh, the caterer just called. They can't deliver the lunch boxes until 12:30 instead of noon.\nJosh Meyer (9:14 A.M.): That's a problem. The training starts at 12:00 and the trainer wants everyone to eat first.\nRina Patel (9:15 A.M.): I know. I asked if they could send half the order earlier, but they only have one driver today.\nJosh Meyer (9:18 A.M.): What if we pick them up ourselves? Their kitchen is only ten minutes from here.\nRina Patel (9:19 A.M.): Good idea. Can you take your car? Mine is in the repair shop.\nJosh Meyer (9:21 A.M.): Sure. I'll leave at 11:30. Please tell them to have it ready.\nRina Patel (9:22 A.M.): Will do. I'll also move the start of the training to 12:15 just in case."
+   }
+  ],
+  "questions": [
+   {
+    "id": "p7-21-1",
+    "type": "주제·목적",
+    "difficulty": 1,
+    "q": "What problem are the writers discussing?",
+    "c": [
+     "A canceled training",
+     "A late food delivery",
+     "A broken car",
+     "A wrong order"
+    ],
+    "a": 1,
+    "ex": "점심 도시락 배달이 12시 30분으로 늦어지는 문제를 이야기합니다."
+   },
+   {
+    "id": "p7-21-2",
+    "type": "의도 파악",
+    "difficulty": 3,
+    "q": "At 9:14 A.M., what does Mr. Meyer mean when he writes, \"That's a problem\"?",
+    "c": [
+     "He disagrees with the trainer.",
+     "He cannot attend the training.",
+     "He is concerned about the timing of lunch.",
+     "He wants to change caterers."
+    ],
+    "a": 2,
+    "ex": "교육이 12시에 시작되는데 점심이 12시 30분에 오면 곤란하다는 뜻입니다."
+   },
+   {
+    "id": "p7-21-3",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What will Mr. Meyer do at 11:30?",
+    "c": [
+     "Leave to collect the lunch boxes",
+     "Call the caterer",
+     "Meet the trainer",
+     "Take a car to a repair shop"
+    ],
+    "a": 0,
+    "ex": "11시 30분에 직접 도시락을 가지러 출발하겠다고 합니다."
+   },
+   {
+    "id": "p7-21-4",
+    "type": "NOT 문제",
+    "difficulty": 2,
+    "q": "What is NOT stated about the caterer?",
+    "c": [
+     "Its kitchen is nearby.",
+     "It will have the order ready.",
+     "It has one driver today.",
+     "It will give a discount."
+    ],
+    "a": 3,
+    "ex": "할인은 언급되지 않았습니다."
+   }
+  ]
+ },
+ {
+  "id": "p7-22",
+  "setType": "single",
+  "title": "Job posting for a store manager",
+  "docs": [
+   {
+    "kind": "job posting",
+    "title": "Now Hiring: Store Manager, Pioneer Outdoor Supply",
+    "body": "Pioneer Outdoor Supply, a regional retailer of camping and hiking equipment, is seeking a store manager for its new Dalton location opening in April.\n\nResponsibilities include supervising a team of fifteen, managing inventory, and ensuring excellent customer service. The successful candidate will also coordinate in-store events, such as weekend gear-repair workshops.\n\nRequirements: A minimum of three years of retail management experience; strong communication skills; and the ability to work weekends. Experience with outdoor sports is preferred but not required.\n\nBenefits include health insurance, a generous equipment discount, and paid training. To apply, submit a résumé and cover letter to jobs@pioneeroutdoor.example by March 1. Applicants who are selected for an interview will be contacted within two weeks."
+   }
+  ],
+  "questions": [
+   {
+    "id": "p7-22-1",
+    "type": "주제·목적",
+    "difficulty": 1,
+    "q": "What is the purpose of the posting?",
+    "c": [
+     "To open a repair shop",
+     "To recruit a manager",
+     "To promote a product",
+     "To announce a sale"
+    ],
+    "a": 1,
+    "ex": "새 매장의 매장 관리자를 모집하는 공고입니다."
+   },
+   {
+    "id": "p7-22-2",
+    "type": "NOT 문제",
+    "difficulty": 2,
+    "q": "Which of the following is NOT listed as a requirement?",
+    "c": [
+     "Three years of management experience",
+     "Good communication skills",
+     "Experience with outdoor sports",
+     "Availability on weekends"
+    ],
+    "a": 2,
+    "ex": "야외 스포츠 경험은 우대일 뿐 필수가 아닙니다."
+   },
+   {
+    "id": "p7-22-3",
+    "type": "동의어",
+    "difficulty": 2,
+    "q": "The word \"coordinate\" in paragraph 2 is closest in meaning to",
+    "c": [
+     "approve",
+     "purchase",
+     "compare",
+     "organize"
+    ],
+    "a": 3,
+    "ex": "coordinate는 행사를 조직하다, 즉 organize의 뜻입니다."
+   },
+   {
+    "id": "p7-22-4",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What should applicants do by March 1?",
+    "c": [
+     "Send a résumé and cover letter",
+     "Attend an interview",
+     "Visit the Dalton store",
+     "Complete a training"
+    ],
+    "a": 0,
+    "ex": "3월 1일까지 이력서와 자기소개서를 제출해야 합니다."
+   }
+  ]
+ },
+ {
+  "id": "p7-23",
+  "setType": "single",
+  "title": "Invoice for office renovation",
+  "docs": [
+   {
+    "kind": "invoice",
+    "title": "Invoice #2047 — Clearline Contractors",
+    "body": "Billed to: Harmon Legal Associates, 18 Tower Plaza\nDate: June 10 | Payment due: July 10\n\nDescription | Amount\nPainting of reception area and two offices | $1,800\nReplacement of carpet (office 3) | $950\nInstallation of new light fixtures (8 units at $60 each) | $480\nRemoval of old furniture | $220\nSubtotal | $3,450\nEarly-payment discount: 5% off if paid by June 25\nTotal due | $3,450\n\nPlease note that a late fee of 2% per month will apply to balances unpaid after July 10. Payment may be made by check or bank transfer. Questions about this invoice should be directed to Ms. Alvarez at 555-0188."
+   }
+  ],
+  "questions": [
+   {
+    "id": "p7-23-1",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What is the cost of one light fixture?",
+    "c": [
+     "$220",
+     "$480",
+     "$950",
+     "$60"
+    ],
+    "a": 3,
+    "ex": "8개에 480달러이므로 개당 60달러입니다."
+   },
+   {
+    "id": "p7-23-2",
+    "type": "세부 정보",
+    "difficulty": 3,
+    "q": "How much would Harmon Legal Associates pay if it paid on June 20?",
+    "c": [
+     "$3,450",
+     "$3,277",
+     "$3,277.50",
+     "$3,105"
+    ],
+    "a": 2,
+    "ex": "6월 25일까지 지불하면 5% 할인을 받습니다. 3,450의 5%는 172.50이므로 3,277.50달러입니다."
+   },
+   {
+    "id": "p7-23-3",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What will happen if the invoice is not paid by July 10?",
+    "c": [
+     "The discount will increase.",
+     "A late fee will be added.",
+     "A lawyer will be hired.",
+     "The work will be redone."
+    ],
+    "a": 1,
+    "ex": "7월 10일 이후 미납 잔액에는 월 2%의 연체료가 붙습니다."
+   }
+  ]
+ },
+ {
+  "id": "p7-24",
+  "setType": "single",
+  "title": "Email about a schedule change",
+  "docs": [
+   {
+    "kind": "email",
+    "title": "Email",
+    "body": "To: All Warehouse Staff\nFrom: Linda Okoro, Operations Manager\nSubject: Shift changes during inventory week\nDate: November 3\n\nDear team,\n\nNext week we will conduct our annual inventory count, which means the regular shift schedule will change. [1] Starting Monday, the day shift will run from 6:00 A.M. to 2:00 P.M., and the evening shift will run from 2:00 P.M. to 10:00 P.M. [2] No employee will be asked to work more than five consecutive days. [3] If you cannot work your assigned hours, please contact your supervisor by Thursday so that a replacement can be arranged. [4]\n\nOvertime will be paid at one and a half times the normal rate, and a free breakfast will be provided each morning in the lunchroom. Thank you for your cooperation.\n\nLinda Okoro"
+   }
+  ],
+  "questions": [
+   {
+    "id": "p7-24-1",
+    "type": "주제·목적",
+    "difficulty": 1,
+    "q": "Why did Ms. Okoro write the email?",
+    "c": [
+     "To announce temporary shift changes",
+     "To introduce a new supervisor",
+     "To explain a new pay policy",
+     "To request overtime volunteers"
+    ],
+    "a": 0,
+    "ex": "재고 조사 주간의 근무 시간 변경을 알리는 이메일입니다."
+   },
+   {
+    "id": "p7-24-2",
+    "type": "문장 삽입",
+    "difficulty": 3,
+    "q": "In which position marked [1], [2], [3], or [4] does the following sentence best fit? \"This is to make sure that everyone gets enough days off.\"",
+    "c": [
+     "[1]",
+     "[2]",
+     "[3]",
+     "[4]"
+    ],
+    "a": 2,
+    "ex": "문장 삽입 문제: This는 앞 문장에서 설명한 규칙을 가리킵니다. '연속 5일을 넘어 근무하지 않는다'는 규칙 바로 뒤에서 휴식 보장을 설명하므로 [3]이 맞습니다. 정답 위치는 [3]입니다."
+   },
+   {
+    "id": "p7-24-3",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What are employees asked to do by Thursday?",
+    "c": [
+     "Submit a vacation request",
+     "Sign up for overtime",
+     "Notify a supervisor if they cannot work",
+     "Attend a meeting"
+    ],
+    "a": 2,
+    "ex": "근무할 수 없으면 목요일까지 감독자에게 연락하라고 합니다."
+   },
+   {
+    "id": "p7-24-4",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What will be offered each morning?",
+    "c": [
+     "Breakfast",
+     "A uniform",
+     "A bonus",
+     "Transportation"
+    ],
+    "a": 0,
+    "ex": "매일 아침 휴게실에서 무료 아침 식사가 제공됩니다."
+   }
+  ]
+ },
+ {
+  "id": "p7-25",
+  "setType": "single",
+  "title": "Review of a cooking class",
+  "docs": [
+   {
+    "kind": "review",
+    "title": "Customer review",
+    "body": "★★★★☆ — \"A great evening, with one small flaw\"\nReviewed by Hana Lim, October 14\n\nI attended the Italian pasta class at Savor Culinary School last Friday, and I'd recommend it to anyone who wants to learn practical cooking skills. The instructor, Chef Marco, was patient and funny, and each of us got to make our own fresh pasta from scratch. The class lasted three hours, and the ingredients were of excellent quality.\n\nMy only complaint is that the group was a bit large. With twenty participants, it was hard to get one-on-one help when my dough didn't turn out right. A cap of twelve people, as the school advertises on its website, would have made a big difference. I've already signed up for the bread-baking course next month, and I hope the class sizes are smaller there."
+   }
+  ],
+  "questions": [
+   {
+    "id": "p7-25-1",
+    "type": "주제·목적",
+    "difficulty": 1,
+    "q": "What is the review mainly about?",
+    "c": [
+     "A new restaurant opening",
+     "A school's tuition fees",
+     "A recipe for pasta",
+     "A cooking class experience"
+    ],
+    "a": 3,
+    "ex": "파스타 요리 수업에 대한 후기입니다."
+   },
+   {
+    "id": "p7-25-2",
+    "type": "추론",
+    "difficulty": 3,
+    "q": "What can be inferred about Savor Culinary School?",
+    "c": [
+     "Chef Marco is a new instructor.",
+     "Its class was larger than advertised.",
+     "It offers online classes only.",
+     "It has closed its bread course."
+    ],
+    "a": 1,
+    "ex": "웹사이트 광고는 최대 12명이지만 실제로는 20명이 참가했으므로 광고보다 인원이 많았다고 추론할 수 있습니다."
+   },
+   {
+    "id": "p7-25-3",
+    "type": "동의어",
+    "difficulty": 2,
+    "q": "The word \"cap\" in paragraph 2 is closest in meaning to",
+    "c": [
+     "goal",
+     "hat",
+     "cover",
+     "limit"
+    ],
+    "a": 3,
+    "ex": "a cap of twelve people은 인원 상한, 즉 limit을 뜻합니다."
+   },
+   {
+    "id": "p7-25-4",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What does Ms. Lim plan to do next month?",
+    "c": [
+     "Write a cookbook",
+     "Take a bread-baking course",
+     "Return to the pasta class",
+     "Open a bakery"
+    ],
+    "a": 1,
+    "ex": "다음 달 빵 만들기 강좌에 이미 등록했다고 합니다."
+   }
+  ]
+ },
+ {
+  "id": "p7-26",
+  "setType": "single",
+  "title": "Press release about a merger",
+  "docs": [
+   {
+    "kind": "press release",
+    "title": "For Immediate Release",
+    "body": "BRIGHTON (March 5) — Calloway Software and Tern Analytics today announced that they will merge to form a single company, to be named CT Digital. The combined company will employ roughly 1,200 people and will operate from offices in Brighton, Leeds, and Dublin.\n\n\"This merger allows us to offer clients a complete range of data services under one roof,\" said Calloway CEO Fiona Reed, who will lead the new company. Tern's founder, Dr. Ahmed Saleh, will join the board as chief technology adviser.\n\nThe deal, valued at approximately $240 million, is subject to regulatory approval and is expected to close by the end of the third quarter. Both companies stated that current customers will see no changes to their contracts. A joint information session for employees will be held on March 12."
+   }
+  ],
+  "questions": [
+   {
+    "id": "p7-26-1",
+    "type": "주제·목적",
+    "difficulty": 1,
+    "q": "What is announced in the press release?",
+    "c": [
+     "The merger of two companies",
+     "The closing of an office",
+     "A new software product",
+     "A leadership resignation"
+    ],
+    "a": 0,
+    "ex": "두 회사의 합병 발표입니다."
+   },
+   {
+    "id": "p7-26-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What will Dr. Saleh do after the merger?",
+    "c": [
+     "Retire",
+     "Lead the new company",
+     "Serve as an adviser on the board",
+     "Open a Dublin office"
+    ],
+    "a": 2,
+    "ex": "Dr. Saleh는 이사회에서 최고 기술 고문을 맡습니다."
+   },
+   {
+    "id": "p7-26-3",
+    "type": "NOT 문제",
+    "difficulty": 2,
+    "q": "What is NOT stated about the merger?",
+    "c": [
+     "Employees will attend a session.",
+     "It should close by the third quarter.",
+     "Customers will pay lower prices.",
+     "It needs regulatory approval."
+    ],
+    "a": 2,
+    "ex": "가격 인하는 언급되지 않았습니다. 기존 계약에 변화가 없다고만 합니다."
+   },
+   {
+    "id": "p7-26-4",
+    "type": "동의어",
+    "difficulty": 2,
+    "q": "The word \"subject\" in paragraph 3 is closest in meaning to",
+    "c": [
+     "exposed",
+     "dependent",
+     "related",
+     "interested"
+    ],
+    "a": 1,
+    "ex": "be subject to는 ~에 달려 있다는 뜻이므로 dependent와 가깝습니다."
+   }
+  ]
+ },
+ {
+  "id": "p7-27",
+  "setType": "single",
+  "title": "Web page: membership benefits",
+  "docs": [
+   {
+    "kind": "web page",
+    "title": "Lakeview Community Pool — Membership",
+    "body": "Choose the plan that fits your lifestyle.\n\nIndividual Membership — $45/month: Unlimited access to the pool during open hours (6 A.M.–9 P.M.). Includes one free guest pass per month.\n\nFamily Membership — $80/month: Covers up to four family members living in the same household. Includes two guest passes per month and a 10% discount on swimming lessons.\n\nSenior Membership (age 65+) — $30/month: Same benefits as the Individual plan, plus free access to our morning water aerobics classes.\n\nAll plans require a one-time registration fee of $25. Members who pay for a full year in advance receive two months free. Memberships may be canceled at any time with 30 days' notice. Visit the front desk or call 555-0166 to sign up."
+   }
+  ],
+  "questions": [
+   {
+    "id": "p7-27-1",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What do the Senior and Individual memberships have in common?",
+    "c": [
+     "Unlimited access during open hours",
+     "Free registration",
+     "Discounts on lessons",
+     "Two guest passes"
+    ],
+    "a": 0,
+    "ex": "두 플랜 모두 개장 시간 중 무제한 이용이 가능합니다."
+   },
+   {
+    "id": "p7-27-2",
+    "type": "세부 정보",
+    "difficulty": 3,
+    "q": "How much would a family pay in the first year if they pay for a full year in advance, including the registration fee?",
+    "c": [
+     "$985",
+     "$960",
+     "$1,000",
+     "$825"
+    ],
+    "a": 3,
+    "ex": "연 요금은 80×10개월(2개월 무료)=800달러에 등록비 25달러를 더해 825달러입니다."
+   },
+   {
+    "id": "p7-27-3",
+    "type": "NOT 문제",
+    "difficulty": 2,
+    "q": "What is NOT mentioned about the membership?",
+    "c": [
+     "A cancellation notice period",
+     "A registration fee",
+     "A free towel service",
+     "A discount for lessons"
+    ],
+    "a": 2,
+    "ex": "수건 서비스는 언급되지 않았습니다."
+   }
+  ]
+ },
+ {
+  "id": "p7-28",
+  "setType": "single",
+  "title": "Online chat with customer support",
+  "docs": [
+   {
+    "kind": "chat",
+    "title": "Online chat",
+    "body": "Customer Support — Harbor Electronics\nLucas Ferreira (2:03 P.M.): Hello, I ordered a tablet two weeks ago, and the screen has a crack. It arrived like this.\nAgent Mina (2:04 P.M.): I'm sorry to hear that, Mr. Ferreira. Could you give me your order number?\nLucas Ferreira (2:05 P.M.): It's HE-90412.\nAgent Mina (2:07 P.M.): Thank you. I see that it was delivered on the 3rd. Our policy allows damage claims within 14 days, so you're just within the window.\nLucas Ferreira (2:08 P.M.): That's a relief. Can I get a replacement?\nAgent Mina (2:09 P.M.): Yes. I'll send a prepaid return label to your email. Once we receive the damaged tablet, a new one will be shipped within two business days.\nLucas Ferreira (2:10 P.M.): Could you ship the new one first? I need it for work.\nAgent Mina (2:12 P.M.): Unfortunately, I can't do that for orders over $300. But I can upgrade your replacement to express shipping at no charge."
+   }
+  ],
+  "questions": [
+   {
+    "id": "p7-28-1",
+    "type": "주제·목적",
+    "difficulty": 1,
+    "q": "Why did Mr. Ferreira contact customer support?",
+    "c": [
+     "To change an address",
+     "To report a damaged product",
+     "To cancel an order",
+     "To ask about a refund policy"
+    ],
+    "a": 1,
+    "ex": "화면에 금이 간 태블릿을 신고하려고 연락했습니다."
+   },
+   {
+    "id": "p7-28-2",
+    "type": "추론",
+    "difficulty": 3,
+    "q": "What can be inferred about the date of the chat?",
+    "c": [
+     "It is in a different month than the delivery.",
+     "It is after the 20th.",
+     "It is the 3rd.",
+     "It is on or before the 17th."
+    ],
+    "a": 3,
+    "ex": "14일 이내에 청구가 가능하고 '딱 기간 안'이라고 했으므로 배송일(3일)로부터 14일째인 17일 이전일 것입니다."
+   },
+   {
+    "id": "p7-28-3",
+    "type": "의도 파악",
+    "difficulty": 3,
+    "q": "At 2:08 P.M., what does Mr. Ferreira mean when he writes, \"That's a relief\"?",
+    "c": [
+     "He is glad he can still make a claim.",
+     "He has found his order number.",
+     "He is satisfied with the product.",
+     "He prefers a refund."
+    ],
+    "a": 0,
+    "ex": "기간 안에 청구할 수 있다는 말에 안도한다는 의미입니다."
+   },
+   {
+    "id": "p7-28-4",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What will Mina do for Mr. Ferreira?",
+    "c": [
+     "Send a technician",
+     "Ship a new tablet immediately",
+     "Upgrade the shipping method for free",
+     "Refund the full price"
+    ],
+    "a": 2,
+    "ex": "새 제품은 먼저 보낼 수 없지만 무료 속달 배송으로 올려 주겠다고 합니다."
+   }
+  ]
+ },
+ {
+  "id": "p7-29",
+  "setType": "single",
+  "title": "Notice about a recycling program",
+  "docs": [
+   {
+    "kind": "notice",
+    "title": "Notice to Residents — Greenfield Apartments",
+    "body": "Beginning on the first of next month, Greenfield Apartments will introduce a new recycling program. [1] Residents will receive two color-coded bins: a blue bin for paper and cardboard, and a green bin for plastic, glass, and metal. [2] Bins will be delivered to each unit this Saturday between 10 A.M. and 4 P.M. Please make sure someone is home to receive them, or the bins will be left at the management office for pickup.\n\nCollection will take place every Tuesday morning. Please place your bins at the curb by 7:30 A.M. Food waste and plastic bags are not accepted. [3] Items that are not properly sorted will be left uncollected, and a tag explaining the reason will be attached. [4]\n\nA short orientation will be held in the community room on Thursday at 7 P.M. For questions, please contact the property manager, Ms. Nguyen, at the management office."
+   }
+  ],
+  "questions": [
+   {
+    "id": "p7-29-1",
+    "type": "주제·목적",
+    "difficulty": 1,
+    "q": "What is the purpose of the notice?",
+    "c": [
+     "To invite residents to a party",
+     "To report a repair",
+     "To raise rents",
+     "To announce a recycling program"
+    ],
+    "a": 3,
+    "ex": "새 재활용 프로그램 시행을 알리는 공지입니다."
+   },
+   {
+    "id": "p7-29-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What should residents do if they are not home on Saturday?",
+    "c": [
+     "Pick up the bins at the management office",
+     "Reschedule the delivery",
+     "Call the city office",
+     "Buy their own bins"
+    ],
+    "a": 0,
+    "ex": "집에 없으면 관리 사무소에 맡겨 두므로 직접 찾아가야 합니다."
+   },
+   {
+    "id": "p7-29-3",
+    "type": "NOT 문제",
+    "difficulty": 2,
+    "q": "What is NOT accepted for collection?",
+    "c": [
+     "Metal cans",
+     "Glass bottles",
+     "Food waste",
+     "Cardboard"
+    ],
+    "a": 1,
+    "ex": "음식물 쓰레기와 비닐봉지는 수거하지 않습니다. 나머지는 모두 분리 수거 대상입니다."
+   },
+   {
+    "id": "p7-29-4",
+    "type": "문장 삽입",
+    "difficulty": 3,
+    "q": "In which position marked [1], [2], [3], or [4] does the following sentence best fit? \"This will help residents correct their sorting mistakes.\"",
+    "c": [
+     "[1]",
+     "[2]",
+     "[3]",
+     "[4]"
+    ],
+    "a": 3,
+    "ex": "문장 삽입 문제: This는 앞 문장의 '이유를 적은 태그를 붙인다'는 내용을 가리킵니다. 태그가 분리 실수를 고치게 도와주므로 그 바로 뒤인 [4]가 알맞습니다."
+   }
+  ]
+ },
+ {
+  "id": "p7-30",
+  "setType": "single",
+  "title": "Article about a city bike program",
+  "docs": [
+   {
+    "kind": "article",
+    "title": "City Launches Shared Bike Program",
+    "body": "Dunmore — Commuters in Dunmore will soon have a new way to get around. Starting June 1, the city will introduce one hundred and fifty shared bicycles at twenty stations across the downtown area. Riders will unlock bikes using a mobile app, with rides costing $1 to start and 10 cents for each additional minute.\n\nMayor Carla Dietz said the program is part of a plan to reduce traffic and cut pollution. \"We want people to leave their cars at home for short trips,\" she said. The program will be run by Velo Share, a company that operates similar systems in six other cities.\n\nCritics, however, are concerned about safety. Several city council members have asked for more bike lanes before the launch, noting that only a third of downtown streets currently have them. The mayor responded that additional lanes are planned, with construction beginning in the fall. Annual memberships, which cost $60 and include thirty free minutes per ride, will go on sale on May 15."
+   }
+  ],
+  "questions": [
+   {
+    "id": "p7-30-1",
+    "type": "주제·목적",
+    "difficulty": 1,
+    "q": "What is the article mainly about?",
+    "c": [
+     "A new car-sharing company",
+     "A new shared bicycle service",
+     "A city council election",
+     "A road construction project"
+    ],
+    "a": 1,
+    "ex": "도심 공유 자전거 서비스의 도입에 대한 기사입니다."
+   },
+   {
+    "id": "p7-30-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "How will riders unlock the bikes?",
+    "c": [
+     "With a code at the station",
+     "With a key",
+     "With a membership card",
+     "With a mobile app"
+    ],
+    "a": 3,
+    "ex": "모바일 앱으로 자전거 잠금을 해제합니다."
+   },
+   {
+    "id": "p7-30-3",
+    "type": "지칭 확인",
+    "difficulty": 3,
+    "q": "In paragraph 3, the word \"them\" refers to",
+    "c": [
+     "city council members",
+     "downtown streets",
+     "bike lanes",
+     "safety concerns"
+    ],
+    "a": 2,
+    "ex": "'only a third of downtown streets currently have them'에서 them은 앞의 bike lanes를 가리킵니다."
+   },
+   {
+    "id": "p7-30-4",
+    "type": "추론",
+    "difficulty": 3,
+    "q": "What can be inferred about the program's launch?",
+    "c": [
+     "Some bike lanes will not be ready by June 1.",
+     "Memberships will be free.",
+     "It has been postponed.",
+     "It will be operated by the city."
+    ],
+    "a": 0,
+    "ex": "추가 자전거 도로는 가을에 착공한다고 하므로 6월 1일 개시 시점에는 일부 도로가 없을 것입니다."
+   }
+  ]
+ },
+ {
+  "id": "p7-31",
+  "setType": "single",
+  "title": "Form: expense reimbursement",
+  "docs": [
+   {
+    "kind": "form",
+    "title": "Expense Reimbursement Form — Brightline Consulting",
+    "body": "Employee: Tara Gill | Department: Client Services | Date submitted: April 22\nTrip: Client visit in Denver, April 14–16\n\nExpense | Date | Amount\nAirfare (round trip) | April 14 | $412.00\nHotel (2 nights at $135) | April 14–16 | $270.00\nMeals | April 15 | $64.50\nTaxi | April 16 | $38.00\nClient gift | April 15 | $55.00\nTotal requested | | $839.50\n\nPolicy reminder: Meals are reimbursed up to $60 per day. Gifts to clients are not reimbursable. Receipts must be attached for all items over $25.\nManager's note (Raj Soni, April 24): Approved, with adjustments per policy."
+   }
+  ],
+  "questions": [
+   {
+    "id": "p7-31-1",
+    "type": "주제·목적",
+    "difficulty": 1,
+    "q": "What is the form used for?",
+    "c": [
+     "Requesting repayment of travel costs",
+     "Applying for a trip",
+     "Reporting a client visit",
+     "Booking a hotel"
+    ],
+    "a": 0,
+    "ex": "출장 경비를 환급받기 위한 양식입니다."
+   },
+   {
+    "id": "p7-31-2",
+    "type": "세부 정보",
+    "difficulty": 3,
+    "q": "How much will Ms. Gill most likely be reimbursed?",
+    "c": [
+     "$724.50",
+     "$839.50",
+     "$780.00",
+     "$784.50"
+    ],
+    "a": 2,
+    "ex": "선물 55달러는 환급되지 않고, 식비는 하루 60달러 한도라 64.50달러 중 4.50달러가 초과됩니다. 839.50−55.00−4.50=780.00달러입니다."
+   },
+   {
+    "id": "p7-31-3",
+    "type": "NOT 문제",
+    "difficulty": 2,
+    "q": "What is NOT true about the manager's note?",
+    "c": [
+     "Adjustments were made.",
+     "The trip was rejected.",
+     "It was written by Mr. Soni.",
+     "It is dated April 24."
+    ],
+    "a": 1,
+    "ex": "팀장은 정책에 따른 조정과 함께 승인했으므로 거절되었다는 말은 사실이 아닙니다."
+   }
+  ]
+ },
+ {
+  "id": "p7-32",
+  "setType": "single",
+  "title": "Advertisement for a conference",
+  "docs": [
+   {
+    "kind": "advertisement",
+    "title": "Advertisement",
+    "body": "Register Now for the Midwest Retail Summit!\nSeptember 18–20, Chicago Convention Center\n\nJoin more than 2,000 retail professionals for three days of keynote speeches, hands-on workshops, and networking. This year's topics include e-commerce trends, store design, and customer loyalty.\n\nEarly-bird registration (before August 1): $350. Regular registration: $450. Groups of five or more receive a 15% discount on the registration fee. Student passes are available for $100 with a valid ID.\n\nAttendees staying at the Lakeshore Hotel, the official conference hotel, will receive a complimentary shuttle to the venue. To register, visit midwestretailsummit.example or call 555-0198. Space is limited, so reserve early!"
+   }
+  ],
+  "questions": [
+   {
+    "id": "p7-32-1",
+    "type": "주제·목적",
+    "difficulty": 1,
+    "q": "What is being advertised?",
+    "c": [
+     "A hotel room",
+     "A shopping mall",
+     "A retail store",
+     "A professional conference"
+    ],
+    "a": 3,
+    "ex": "소매업 전문가 대회 참가 등록 광고입니다."
+   },
+   {
+    "id": "p7-32-2",
+    "type": "세부 정보",
+    "difficulty": 3,
+    "q": "How much would a group of five pay for early-bird registration in total?",
+    "c": [
+     "$1,487.50",
+     "$500",
+     "$1,912.50",
+     "$1,750"
+    ],
+    "a": 0,
+    "ex": "early-bird 350달러에 5명이면 1,750달러이며 15% 할인하면 1,487.50달러입니다."
+   },
+   {
+    "id": "p7-32-3",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What do guests at the Lakeshore Hotel receive?",
+    "c": [
+     "A conference pass",
+     "An upgraded room",
+     "A discount on meals",
+     "A free shuttle ride"
+    ],
+    "a": 3,
+    "ex": "공식 호텔 투숙객은 무료 셔틀을 제공받습니다."
+   }
+  ]
+ },
+ {
+  "id": "p7-33",
+  "setType": "single",
+  "title": "Memo about a new policy",
+  "docs": [
+   {
+    "kind": "memo",
+    "title": "Internal Memo",
+    "body": "To: All Staff\nFrom: Naomi Estes, Human Resources\nDate: January 12\nRe: Remote work policy\n\nEffective February 1, employees may work remotely up to two days per week, provided that their supervisors approve a schedule in advance. The policy applies to all full-time staff who have completed at least six months of employment.\n\nTo be eligible, employees must have a reliable internet connection and a quiet workspace. The company will provide a laptop and a headset but will not reimburse home internet costs. Employees working remotely are expected to be available during core hours of 10 A.M. to 3 P.M. and to attend all scheduled video meetings.\n\nPlease submit your proposed schedule to your supervisor by January 26. If you have questions, an information session will be held in the main conference room on January 18 at noon."
+   }
+  ],
+  "questions": [
+   {
+    "id": "p7-33-1",
+    "type": "주제·목적",
+    "difficulty": 1,
+    "q": "What is the purpose of the memo?",
+    "c": [
+     "To change office hours",
+     "To describe a remote work policy",
+     "To announce a new hire",
+     "To request overtime"
+    ],
+    "a": 1,
+    "ex": "재택근무 정책을 설명하는 메모입니다."
+   },
+   {
+    "id": "p7-33-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "Who is eligible for the policy?",
+    "c": [
+     "All employees",
+     "Managers only",
+     "Full-time employees who have worked six months",
+     "New hires"
+    ],
+    "a": 2,
+    "ex": "6개월 이상 근무한 정규직 직원이 대상입니다."
+   },
+   {
+    "id": "p7-33-3",
+    "type": "NOT 문제",
+    "difficulty": 2,
+    "q": "What will the company NOT provide?",
+    "c": [
+     "A laptop",
+     "Reimbursement for internet costs",
+     "A headset",
+     "An information session"
+    ],
+    "a": 1,
+    "ex": "집 인터넷 비용은 환급하지 않습니다."
+   },
+   {
+    "id": "p7-33-4",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What should employees do by January 26?",
+    "c": [
+     "Submit a proposed schedule",
+     "Return their laptops",
+     "Sign a contract",
+     "Attend an information session"
+    ],
+    "a": 0,
+    "ex": "1월 26일까지 감독자에게 희망 일정을 제출해야 합니다."
+   }
+  ]
+ },
+ {
+  "id": "p7-34",
+  "setType": "single",
+  "title": "Conference schedule",
+  "docs": [
+   {
+    "kind": "schedule",
+    "title": "Tech Forum — Day 2 Schedule",
+    "body": "9:00–9:45 | Opening Address: The Future of Cloud Services | Grand Hall\n10:00–11:00 | Workshop A: Cybersecurity Basics | Room 204\n10:00–11:00 | Workshop B: Designing Mobile Apps | Room 205\n11:15–12:15 | Panel: Women in Technology | Grand Hall\n12:15–1:30 | Lunch (provided for registered attendees) | Atrium\n1:30–2:30 | Workshop C: Data Visualization | Room 204\n2:45–3:45 | Closing Keynote: Dr. Emiko Tanaka | Grand Hall\n\nNote: Workshop seating is limited to 40 people and is first-come, first-served. The Grand Hall doors open fifteen minutes before each session. Day 2 attendees must show their badges to enter the Atrium for lunch."
+   }
+  ],
+  "questions": [
+   {
+    "id": "p7-34-1",
+    "type": "세부 정보",
+    "difficulty": 1,
+    "q": "When does lunch begin?",
+    "c": [
+     "2:45",
+     "11:15",
+     "12:15",
+     "1:30"
+    ],
+    "a": 2,
+    "ex": "점심은 12:15에 시작합니다."
+   },
+   {
+    "id": "p7-34-2",
+    "type": "추론",
+    "difficulty": 2,
+    "q": "What is suggested about the workshops?",
+    "c": [
+     "They are open only to speakers.",
+     "They are held in the Grand Hall.",
+     "They cost extra to attend.",
+     "Attendees must choose between two workshops at 10:00."
+    ],
+    "a": 3,
+    "ex": "10시에 Workshop A와 B가 동시에 열리므로 둘 중 하나를 선택해야 합니다."
+   },
+   {
+    "id": "p7-34-3",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What must attendees show to enter the Atrium?",
+    "c": [
+     "A reservation",
+     "Their badges",
+     "Their tickets",
+     "Their lunch vouchers"
+    ],
+    "a": 1,
+    "ex": "점심을 위해 아트리움에 들어가려면 배지를 보여 주어야 합니다."
+   }
+  ]
+ },
+ {
+  "id": "p7-35",
+  "setType": "single",
+  "title": "Flyer for a neighborhood cleanup",
+  "docs": [
+   {
+    "kind": "flyer",
+    "title": "Flyer",
+    "body": "Make Oakridge Shine! Spring Neighborhood Cleanup\nSaturday, April 26 | 9:00 A.M.–12:00 noon | Meet at Oakridge Community Center\n\nJoin your neighbors for a morning of picking up litter, planting flowers, and painting the park benches. All supplies, including gloves and trash bags, will be provided. Volunteers under 16 must be accompanied by an adult.\n\nEveryone who participates will receive a free T-shirt and be invited to a lunch at the center, sponsored by Greta's Bakery. If you'd like to join, please sign up by April 20 at oakridgecleanup.example or call Mr. Delgado at 555-0120. In case of heavy rain, the event will be postponed until May 3."
+   }
+  ],
+  "questions": [
+   {
+    "id": "p7-35-1",
+    "type": "주제·목적",
+    "difficulty": 1,
+    "q": "What is the flyer's purpose?",
+    "c": [
+     "To announce a sale",
+     "To advertise a bakery",
+     "To report a crime",
+     "To recruit volunteers"
+    ],
+    "a": 3,
+    "ex": "동네 청소 행사 자원봉사자를 모집하는 전단입니다."
+   },
+   {
+    "id": "p7-35-2",
+    "type": "NOT 문제",
+    "difficulty": 2,
+    "q": "What is NOT offered to participants?",
+    "c": [
+     "A lunch",
+     "Gloves and trash bags",
+     "Transportation to the center",
+     "A free T-shirt"
+    ],
+    "a": 2,
+    "ex": "교통편 제공은 언급되지 않았습니다. 티셔츠, 점심, 장갑과 쓰레기봉투는 모두 제공됩니다."
+   },
+   {
+    "id": "p7-35-3",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What will happen if it rains heavily?",
+    "c": [
+     "The cleanup will be postponed.",
+     "The cleanup will move indoors.",
+     "The center will close.",
+     "Lunch will be canceled."
+    ],
+    "a": 0,
+    "ex": "폭우가 오면 5월 3일로 연기됩니다."
+   }
+  ]
+ },
+ {
+  "id": "p7-36",
+  "setType": "single",
+  "title": "Text messages between coworkers",
+  "docs": [
+   {
+    "kind": "text messages",
+    "title": "Text message chain",
+    "body": "Dylan Cho (4:40 P.M.): Are you still at the office? I'm at the airport, and I just realized I left my laptop charger on my desk.\nAva Brooks (4:42 P.M.): I'm here until six. I can see it. Do you want me to mail it?\nDylan Cho (4:44 P.M.): The conference starts tomorrow at nine, and I'll be on a train tonight. It won't arrive in time.\nAva Brooks (4:45 P.M.): Hmm. What if I take it to the airport? I live near there.\nDylan Cho (4:46 P.M.): Really? I'm not taking off until 8:15, so there's time.\nAva Brooks (4:47 P.M.): It's no trouble. I'll leave at 5:00 and be there by 5:45. Which terminal?\nDylan Cho (4:49 P.M.): Terminal 2, near the information desk. You're a lifesaver!"
+   }
+  ],
+  "questions": [
+   {
+    "id": "p7-36-1",
+    "type": "세부 정보",
+    "difficulty": 1,
+    "q": "Where is Mr. Cho now?",
+    "c": [
+     "At his office",
+     "At a conference",
+     "On a train",
+     "At an airport"
+    ],
+    "a": 3,
+    "ex": "Cho는 지금 공항에 있다고 말합니다."
+   },
+   {
+    "id": "p7-36-2",
+    "type": "의도 파악",
+    "difficulty": 3,
+    "q": "At 4:46 P.M., why does Mr. Cho write, \"Really?\"",
+    "c": [
+     "He is surprised by Ms. Brooks's offer.",
+     "He is asking for more information.",
+     "He is disappointed.",
+     "He doubts that the charger is on his desk."
+    ],
+    "a": 0,
+    "ex": "직접 공항으로 가져다주겠다는 제안에 놀라고 고마워하는 반응입니다."
+   },
+   {
+    "id": "p7-36-3",
+    "type": "추론",
+    "difficulty": 3,
+    "q": "What is implied about Ms. Brooks?",
+    "c": [
+     "She works in a different city.",
+     "She is traveling with Mr. Cho.",
+     "She lives near the airport.",
+     "She is attending the conference."
+    ],
+    "a": 2,
+    "ex": "공항 근처에 산다고 직접 말합니다."
+   }
+  ]
+ },
+ {
+  "id": "p7-37",
+  "setType": "single",
+  "title": "Letter from a landlord",
+  "docs": [
+   {
+    "kind": "letter",
+    "title": "Letter",
+    "body": "Parkview Residences\n44 Elm Street\n\nApril 3\n\nDear Mr. Haddad,\n\nThank you for your recent inquiry about renewing your lease, which expires on June 30. We would be delighted to have you stay. Please note that, due to rising maintenance costs, the monthly rent for a one-year renewal will increase from $1,250 to $1,325. [1]\n\nIf you prefer a longer commitment, we are offering a two-year renewal at a reduced rate of $1,290 per month. [2] This option also includes a free upgrade of your kitchen appliances, which will be installed in August. [3]\n\nTo accept either offer, please sign and return the enclosed renewal form by May 15. [4] If you decide not to renew, we ask that you give written notice by that date as well. Please do not hesitate to contact me with any questions.\n\nSincerely,\nMarcus Webb\nProperty Manager"
+   }
+  ],
+  "questions": [
+   {
+    "id": "p7-37-1",
+    "type": "주제·목적",
+    "difficulty": 1,
+    "q": "What is the main purpose of the letter?",
+    "c": [
+     "To end a lease",
+     "To explain lease renewal options",
+     "To announce a rent reduction",
+     "To report a maintenance problem"
+    ],
+    "a": 1,
+    "ex": "임대 갱신 조건을 안내하는 편지입니다."
+   },
+   {
+    "id": "p7-37-2",
+    "type": "세부 정보",
+    "difficulty": 3,
+    "q": "How much would Mr. Haddad pay in total for the first year under the one-year renewal?",
+    "c": [
+     "$15,480",
+     "$15,900",
+     "$1,325",
+     "$15,000"
+    ],
+    "a": 1,
+    "ex": "1년 갱신 월세는 1,325달러이므로 12개월이면 15,900달러입니다. 15,480달러는 2년 갱신 요금(1,290달러)으로 계산한 값입니다."
+   },
+   {
+    "id": "p7-37-3",
+    "type": "문장 삽입",
+    "difficulty": 3,
+    "q": "In which position marked [1], [2], [3], or [4] does the following sentence best fit? \"That is $35 less per month than the one-year option.\"",
+    "c": [
+     "[1]",
+     "[2]",
+     "[3]",
+     "[4]"
+    ],
+    "a": 1,
+    "ex": "문장 삽입 문제: That은 바로 앞 문장의 2년 갱신 요금(1,290달러)을 가리키며, 앞서 나온 1년 갱신 요금(1,325달러)과 비교하는 문장이므로 [2]가 알맞습니다."
+   },
+   {
+    "id": "p7-37-4",
+    "type": "동의어",
+    "difficulty": 2,
+    "q": "The word \"inquiry\" in paragraph 1 is closest in meaning to",
+    "c": [
+     "question",
+     "complaint",
+     "payment",
+     "visit"
+    ],
+    "a": 0,
+    "ex": "inquiry는 문의, 즉 question에 가깝습니다."
+   }
+  ]
+ },
+ {
+  "id": "p7-38",
+  "setType": "single",
+  "title": "Article on a bakery expansion",
+  "docs": [
+   {
+    "kind": "article",
+    "title": "Local Bakery Rises to the Occasion",
+    "body": "When Sofia Marin opened Marin's Bakery in a tiny storefront eight years ago, she baked everything herself. Today, the shop employs eleven people and supplies bread to more than forty restaurants in the region. [1] Next month, Ms. Marin will open a second location in the Riverside Mall, which she says will help her reach a new group of customers.\n\n\"A lot of people have asked us to open somewhere more convenient,\" she said. [2] The new shop will feature a café area with twenty seats and a window that allows customers to watch bakers at work.\n\nThe expansion has not been without challenges. Ms. Marin had to postpone the opening by two months when a delay in equipment delivery left the kitchen unfinished. [3] She also needs to hire six more bakers, and she plans to hold a hiring event on the 9th. [4] \"Finding good people is the hardest part,\" she said."
+   }
+  ],
+  "questions": [
+   {
+    "id": "p7-38-1",
+    "type": "주제·목적",
+    "difficulty": 1,
+    "q": "What is the article mainly about?",
+    "c": [
+     "A baking contest",
+     "A mall renovation",
+     "A restaurant closing",
+     "A bakery's expansion"
+    ],
+    "a": 3,
+    "ex": "빵집의 2호점 개점 소식입니다."
+   },
+   {
+    "id": "p7-38-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What caused the delay in the opening?",
+    "c": [
+     "A lease dispute",
+     "A lack of bakers",
+     "Late equipment delivery",
+     "Poor weather"
+    ],
+    "a": 2,
+    "ex": "주방 장비 배송이 늦어 개점을 두 달 미뤘습니다."
+   },
+   {
+    "id": "p7-38-3",
+    "type": "문장 삽입",
+    "difficulty": 3,
+    "q": "In which position marked [1], [2], [3], or [4] does the following sentence best fit? \"The mall is a short walk from the train station and has ample parking.\"",
+    "c": [
+     "[1]",
+     "[2]",
+     "[3]",
+     "[4]"
+    ],
+    "a": 1,
+    "ex": "문장 삽입 문제: 사람들이 더 편한 곳을 요청했다는 발언 바로 뒤에서 '역에서 가깝고 주차 공간이 넉넉하다'는 설명이 그 이유를 뒷받침합니다. 따라서 [2]가 알맞습니다."
+   },
+   {
+    "id": "p7-38-4",
+    "type": "추론",
+    "difficulty": 3,
+    "q": "What can be inferred about Ms. Marin?",
+    "c": [
+     "She plans to hire additional staff.",
+     "She will close her first shop.",
+     "She sells bread online.",
+     "She has opened many bakeries."
+    ],
+    "a": 0,
+    "ex": "여섯 명의 제빵사를 더 뽑을 계획이므로 추가 인력을 고용하려 합니다."
+   }
+  ]
+ },
+ {
+  "id": "p7-39",
+  "setType": "single",
+  "title": "Online chat between colleagues",
+  "docs": [
+   {
+    "kind": "chat",
+    "title": "Team chat",
+    "body": "Marta Kovac [10:31 A.M.]: Has anyone finished the revisions to the client proposal? I need to send it by noon.\nBen Wu [10:33 A.M.]: I've done the pricing section, but I'm waiting for the final numbers from Finance.\nMarta Kovac [10:34 A.M.]: Can you call them? They usually respond faster to phone calls.\nBen Wu [10:36 A.M.]: Already did. Marcia said she'd send them by 11.\nPriya Rao [10:38 A.M.]: I can proofread the whole document once the numbers are in. I'm free after 11:15.\nMarta Kovac [10:39 A.M.]: That would be perfect, Priya. It's tight, but we should make it.\nBen Wu [10:41 A.M.]: I'll update the file name to \"Final_v2\" when I'm done so you know which one to review."
+   }
+  ],
+  "questions": [
+   {
+    "id": "p7-39-1",
+    "type": "주제·목적",
+    "difficulty": 1,
+    "q": "What are the writers working on?",
+    "c": [
+     "A hiring plan",
+     "A new website",
+     "A budget meeting",
+     "A client proposal"
+    ],
+    "a": 3,
+    "ex": "고객 제안서를 마무리하는 중입니다."
+   },
+   {
+    "id": "p7-39-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "Why is Mr. Wu waiting?",
+    "c": [
+     "His computer is being repaired.",
+     "He cannot open the file.",
+     "He needs figures from Finance.",
+     "He is on a call."
+    ],
+    "a": 2,
+    "ex": "재무팀의 최종 수치를 기다리고 있습니다."
+   },
+   {
+    "id": "p7-39-3",
+    "type": "의도 파악",
+    "difficulty": 3,
+    "q": "At 10:39 A.M., what does Ms. Kovac imply when she writes, \"It's tight, but we should make it\"?",
+    "c": [
+     "She will ask Finance to hurry.",
+     "She thinks they can meet the deadline.",
+     "She is unhappy with the proposal.",
+     "She wants to extend the deadline."
+    ],
+    "a": 1,
+    "ex": "시간이 빠듯하지만 마감을 맞출 수 있을 것이라는 뜻입니다."
+   },
+   {
+    "id": "p7-39-4",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What will Mr. Wu do after finishing his work?",
+    "c": [
+     "Send the proposal",
+     "Rename the file",
+     "Proofread the document",
+     "Call Marcia"
+    ],
+    "a": 1,
+    "ex": "끝나면 파일 이름을 'Final_v2'로 바꾸겠다고 합니다."
+   }
+  ]
+ },
+ {
+  "id": "p7-40",
+  "setType": "single",
+  "title": "Product page and warranty",
+  "docs": [
+   {
+    "kind": "web page",
+    "title": "Aurora Blender Pro — Product Information",
+    "body": "The Aurora Blender Pro features a 1,200-watt motor, a 64-ounce glass pitcher, and six preset programs for smoothies, soups, and frozen desserts. The pitcher is dishwasher safe, and the blades are made of hardened stainless steel.\n\nPrice: $149. Free shipping on orders over $100.\n\nWarranty: Every Aurora product is covered by a five-year limited warranty against defects in materials and workmanship. The warranty does not cover damage caused by misuse, such as blending hot liquids in the pitcher without venting the lid. To make a claim, register your product within 30 days of purchase at aurora-home.example and keep your receipt. Replacement parts, including pitchers and lids, can be purchased separately."
+   }
+  ],
+  "questions": [
+   {
+    "id": "p7-40-1",
+    "type": "세부 정보",
+    "difficulty": 1,
+    "q": "What is the price of the blender?",
+    "c": [
+     "$1,200",
+     "$100",
+     "$64",
+     "$149"
+    ],
+    "a": 3,
+    "ex": "가격은 149달러입니다."
+   },
+   {
+    "id": "p7-40-2",
+    "type": "NOT 문제",
+    "difficulty": 2,
+    "q": "What is NOT mentioned about the blender?",
+    "c": [
+     "The blades are stainless steel.",
+     "It has six preset programs.",
+     "It comes in several colors.",
+     "The pitcher is glass."
+    ],
+    "a": 2,
+    "ex": "색상 종류는 언급되지 않았습니다."
+   },
+   {
+    "id": "p7-40-3",
+    "type": "세부 정보",
+    "difficulty": 3,
+    "q": "What is a requirement for making a warranty claim?",
+    "c": [
+     "Registering the product within 30 days",
+     "Using only cold liquids",
+     "Replacing the pitcher",
+     "Buying from the official website"
+    ],
+    "a": 0,
+    "ex": "보증 청구를 위해 구입 후 30일 이내 제품 등록과 영수증 보관이 필요합니다."
+   }
+  ]
+ },
+ {
+  "id": "p7-41",
+  "setType": "single",
+  "title": "Advertisement for language courses",
+  "docs": [
+   {
+    "kind": "advertisement",
+    "title": "Advertisement",
+    "body": "Open Doors Language Institute — Spring Registration Now Open!\n\nLearn Spanish, French, Japanese, or Korean with certified native-speaking instructors. Classes are held twice a week in the evening, and each session lasts eight weeks. Class sizes are limited to ten students.\n\nTuition: $320 per session, which includes all course materials. Students who register for two sessions at once receive a $50 discount on the second session. Business professionals can also take advantage of our private lessons, which are scheduled at your convenience, either at our downtown office or at your workplace.\n\nNot sure which level is right for you? Take our free online placement test at opendoors.example. Register by March 10 and receive a free pocket dictionary."
+   }
+  ],
+  "questions": [
+   {
+    "id": "p7-41-1",
+    "type": "주제·목적",
+    "difficulty": 1,
+    "q": "What is being advertised?",
+    "c": [
+     "Language classes",
+     "A translation service",
+     "A study-abroad program",
+     "A bookstore"
+    ],
+    "a": 0,
+    "ex": "외국어 강좌 등록을 광고합니다."
+   },
+   {
+    "id": "p7-41-2",
+    "type": "세부 정보",
+    "difficulty": 3,
+    "q": "How much would a student pay to register for two sessions at once?",
+    "c": [
+     "$270",
+     "$590",
+     "$640",
+     "$550"
+    ],
+    "a": 1,
+    "ex": "첫 학기 320달러, 두 번째 학기 320−50=270달러이므로 총 590달러입니다."
+   },
+   {
+    "id": "p7-41-3",
+    "type": "NOT 문제",
+    "difficulty": 2,
+    "q": "What is NOT mentioned about the private lessons?",
+    "c": [
+     "They are for business professionals.",
+     "They can be held at a workplace.",
+     "They are held in the evening only.",
+     "They are scheduled flexibly."
+    ],
+    "a": 2,
+    "ex": "저녁에만 열린다는 말은 없습니다. 정규 수업이 저녁에 열리는 것입니다."
+   }
+  ]
+ },
+ {
+  "id": "p7-42",
+  "setType": "multi",
+  "title": "Email: request for a reference",
+  "docs": [
+   {
+    "kind": "email",
+    "title": "Email",
+    "body": "To: Dr. Susan Kwon\nFrom: Peter Alvarado\nSubject: Reference request\nDate: February 8\n\nDear Dr. Kwon,\n\nI hope you are well. I am writing to ask whether you would be willing to serve as a reference for my application to the Master of Public Health program at Carlton University. As you may remember, I worked as your research assistant for two semesters, during which I helped analyze data for your study on nutrition in elementary schools.\n\nThe application deadline is March 15, and the university requires that references submit their letters directly through an online portal. If you agree, I will send you the link and a summary of my accomplishments to help you write the letter. I understand that you have a busy schedule, so please let me know if you would rather decline.\n\nThank you very much for considering my request.\n\nSincerely,\nPeter Alvarado"
+   },
+   {
+    "kind": "email",
+    "title": "Reply",
+    "body": "To: Peter Alvarado\nFrom: Dr. Susan Kwon\nSubject: RE: Reference request\nDate: February 9\n\nDear Peter,\n\nI would be happy to write a letter for you. You were an exceptional assistant. Please send the link as soon as you can, since I will be traveling to a conference from February 20 to March 2. I would like to submit the letter before I leave.\n\nBest,\nSusan Kwon"
+   }
+  ],
+  "questions": [
+   {
+    "id": "p7-42-1",
+    "type": "주제·목적",
+    "difficulty": 1,
+    "q": "Why did Mr. Alvarado write to Dr. Kwon?",
+    "c": [
+     "To thank her for a gift",
+     "To apply for a research position",
+     "To invite her to a conference",
+     "To ask her to write a reference"
+    ],
+    "a": 3,
+    "ex": "대학원 지원을 위한 추천서를 부탁하는 이메일입니다."
+   },
+   {
+    "id": "p7-42-2",
+    "type": "복수 지문 연계",
+    "difficulty": 2,
+    "q": "What will Mr. Alvarado most likely send to Dr. Kwon next?",
+    "c": [
+     "A copy of his transcript",
+     "A link to the portal and a summary of his accomplishments",
+     "A registration form for the conference",
+     "A draft of the reference letter"
+    ],
+    "a": 1,
+    "ex": "첫 이메일에서 승낙하면 링크와 업적 요약을 보내겠다고 했고, 답장에서 Kwon이 링크를 빨리 보내 달라고 했습니다."
+   },
+   {
+    "id": "p7-42-3",
+    "type": "복수 지문 연계",
+    "difficulty": 3,
+    "q": "Before which date does Dr. Kwon want to submit the letter?",
+    "c": [
+     "March 15",
+     "March 2",
+     "February 20",
+     "February 9"
+    ],
+    "a": 2,
+    "ex": "답장에서 2월 20일부터 학회 출장이라 그 전에 제출하고 싶다고 했습니다. 3월 15일은 지원 마감일입니다."
+   },
+   {
+    "id": "p7-42-4",
+    "type": "세부 정보",
+    "difficulty": 1,
+    "q": "What did Mr. Alvarado do for Dr. Kwon?",
+    "c": [
+     "He edited her book.",
+     "He taught a class.",
+     "He organized a conference.",
+     "He helped analyze research data."
+    ],
+    "a": 3,
+    "ex": "첫 이메일에서 2학기 동안 영양 연구의 데이터 분석을 도왔다고 합니다."
+   },
+   {
+    "id": "p7-42-5",
+    "type": "동의어",
+    "difficulty": 2,
+    "q": "The word \"serve\" in paragraph 1 of the first email is closest in meaning to",
+    "c": [
+     "act",
+     "provide",
+     "wait",
+     "attend"
+    ],
+    "a": 0,
+    "ex": "serve as a reference는 추천인 역할을 하다, 즉 act의 뜻입니다."
+   }
+  ]
+ },
+ {
+  "id": "p7-43",
+  "setType": "multi",
+  "title": "Ad and email: office space rental",
+  "docs": [
+   {
+    "kind": "advertisement",
+    "title": "Advertisement",
+    "body": "Office Space Available — Granite Tower, Downtown\nSuite 1204: 900 sq. ft., two private offices and an open work area. $2,800/month.\nSuite 1410: 1,500 sq. ft., five offices, a conference room, and a kitchenette. $4,500/month.\nBoth suites include high-speed internet and 24-hour security. Parking is available in the garage for $90 per space per month. Leases are available for one or two years. Contact Dana Whitfield at 555-0172 to arrange a viewing."
+   },
+   {
+    "kind": "email",
+    "title": "Email",
+    "body": "To: Dana Whitfield\nFrom: Oliver Grant, Brightpath Accounting\nSubject: Viewing request\nDate: May 6\n\nDear Ms. Whitfield,\n\nOur firm currently has eight employees and plans to grow by about four over the next year. We need a space with a meeting room, and we require parking for six vehicles. Our budget is $5,000 per month for rent, not including parking. Could we see the more suitable of your two suites on Thursday afternoon?\n\nBest regards,\nOliver Grant"
+   }
+  ],
+  "questions": [
+   {
+    "id": "p7-43-1",
+    "type": "주제·목적",
+    "difficulty": 1,
+    "q": "Why did Mr. Grant write the email?",
+    "c": [
+     "To advertise his firm",
+     "To cancel a lease",
+     "To arrange a viewing",
+     "To negotiate a price"
+    ],
+    "a": 2,
+    "ex": "사무실 공간을 보러 가고 싶다는 요청입니다."
+   },
+   {
+    "id": "p7-43-2",
+    "type": "복수 지문 연계",
+    "difficulty": 3,
+    "q": "Which suite will Mr. Grant most likely want to see?",
+    "c": [
+     "Suite 1204",
+     "Both suites",
+     "Neither suite",
+     "Suite 1410"
+    ],
+    "a": 3,
+    "ex": "회의실이 필요하고 예산 5,000달러 이내이며 직원 12명 규모를 수용해야 하므로 회의실이 있는 Suite 1410이 적합합니다."
+   },
+   {
+    "id": "p7-43-3",
+    "type": "복수 지문 연계",
+    "difficulty": 3,
+    "q": "How much will Mr. Grant's firm pay per month for the suite and parking, based on his needs?",
+    "c": [
+     "$5,040",
+     "$4,500",
+     "$4,590",
+     "$5,000"
+    ],
+    "a": 0,
+    "ex": "Suite 1410 4,500달러에 주차 6대 90×6=540달러를 더해 5,040달러입니다."
+   },
+   {
+    "id": "p7-43-4",
+    "type": "NOT 문제",
+    "difficulty": 2,
+    "q": "What is NOT a feature of Suite 1204?",
+    "c": [
+     "High-speed internet",
+     "A conference room",
+     "Two private offices",
+     "24-hour security"
+    ],
+    "a": 1,
+    "ex": "Suite 1204에는 개인 사무실 두 개, 개방형 업무 공간, 인터넷, 보안이 있지만 회의실은 Suite 1410에만 있습니다."
+   },
+   {
+    "id": "p7-43-5",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What does Mr. Grant say about his firm?",
+    "c": [
+     "It is planning to expand.",
+     "It is relocating overseas.",
+     "It is closing an office.",
+     "It is hiring a lawyer."
+    ],
+    "a": 0,
+    "ex": "앞으로 1년간 약 네 명 증원할 계획입니다."
+   }
+  ]
+ },
+ {
+  "id": "p7-44",
+  "setType": "multi",
+  "title": "Chat transcript and shipping notice",
+  "docs": [
+   {
+    "kind": "notice",
+    "title": "Shipping Notice — Evergreen Books",
+    "body": "Order #55218 has shipped!\n\nItems: 3 hardcover books, 1 audiobook (digital download)\nCarrier: Swift Parcel | Tracking: SP-338120\nEstimated delivery: Thursday, October 9\n\nPlease note that the digital audiobook is available immediately in your account library. Orders can be returned within 30 days of delivery. Return shipping is free for defective items; otherwise, a $4.95 fee will be deducted from your refund."
+   },
+   {
+    "kind": "chat",
+    "title": "Online chat",
+    "body": "Customer Service — Evergreen Books\nYolanda Reyes (October 10, 11:02 A.M.): Hi, my order hasn't arrived yet, and the tracking page says it was delivered to the wrong address.\nAgent Tom (11:04 A.M.): I'm sorry about that. Could you confirm the address on your order?\nYolanda Reyes (11:05 A.M.): 22 Linden Court. The tracking says 22 Linden Road.\nAgent Tom (11:08 A.M.): I see the error. It was a typing mistake on our end. I'll contact Swift Parcel to redirect it, which may take two days. Or I can send a replacement today with express shipping.\nYolanda Reyes (11:09 A.M.): A replacement, please. I need one of the books for a class on Monday.\nAgent Tom (11:11 A.M.): Done. You'll receive a new tracking number by email within the hour. You don't need to return the first package if it arrives."
+   }
+  ],
+  "questions": [
+   {
+    "id": "p7-44-1",
+    "type": "세부 정보",
+    "difficulty": 1,
+    "q": "What type of item can customers access immediately?",
+    "c": [
+     "The hardcover books",
+     "The audiobook",
+     "A magazine",
+     "A gift card"
+    ],
+    "a": 1,
+    "ex": "디지털 오디오북은 즉시 계정 라이브러리에서 이용할 수 있습니다."
+   },
+   {
+    "id": "p7-44-2",
+    "type": "복수 지문 연계",
+    "difficulty": 3,
+    "q": "What was the original estimated delivery date?",
+    "c": [
+     "October 10",
+     "October 12",
+     "October 13",
+     "October 9"
+    ],
+    "a": 3,
+    "ex": "배송 안내에 예상 도착일이 10월 9일(목)로 되어 있습니다."
+   },
+   {
+    "id": "p7-44-3",
+    "type": "복수 지문 연계",
+    "difficulty": 3,
+    "q": "What caused the problem with Ms. Reyes's order?",
+    "c": [
+     "The carrier lost the package.",
+     "The books were out of stock.",
+     "An address was entered incorrectly.",
+     "Her payment was declined."
+    ],
+    "a": 2,
+    "ex": "상점이 주소를 Linden Road로 잘못 입력한 것이 원인입니다."
+   },
+   {
+    "id": "p7-44-4",
+    "type": "의도 파악",
+    "difficulty": 3,
+    "q": "At 11:09 A.M., why does Ms. Reyes write, \"I need one of the books for a class on Monday\"?",
+    "c": [
+     "To request a refund",
+     "To explain why she prefers a replacement",
+     "To cancel her order",
+     "To report a damaged book"
+    ],
+    "a": 1,
+    "ex": "빨리 받아야 하는 이유를 들어 교환 발송을 선택한 이유를 설명하는 것입니다."
+   },
+   {
+    "id": "p7-44-5",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What does Agent Tom say about the first package?",
+    "c": [
+     "It has already been redirected.",
+     "It will be refunded automatically.",
+     "It must be sent back within 30 days.",
+     "It does not need to be returned if it arrives."
+    ],
+    "a": 3,
+    "ex": "Tom은 첫 번째 소포가 도착하더라도 반품할 필요가 없다고 말합니다."
+   }
+  ]
+ },
+ {
+  "id": "p7-45",
+  "setType": "multi",
+  "title": "Job posting and cover letter",
+  "docs": [
+   {
+    "kind": "job posting",
+    "title": "Job Opening: Marketing Coordinator — Zenith Outdoor Gear",
+    "body": "Zenith Outdoor Gear is looking for a marketing coordinator to join our team in Portland. The coordinator will manage social media accounts, assist with email campaigns, and help plan trade-show appearances.\n\nRequired: A bachelor's degree in marketing; one year of experience in digital marketing; proficiency in photo-editing software.\nPreferred: Familiarity with outdoor sports, bilingual skills (Spanish).\nSalary range: $48,000–$55,000. To apply, send a cover letter and résumé to careers@zenith.example by June 30."
+   },
+   {
+    "kind": "letter",
+    "title": "Cover Letter",
+    "body": "June 12\n\nDear Hiring Manager,\n\nI am writing to apply for the marketing coordinator position. I recently completed my bachelor's degree in communications, and I have spent the past eighteen months as a social media assistant for a regional hiking club, where I grew our following by 40 percent. I am also skilled in photo-editing software and fluent in Spanish. I do not hold a degree in marketing, but I completed a certificate in digital marketing last year.\n\nI have been an avid hiker for over ten years and would be thrilled to work for a company whose products I use myself. Thank you for your consideration.\n\nSincerely,\nClara Montes"
+   }
+  ],
+  "questions": [
+   {
+    "id": "p7-45-1",
+    "type": "주제·목적",
+    "difficulty": 1,
+    "q": "Why did Ms. Montes write the letter?",
+    "c": [
+     "To apply for a job",
+     "To accept an offer",
+     "To decline an interview",
+     "To ask about a salary"
+    ],
+    "a": 0,
+    "ex": "마케팅 코디네이터 직무에 지원하려고 썼습니다."
+   },
+   {
+    "id": "p7-45-2",
+    "type": "복수 지문 연계",
+    "difficulty": 3,
+    "q": "Which requirement in the posting does Ms. Montes not meet?",
+    "c": [
+     "Application by the deadline",
+     "Photo-editing skills",
+     "A degree in marketing",
+     "Experience in digital marketing"
+    ],
+    "a": 2,
+    "ex": "그녀는 마케팅 학위가 아닌 커뮤니케이션 학위를 갖고 있습니다."
+   },
+   {
+    "id": "p7-45-3",
+    "type": "복수 지문 연계",
+    "difficulty": 2,
+    "q": "Which preferred qualification does Ms. Montes have?",
+    "c": [
+     "A marketing degree",
+     "Experience in trade shows",
+     "A management background",
+     "Fluency in Spanish"
+    ],
+    "a": 3,
+    "ex": "공고의 우대 사항에 스페인어 이중 언어 능력이 있고, 편지에서 스페인어에 유창하다고 밝혔습니다."
+   },
+   {
+    "id": "p7-45-4",
+    "type": "동의어",
+    "difficulty": 2,
+    "q": "The word \"following\" in paragraph 1 of the letter is closest in meaning to",
+    "c": [
+     "audience",
+     "direction",
+     "schedule",
+     "consequence"
+    ],
+    "a": 0,
+    "ex": "social media following은 팔로워, 즉 audience를 뜻합니다."
+   },
+   {
+    "id": "p7-45-5",
+    "type": "추론",
+    "difficulty": 3,
+    "q": "What can be inferred about Ms. Montes's application?",
+    "c": [
+     "It included a salary request.",
+     "It was sent after the deadline.",
+     "It was sent before the deadline.",
+     "It was sent by mail."
+    ],
+    "a": 2,
+    "ex": "편지 날짜는 6월 12일이고 마감은 6월 30일이므로 마감 전에 보냈습니다."
+   }
+  ]
+ },
+ {
+  "id": "p7-46",
+  "setType": "multi",
+  "title": "Memo and survey results",
+  "docs": [
+   {
+    "kind": "memo",
+    "title": "Memo",
+    "body": "To: Department Heads\nFrom: Wendell Price, Facilities\nDate: March 4\nRe: Office temperature survey\n\nLast month, we surveyed all 120 employees about office temperature. The results are attached below. Based on the responses, we plan to adjust the thermostat settings starting March 18. Please share this information with your teams and ask them to send any additional feedback by March 11."
+   },
+   {
+    "kind": "table",
+    "title": "Survey Results — Number of Employees",
+    "body": "Floor | Too Cold | Comfortable | Too Warm\n1st Floor | 12 | 18 | 10\n2nd Floor | 5 | 20 | 15\n3rd Floor | 28 | 10 | 2\nTotal | 45 | 48 | 27\n\nThe facilities team will start with the floor that has the highest number of complaints about the cold. The survey also showed that 60 percent of respondents would like the option to adjust the temperature at their own desks."
+   }
+  ],
+  "questions": [
+   {
+    "id": "p7-46-1",
+    "type": "주제·목적",
+    "difficulty": 2,
+    "q": "What is the memo mainly about?",
+    "c": [
+     "Installing new desks",
+     "Adjusting office temperatures",
+     "Hiring facilities staff",
+     "Moving to a new office"
+    ],
+    "a": 1,
+    "ex": "설문 결과를 바탕으로 온도 설정을 조정하려는 메모입니다."
+   },
+   {
+    "id": "p7-46-2",
+    "type": "복수 지문 연계",
+    "difficulty": 3,
+    "q": "Which floor will the facilities team address first?",
+    "c": [
+     "1st Floor",
+     "All floors at once",
+     "2nd Floor",
+     "3rd Floor"
+    ],
+    "a": 3,
+    "ex": "너무 춥다는 불만이 가장 많은(28명) 3층부터 시작합니다."
+   },
+   {
+    "id": "p7-46-3",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "By what date should employees send more feedback?",
+    "c": [
+     "March 4",
+     "March 18",
+     "March 11",
+     "March 25"
+    ],
+    "a": 2,
+    "ex": "3월 11일까지 추가 의견을 보내 달라고 합니다."
+   },
+   {
+    "id": "p7-46-4",
+    "type": "복수 지문 연계",
+    "difficulty": 3,
+    "q": "How many employees said they were too warm on the second floor?",
+    "c": [
+     "15",
+     "20",
+     "5",
+     "27"
+    ],
+    "a": 0,
+    "ex": "표에서 2층의 'Too Warm'은 15명입니다. 27명은 전체 합계입니다."
+   },
+   {
+    "id": "p7-46-5",
+    "type": "NOT 문제",
+    "difficulty": 2,
+    "q": "What is NOT stated in the survey results?",
+    "c": [
+     "Many employees are too cold on the 3rd floor.",
+     "Employees want to work from home.",
+     "The total number of respondents is 120.",
+     "Some employees want desk-level control."
+    ],
+    "a": 1,
+    "ex": "재택근무 희망은 언급되지 않았습니다."
+   }
+  ]
+ },
+ {
+  "id": "p7-47",
+  "setType": "multi",
+  "title": "Seminar announcement, registration form, and confirmation",
+  "docs": [
+   {
+    "kind": "notice",
+    "title": "Announcement",
+    "body": "Hartwell Chamber of Commerce — Small Business Finance Seminar\nSaturday, May 17, 9:00 A.M.–3:00 P.M., Hartwell Community College, Room 112\n\nLearn how to manage cash flow, apply for loans, and prepare for tax season. Speakers include financial adviser Gloria Hess and banker Tim Nolan. Fee: $60 for Chamber members, $90 for non-members. Lunch is included. Register by May 9; seats are limited to 80. Registrants may request vegetarian meals on the registration form."
+   },
+   {
+    "kind": "form",
+    "title": "Registration Form",
+    "body": "Name: Raymond Ishii | Business: Ishii Tailoring\nMember of Chamber of Commerce: Yes (ID 3382)\nNumber attending: 2 (Raymond Ishii, Keiko Ishii)\nMeal preference: 1 regular, 1 vegetarian\nPayment method: Credit card\nSpecial requests: Keiko uses a wheelchair and will need an accessible entrance.\nDate submitted: May 3"
+   },
+   {
+    "kind": "email",
+    "title": "Confirmation Email",
+    "body": "To: Raymond Ishii\nFrom: Hartwell Chamber of Commerce\nDate: May 4\nSubject: Registration confirmed\n\nThank you for registering. Your total of $120 has been charged to your card. Please note that the building's main entrance has steps, so we have arranged for you to use the east entrance, which has a ramp. A staff member will meet you there at 8:45 A.M. Parking is free in Lot C. If you need to cancel, please do so by May 12 for a full refund."
+   }
+  ],
+  "questions": [
+   {
+    "id": "p7-47-1",
+    "type": "주제·목적",
+    "difficulty": 1,
+    "q": "What is the purpose of the first document?",
+    "c": [
+     "To request payment",
+     "To promote a seminar",
+     "To announce a cancellation",
+     "To describe a loan program"
+    ],
+    "a": 1,
+    "ex": "소규모 사업자 금융 세미나를 홍보하는 안내문입니다."
+   },
+   {
+    "id": "p7-47-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What is indicated about the seminar?",
+    "c": [
+     "It is held at a bank.",
+     "It lasts two days.",
+     "Parking costs $5.",
+     "Lunch is provided."
+    ],
+    "a": 3,
+    "ex": "점심이 포함되어 있다고 명시되어 있습니다."
+   },
+   {
+    "id": "p7-47-3",
+    "type": "복수 지문 연계",
+    "difficulty": 3,
+    "q": "Why was Mr. Ishii charged $120?",
+    "c": [
+     "He is a Chamber member registering two people.",
+     "He ordered extra meals.",
+     "He is a non-member registering one person.",
+     "He paid a late fee."
+    ],
+    "a": 0,
+    "ex": "회원 요금 60달러에 2명이므로 120달러입니다. 비회원 요금(90달러)이면 180달러였을 것입니다."
+   },
+   {
+    "id": "p7-47-4",
+    "type": "복수 지문 연계",
+    "difficulty": 2,
+    "q": "How did the Chamber respond to Ms. Ishii's special request?",
+    "c": [
+     "It changed the seminar room.",
+     "It canceled the lunch.",
+     "It arranged a ramp entrance and a greeter.",
+     "It reduced her fee."
+    ],
+    "a": 2,
+    "ex": "확인 이메일에서 경사로가 있는 동쪽 출입구와 8시 45분에 맞이할 직원을 마련했다고 합니다."
+   },
+   {
+    "id": "p7-47-5",
+    "type": "NOT 문제",
+    "difficulty": 2,
+    "q": "What is NOT mentioned in the confirmation email?",
+    "c": [
+     "A vegetarian meal costs extra.",
+     "A staff member will meet the guests.",
+     "A full refund is possible until May 12.",
+     "Parking is free in Lot C."
+    ],
+    "a": 0,
+    "ex": "채식 식사의 추가 요금은 언급되지 않았습니다. 나머지는 모두 이메일에 있는 내용입니다."
+   }
+  ]
+ },
+ {
+  "id": "p7-48",
+  "setType": "multi",
+  "title": "Press release, article, and customer email on a store opening",
+  "docs": [
+   {
+    "kind": "press release",
+    "title": "Press Release",
+    "body": "Verde Market to Open Third Location in Eastfield\nVerde Market, the regional grocery chain known for its locally sourced produce, will open its third store at 300 Station Road in Eastfield on Saturday, August 2. The 22,000-square-foot store will feature a salad bar, an in-store bakery, and a section for locally made goods. The first 200 customers will receive a reusable shopping bag, and a ribbon-cutting ceremony with Mayor Jean Whitaker will begin at 9:00 A.M."
+   },
+   {
+    "kind": "article",
+    "title": "Eastfield Gazette — Article",
+    "body": "Eastfield residents are divided on the arrival of Verde Market. Many are pleased that the new store will create about 60 jobs and offer fresh options in an area with few supermarkets. However, owners of nearby small shops worry that they will lose customers. \"We can't compete with their prices,\" said Henry Vo, who runs a produce stand across the street. Verde Market's manager, Alicia Brandt, responded that the store plans to purchase goods from local vendors, including small farms, and invited neighbors to a pre-opening tour on July 30. The store's opening was originally scheduled for July 19 but was postponed because of delays in the construction of the parking lot."
+   },
+   {
+    "kind": "email",
+    "title": "Email",
+    "body": "To: Alicia Brandt\nFrom: Henry Vo\nDate: July 28\nSubject: Tour and vendor opportunities\n\nDear Ms. Brandt,\n\nThank you for the invitation to tour the store. I will attend. After reading the article, I would also like to ask about becoming a supplier. My stand sells tomatoes, peppers, and herbs grown by about ten small farms in the area. If your store is serious about buying locally, I believe we could work together. Could we discuss this after the tour?\n\nHenry Vo"
+   }
+  ],
+  "questions": [
+   {
+    "id": "p7-48-1",
+    "type": "세부 정보",
+    "difficulty": 1,
+    "q": "What will the first 200 customers at the new store receive?",
+    "c": [
+     "A free meal",
+     "A discount coupon",
+     "A shopping bag",
+     "A gift card"
+    ],
+    "a": 2,
+    "ex": "첫 200명의 고객은 재사용 장바구니를 받습니다."
+   },
+   {
+    "id": "p7-48-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "Why was the store's opening delayed?",
+    "c": [
+     "A permit was denied.",
+     "Employees were not hired.",
+     "The mayor was unavailable.",
+     "The parking lot was not finished."
+    ],
+    "a": 3,
+    "ex": "주차장 공사 지연 때문에 7월 19일 개점이 연기되었습니다."
+   },
+   {
+    "id": "p7-48-3",
+    "type": "지칭 확인",
+    "difficulty": 3,
+    "q": "In the article, the word \"their\" in \"We can't compete with their prices\" refers to",
+    "c": [
+     "Eastfield residents'",
+     "Verde Market's",
+     "small farms'",
+     "produce stand owners'"
+    ],
+    "a": 1,
+    "ex": "그들의 가격은 새로 들어오는 Verde Market의 가격을 가리킵니다."
+   },
+   {
+    "id": "p7-48-4",
+    "type": "복수 지문 연계",
+    "difficulty": 3,
+    "q": "What is most likely true about Mr. Vo?",
+    "c": [
+     "He opposes the new store.",
+     "He wants to sell goods to Verde Market.",
+     "He works for the mayor.",
+     "He plans to close his stand."
+    ],
+    "a": 1,
+    "ex": "그는 납품업체가 되고 싶다고 이메일에서 밝힙니다."
+   },
+   {
+    "id": "p7-48-5",
+    "type": "복수 지문 연계",
+    "difficulty": 3,
+    "q": "When will Mr. Vo most likely meet Ms. Brandt?",
+    "c": [
+     "July 19",
+     "July 28",
+     "July 30",
+     "August 2"
+    ],
+    "a": 2,
+    "ex": "7월 30일 사전 투어에서 만나 논의할 것으로 보입니다. 7월 28일은 이메일을 보낸 날입니다."
+   }
+  ]
+ },
+ {
+  "id": "p7-49",
+  "setType": "multi",
+  "title": "Itinerary, hotel email, and expense note",
+  "docs": [
+   {
+    "kind": "schedule",
+    "title": "Travel Itinerary — Sales Trip to Seattle",
+    "body": "Traveler: Monica Reyes\nTue, Sept 9: Depart Boston 7:20 A.M. (Flight 412) — Arrive Seattle 10:40 A.M.\nTue, Sept 9: Client meeting, 2:00 P.M., Pacific Foods headquarters\nWed, Sept 10: Product demonstration, 10:00 A.M.\nWed, Sept 10: Return flight Seattle–Boston, 6:30 P.M. (Flight 415)\nHotel: Harbor Suites, 1 night (Sept 9)"
+   },
+   {
+    "kind": "email",
+    "title": "Email from hotel",
+    "body": "To: Monica Reyes\nFrom: Harbor Suites Reservations\nDate: September 5\nSubject: Your reservation\n\nDear Ms. Reyes,\n\nWe are writing to confirm your booking for one night. Please note that standard check-in is at 3:00 P.M., but early check-in may be available upon request, depending on room availability. Because the hotel is hosting a large convention that week, we recommend arriving early to secure a room. A complimentary breakfast is served from 6:30 to 9:30 A.M. in the lobby café."
+   },
+   {
+    "kind": "email",
+    "title": "Email from supervisor",
+    "body": "To: Monica Reyes\nFrom: Arjun Mehta\nDate: September 8\nSubject: Change of plans\n\nMonica, Pacific Foods just called to say the client meeting has been moved up to 10:00 A.M. on Tuesday because their director has to leave town later. Could you check whether you can get an earlier flight? If not, we will need to push the meeting to Wednesday afternoon. Also, please remember to submit your receipts within a week of returning."
+   }
+  ],
+  "questions": [
+   {
+    "id": "p7-49-1",
+    "type": "세부 정보",
+    "difficulty": 1,
+    "q": "How long will Ms. Reyes stay in the hotel?",
+    "c": [
+     "One week",
+     "Three nights",
+     "Two nights",
+     "One night"
+    ],
+    "a": 3,
+    "ex": "호텔은 1박(9월 9일)으로 예약되어 있습니다."
+   },
+   {
+    "id": "p7-49-2",
+    "type": "복수 지문 연계",
+    "difficulty": 3,
+    "q": "Why does Mr. Mehta ask about earlier flights?",
+    "c": [
+     "The meeting will be earlier than the original arrival time allows.",
+     "The product demonstration has been canceled.",
+     "The convention requires it.",
+     "The hotel is not available."
+    ],
+    "a": 0,
+    "ex": "원래 비행기는 10:40에 도착하는데 회의가 10시로 앞당겨져 시간에 맞출 수 없기 때문입니다."
+   },
+   {
+    "id": "p7-49-3",
+    "type": "복수 지문 연계",
+    "difficulty": 3,
+    "q": "What is suggested about the hotel on September 9?",
+    "c": [
+     "It may be busy because of a convention.",
+     "It is closed for repairs.",
+     "It does not offer breakfast.",
+     "It has no available rooms."
+    ],
+    "a": 0,
+    "ex": "대규모 컨벤션이 열려 일찍 도착하길 권장한다고 합니다."
+   },
+   {
+    "id": "p7-49-4",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "According to the hotel email, when does check-in normally begin?",
+    "c": [
+     "At noon",
+     "At 3:00 P.M.",
+     "At 9:30 A.M.",
+     "At 6:30 A.M."
+    ],
+    "a": 1,
+    "ex": "표준 체크인 시간은 오후 3시입니다."
+   },
+   {
+    "id": "p7-49-5",
+    "type": "추론",
+    "difficulty": 3,
+    "q": "What can be inferred about the client meeting if Ms. Reyes cannot get an earlier flight?",
+    "c": [
+     "It will remain at 2:00 P.M. on Tuesday.",
+     "It will be held by phone.",
+     "It will be canceled.",
+     "It will take place on Wednesday afternoon."
+    ],
+    "a": 3,
+    "ex": "상사의 이메일에서 더 이른 비행기를 못 구하면 수요일 오후로 미루겠다고 했습니다."
+   }
+  ]
+ },
+ {
+  "id": "p7-50",
+  "setType": "multi",
+  "title": "Ad, review, and reply on a hotel",
+  "docs": [
+   {
+    "kind": "advertisement",
+    "title": "Advertisement",
+    "body": "Seaside Inn — Your Home by the Water!\nLocated on Pelican Bay, the Seaside Inn offers 48 rooms with ocean views, a heated pool, and a restaurant specializing in seafood. Free breakfast, free parking, and complimentary Wi-Fi. Meeting rooms available for groups of up to 30. Book three nights, and get the fourth night free. Visit seasideinn.example or call 555-0111."
+   },
+   {
+    "kind": "review",
+    "title": "Guest Review",
+    "body": "★★★☆☆ — Beautiful location, slow service\nPosted by Daniel Foster, August 22\n\nMy colleagues and I stayed for four nights while attending a small retreat in the area. The rooms were clean, and the views were as promised. We held our meetings in one of the conference rooms, which had everything we needed. However, check-in took nearly forty minutes because only one person was at the front desk, and the restaurant was understaffed during dinner. On our last evening, we waited an hour for our food. I was also surprised that Wi-Fi was available only in the lobby, even though it was advertised for the whole hotel."
+   },
+   {
+    "kind": "letter",
+    "title": "Management Response",
+    "body": "Dear Mr. Foster,\n\nThank you for staying with us and for sharing your feedback. We sincerely apologize for the delays you experienced. We have since hired additional staff for the front desk and the restaurant. Regarding the Wi-Fi, we are currently upgrading our network, and the service will be available in all rooms by the end of October. As a token of our regret, we would like to offer you a complimentary one-night stay on your next visit.\n\nSincerely,\nCarmen Ruiz, General Manager"
+   }
+  ],
+  "questions": [
+   {
+    "id": "p7-50-1",
+    "type": "주제·목적",
+    "difficulty": 2,
+    "q": "What is the purpose of the management response?",
+    "c": [
+     "To announce a renovation",
+     "To advertise a special rate",
+     "To address a guest's complaints",
+     "To request a payment"
+    ],
+    "a": 2,
+    "ex": "투숙객의 불만에 답하고 사과하며 보상을 제안하는 글입니다."
+   },
+   {
+    "id": "p7-50-2",
+    "type": "복수 지문 연계",
+    "difficulty": 3,
+    "q": "Which advertised feature did Mr. Foster say lived up to its description?",
+    "c": [
+     "A heated pool",
+     "Free parking",
+     "Ocean views",
+     "Wi-Fi throughout the hotel"
+    ],
+    "a": 2,
+    "ex": "광고의 ocean views에 대해 후기에서 views were as promised라고 했습니다. 나머지는 후기에서 언급되지 않았거나 (Wi-Fi는) 광고와 달랐습니다."
+   },
+   {
+    "id": "p7-50-3",
+    "type": "복수 지문 연계",
+    "difficulty": 3,
+    "q": "Which advertised feature did Mr. Foster say was NOT fully provided?",
+    "c": [
+     "Ocean views",
+     "Wi-Fi throughout the hotel",
+     "A heated pool",
+     "Free parking"
+    ],
+    "a": 1,
+    "ex": "광고는 무료 Wi-Fi를 내세웠지만 후기에서는 로비에서만 가능했다고 불평합니다."
+   },
+   {
+    "id": "p7-50-4",
+    "type": "동의어",
+    "difficulty": 2,
+    "q": "The word \"token\" in the response letter is closest in meaning to",
+    "c": [
+     "symbol",
+     "ticket",
+     "sample",
+     "coin"
+    ],
+    "a": 0,
+    "ex": "a token of our regret은 유감의 표시, 즉 symbol과 가깝습니다."
+   },
+   {
+    "id": "p7-50-5",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What does the management offer Mr. Foster?",
+    "c": [
+     "A room upgrade",
+     "A refund of his dinner",
+     "A meeting room",
+     "A free night during a future stay"
+    ],
+    "a": 3,
+    "ex": "다음 방문 때 1박 무료 숙박을 제공하겠다고 합니다."
+   }
+  ]
+ },
+ {
+  "id": "p7-51",
+  "setType": "multi",
+  "title": "Memo, schedule, and email on a software training",
+  "docs": [
+   {
+    "kind": "memo",
+    "title": "Memo",
+    "body": "To: Customer Service Team\nFrom: Imani Brooks, Training Manager\nDate: October 1\nRe: New ticketing software\n\nOn October 20, we will begin using Resolve, our new customer ticketing software. All staff must attend one training session. Sessions are held in Room 3B and are limited to 12 people. Please choose a session on the schedule below and reply to this memo by October 8 with your choice. Bring your laptop."
+   },
+   {
+    "kind": "schedule",
+    "title": "Training Schedule",
+    "body": "Session | Date | Time | Seats left (as of Oct 3)\nA | Oct 13 | 9:00 A.M.–12:00 P.M. | 0\nB | Oct 13 | 1:00–4:00 P.M. | 4\nC | Oct 15 | 9:00 A.M.–12:00 P.M. | 7\nD | Oct 16 | 1:00–4:00 P.M. | 10\n\nNote: Staff who work the phone lines on Tuesdays and Thursdays cannot attend morning sessions on those days."
+   },
+   {
+    "kind": "email",
+    "title": "Email",
+    "body": "To: Imani Brooks\nFrom: Carlos Pena\nDate: October 3\nSubject: RE: New ticketing software\n\nHi Imani,\n\nI'd like to sign up for a session. I'm on the phone lines every Tuesday and Thursday, and I'm out of the office on Monday the 13th and all day Wednesday the 15th. Could you put me in the one that works for me? Also, is the training mandatory for those of us who only handle email tickets?\n\nThanks,\nCarlos"
+   }
+  ],
+  "questions": [
+   {
+    "id": "p7-51-1",
+    "type": "주제·목적",
+    "difficulty": 1,
+    "q": "What is the purpose of the memo?",
+    "c": [
+     "To change a deadline",
+     "To introduce a new employee",
+     "To cancel a meeting",
+     "To announce required training"
+    ],
+    "a": 3,
+    "ex": "새 티켓 시스템 교육 참석을 안내하는 메모입니다."
+   },
+   {
+    "id": "p7-51-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What must employees bring to the training?",
+    "c": [
+     "Their laptops",
+     "Their badges",
+     "A lunch",
+     "A manual"
+    ],
+    "a": 0,
+    "ex": "노트북을 가져오라고 합니다."
+   },
+   {
+    "id": "p7-51-3",
+    "type": "복수 지문 연계",
+    "difficulty": 3,
+    "q": "Which session will Mr. Pena most likely attend?",
+    "c": [
+     "Session B",
+     "Session D",
+     "Session C",
+     "Session A"
+    ],
+    "a": 1,
+    "ex": "13일(A, B)과 15일(C)은 부재이므로 불가능합니다. 목요일 16일 세션 D는 오후이고, 전화 근무자는 화·목 오전 세션만 참석할 수 없다고 했으므로 D가 맞습니다."
+   },
+   {
+    "id": "p7-51-4",
+    "type": "추론",
+    "difficulty": 3,
+    "q": "What does Mr. Pena's question suggest?",
+    "c": [
+     "He prefers a longer session.",
+     "He wants to avoid using the software.",
+     "He is unsure whether the training applies to him.",
+     "He has used Resolve before."
+    ],
+    "a": 2,
+    "ex": "이메일 티켓만 처리하는 사람도 필수인지 묻는 것은 자신에게 해당하는지 확신이 없다는 뜻입니다."
+   },
+   {
+    "id": "p7-51-5",
+    "type": "복수 지문 연계",
+    "difficulty": 3,
+    "q": "By when should Mr. Pena reply with his session choice?",
+    "c": [
+     "October 8",
+     "October 13",
+     "October 3",
+     "October 20"
+    ],
+    "a": 0,
+    "ex": "메모에서 10월 8일까지 선택한 세션을 답신하라고 했습니다."
+   }
+  ]
+ }
+]

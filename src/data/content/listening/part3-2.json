@@ -1,0 +1,3733 @@
+[
+ {
+  "id": "lc3-21",
+  "part": "3",
+  "difficulty": 1,
+  "script": [
+   {
+    "speaker": "W",
+    "text": "Hi, Kevin. Did the brochures for Friday's trade show arrive yet?"
+   },
+   {
+    "speaker": "M",
+    "text": "Not yet. I called the printer this morning, and they said the delivery truck had a flat tire."
+   },
+   {
+    "speaker": "W",
+    "text": "That's a problem. We need them at the convention center by noon tomorrow to set up the booth."
+   },
+   {
+    "speaker": "M",
+    "text": "They promised to send them by express courier tonight. I'll track the package online."
+   },
+   {
+    "speaker": "W",
+    "text": "Good. If they aren't here by six, let me know and I'll print a small batch in our office."
+   }
+  ],
+  "questions": [
+   {
+    "id": "lc3-21-1",
+    "type": "주제",
+    "difficulty": 1,
+    "q": "What are the speakers mainly discussing?",
+    "c": [
+     "A delayed delivery of printed materials",
+     "A broken delivery vehicle's repair cost",
+     "A new printing company",
+     "A change in a trade show schedule"
+    ],
+    "a": 0,
+    "ex": "대화는 트레이드 쇼에 쓸 브로셔 배송이 지연된 문제를 다룹니다. 트럭 사고는 지연의 원인일 뿐 주제는 아닙니다."
+   },
+   {
+    "id": "lc3-21-2",
+    "type": "세부 정보",
+    "difficulty": 1,
+    "q": "What does the man say the printer will do?",
+    "c": [
+     "Deliver them to the convention center directly",
+     "Refund the order",
+     "Reprint the brochures for free",
+     "Send the items by express courier"
+    ],
+    "a": 3,
+    "ex": "남자는 인쇄소가 오늘 밤 특급 택배로 보내겠다고 약속했다고 말합니다."
+   },
+   {
+    "id": "lc3-21-3",
+    "type": "다음 행동",
+    "difficulty": 2,
+    "q": "What will the man most likely do next?",
+    "c": [
+     "Call the convention center",
+     "Cancel the booth reservation",
+     "Track a package online",
+     "Print a small batch of brochures"
+    ],
+    "a": 2,
+    "ex": "남자는 온라인으로 소포를 추적하겠다고 했습니다. 소량 인쇄는 여자가 6시까지 도착하지 않을 때 하겠다고 한 일입니다."
+   }
+  ]
+ },
+ {
+  "id": "lc3-22",
+  "part": "3",
+  "difficulty": 2,
+  "script": [
+   {
+    "speaker": "M",
+    "text": "Ms. Duarte, I'm calling about the apartment on Linden Street. Is it still available?"
+   },
+   {
+    "speaker": "W",
+    "text": "Yes, it is. It has two bedrooms and a balcony, and the rent includes parking."
+   },
+   {
+    "speaker": "M",
+    "text": "That sounds good. I'm a little concerned about noise, though. Is the building near the highway?"
+   },
+   {
+    "speaker": "W",
+    "text": "It's about a block away, but the windows are double-paned, so tenants rarely complain."
+   },
+   {
+    "speaker": "M",
+    "text": "I see. Could I come by on Saturday morning to look at it?"
+   },
+   {
+    "speaker": "W",
+    "text": "Saturday's fully booked, but I have an opening at four on Sunday afternoon."
+   }
+  ],
+  "questions": [
+   {
+    "id": "lc3-22-1",
+    "type": "목적",
+    "difficulty": 1,
+    "q": "Why is the man calling?",
+    "c": [
+     "To renew a lease",
+     "To ask about an available apartment",
+     "To cancel a viewing",
+     "To report a noise complaint"
+    ],
+    "a": 1,
+    "ex": "남자는 Linden Street 아파트가 아직 가능한지 묻기 위해 전화했습니다."
+   },
+   {
+    "id": "lc3-22-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What does the woman say about the windows?",
+    "c": [
+     "They were recently repaired.",
+     "They reduce outside noise.",
+     "They face the highway.",
+     "They open onto the balcony."
+    ],
+    "a": 1,
+    "ex": "여자는 이중창이라 입주자들의 불만이 거의 없다고 했으므로 소음을 줄여 준다는 뜻입니다."
+   },
+   {
+    "id": "lc3-22-3",
+    "type": "다음 행동",
+    "difficulty": 2,
+    "q": "What does the woman offer the man?",
+    "c": [
+     "A reduced rent",
+     "A parking space",
+     "A tour of another building",
+     "A Sunday afternoon appointment"
+    ],
+    "a": 3,
+    "ex": "토요일은 예약이 찼고, 일요일 오후 4시에 시간이 있다고 제안합니다."
+   }
+  ]
+ },
+ {
+  "id": "lc3-23",
+  "part": "3",
+  "difficulty": 2,
+  "script": [
+   {
+    "speaker": "W",
+    "text": "Welcome back, Mr. Ito. Did you enjoy your stay with us?"
+   },
+   {
+    "speaker": "M",
+    "text": "Very much, thanks. Actually, I'd like to check out a day early. My client meeting got moved to tomorrow morning in Osaka."
+   },
+   {
+    "speaker": "W",
+    "text": "No problem. I'll update the reservation. Your room was prepaid, so the last night will be refunded to your card."
+   },
+   {
+    "speaker": "M",
+    "text": "Great. Could you also arrange a taxi to the station? My train leaves at seven tonight."
+   },
+   {
+    "speaker": "W",
+    "text": "Certainly. I'll have the taxi here at six fifteen. Would you like me to print your receipt?"
+   },
+   {
+    "speaker": "M",
+    "text": "Yes, please. My company will need it for reimbursement."
+   }
+  ],
+  "questions": [
+   {
+    "id": "lc3-23-1",
+    "type": "장소",
+    "difficulty": 1,
+    "q": "Where does the conversation most likely take place?",
+    "c": [
+     "At a hotel",
+     "At a taxi stand",
+     "At a client's office",
+     "At a train station"
+    ],
+    "a": 0,
+    "ex": "남자의 체크아웃, 객실 선불, 환불 등으로 보아 호텔 프런트입니다."
+   },
+   {
+    "id": "lc3-23-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "Why is the man leaving early?",
+    "c": [
+     "His room was not clean.",
+     "He lost his reservation.",
+     "A meeting was rescheduled.",
+     "His train was cancelled."
+    ],
+    "a": 2,
+    "ex": "남자는 고객 미팅이 내일 아침으로 옮겨졌기 때문에 일찍 떠난다고 합니다."
+   },
+   {
+    "id": "lc3-23-3",
+    "type": "다음 행동",
+    "difficulty": 2,
+    "q": "What will the woman do for the man?",
+    "c": [
+     "Book a train ticket",
+     "Print a receipt",
+     "Call a client",
+     "Upgrade his room"
+    ],
+    "a": 1,
+    "ex": "여자가 영수증을 출력해 드릴까요라고 묻고 남자가 수락했으므로 영수증 출력이 정답입니다. 기차표 예약은 남자가 이미 갖고 있는 일정이라 언급되지 않습니다."
+   }
+  ]
+ },
+ {
+  "id": "lc3-24",
+  "part": "3",
+  "difficulty": 3,
+  "script": [
+   {
+    "speaker": "W",
+    "text": "Dennis, have you seen the survey results from last week's workshop?"
+   },
+   {
+    "speaker": "M",
+    "text": "I have. Overall they're positive, but a lot of participants said the afternoon session was too long."
+   },
+   {
+    "speaker": "W",
+    "text": "That's what I expected. I'm thinking of cutting it from three hours to two for the next workshop."
+   },
+   {
+    "speaker": "M",
+    "text": "Won't that leave out the group exercise? That's the part people liked most."
+   },
+   {
+    "speaker": "W",
+    "text": "Good point. Then maybe we should shorten the lecture portion instead."
+   },
+   {
+    "speaker": "M",
+    "text": "I'd go with that. I can revise the agenda and send it to you by Wednesday."
+   }
+  ],
+  "questions": [
+   {
+    "id": "lc3-24-1",
+    "type": "주제",
+    "difficulty": 1,
+    "q": "What are the speakers discussing?",
+    "c": [
+     "A budget for training",
+     "A new hiring process",
+     "Feedback about a workshop",
+     "A change of venue"
+    ],
+    "a": 2,
+    "ex": "워크숍 설문 결과와 다음 워크숍의 일정 조정에 대한 대화입니다."
+   },
+   {
+    "id": "lc3-24-2",
+    "type": "의도 파악",
+    "difficulty": 3,
+    "q": "Why does the man say, \"That's the part people liked most\"?",
+    "c": [
+     "To argue against removing the group exercise",
+     "To suggest adding a break",
+     "To praise the lecturer",
+     "To ask for a larger room"
+    ],
+    "a": 0,
+    "ex": "남자는 그룹 활동이 가장 호평을 받았다고 말해 이를 줄이는 계획에 반대하는 것입니다."
+   },
+   {
+    "id": "lc3-24-3",
+    "type": "다음 행동",
+    "difficulty": 2,
+    "q": "What will the man do by Wednesday?",
+    "c": [
+     "Book a room",
+     "Conduct a survey",
+     "Contact the participants",
+     "Revise an agenda"
+    ],
+    "a": 3,
+    "ex": "남자는 일정표를 수정해 수요일까지 보내겠다고 했습니다."
+   }
+  ]
+ },
+ {
+  "id": "lc3-25",
+  "part": "3",
+  "difficulty": 2,
+  "script": [
+   {
+    "speaker": "M",
+    "text": "Hi, Yuna. I need to book a room for Thursday. Our department is holding a training session for fourteen people."
+   },
+   {
+    "speaker": "W",
+    "text": "Let me check the schedule. A few rooms are free, but some are too small."
+   },
+   {
+    "speaker": "M",
+    "text": "The session has to be in the afternoon because several of us are at the warehouse in the morning."
+   },
+   {
+    "speaker": "W",
+    "text": "Okay. Then I can put you down for the only room that fits your group and is open after lunch."
+   },
+   {
+    "speaker": "M",
+    "text": "Perfect. Please also reserve a projector for it."
+   }
+  ],
+  "graphic": "Conference Room Availability — Thursday\nRoom | Capacity | Available\nOak Room | 6 | 9:00–11:00 a.m.\nMaple Room | 12 | 1:00–3:00 p.m.\nCedar Room | 20 | 10:00 a.m.–12:00 p.m.\nPine Room | 30 | 2:00–4:00 p.m.",
+  "questions": [
+   {
+    "id": "lc3-25-1",
+    "type": "목적",
+    "difficulty": 1,
+    "q": "Why is the man talking to the woman?",
+    "c": [
+     "To request more employees",
+     "To report a broken projector",
+     "To change a training date",
+     "To reserve a meeting space"
+    ],
+    "a": 3,
+    "ex": "남자는 목요일 교육을 위한 방을 예약하려고 합니다."
+   },
+   {
+    "id": "lc3-25-2",
+    "type": "시각 자료",
+    "difficulty": 3,
+    "q": "Look at the graphic. Which room will the man most likely book?",
+    "c": [
+     "Pine Room",
+     "Cedar Room",
+     "Maple Room",
+     "Oak Room"
+    ],
+    "a": 0,
+    "ex": "14명이 오후에 쓸 수 있는 방은 정원 30명인 Pine Room(오후 2~4시)뿐입니다. Maple Room은 오후이지만 정원이 12명이라 부족합니다."
+   },
+   {
+    "id": "lc3-25-3",
+    "type": "세부 정보",
+    "difficulty": 1,
+    "q": "What equipment does the man request?",
+    "c": [
+     "A laptop",
+     "A microphone",
+     "A projector",
+     "A whiteboard"
+    ],
+    "a": 2,
+    "ex": "남자는 마지막에 프로젝터를 예약해 달라고 요청합니다."
+   }
+  ]
+ },
+ {
+  "id": "lc3-26",
+  "part": "3",
+  "difficulty": 2,
+  "script": [
+   {
+    "speaker": "M1",
+    "text": "Ms. Reyes, thanks for joining us. This is Peter, who will be running our new accounting software rollout."
+   },
+   {
+    "speaker": "W",
+    "text": "Nice to meet you, Peter. I understand we're replacing the old system next month."
+   },
+   {
+    "speaker": "M2",
+    "text": "That's right. Before we switch, I'd like each department to nominate one person to attend a half-day training."
+   },
+   {
+    "speaker": "W",
+    "text": "Our team can send Marcus. He's the most comfortable with spreadsheets."
+   },
+   {
+    "speaker": "M1",
+    "text": "Good. Peter, will the training be offered more than once?"
+   },
+   {
+    "speaker": "M2",
+    "text": "Yes, on both the fifth and the twelfth. I'll email the sign-up link this afternoon."
+   }
+  ],
+  "questions": [
+   {
+    "id": "lc3-26-1",
+    "type": "주제",
+    "difficulty": 2,
+    "q": "What is being discussed?",
+    "c": [
+     "A training budget",
+     "The introduction of new software",
+     "A department merger",
+     "An annual audit"
+    ],
+    "a": 1,
+    "ex": "새 회계 소프트웨어의 도입과 이를 위한 교육이 대화의 중심입니다."
+   },
+   {
+    "id": "lc3-26-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What does the woman say about Marcus?",
+    "c": [
+     "He is skilled with spreadsheets.",
+     "He will lead the training.",
+     "He leads the accounting team.",
+     "He will be out of town."
+    ],
+    "a": 0,
+    "ex": "여자는 Marcus가 스프레드시트에 가장 능숙하다고 말합니다."
+   },
+   {
+    "id": "lc3-26-3",
+    "type": "다음 행동",
+    "difficulty": 2,
+    "q": "What will Peter do this afternoon?",
+    "c": [
+     "Interview a candidate",
+     "Install the software",
+     "Send a sign-up link",
+     "Cancel a training date"
+    ],
+    "a": 2,
+    "ex": "Peter(M2)는 오늘 오후 등록 링크를 이메일로 보내겠다고 합니다."
+   }
+  ]
+ },
+ {
+  "id": "lc3-27",
+  "part": "3",
+  "difficulty": 3,
+  "script": [
+   {
+    "speaker": "W",
+    "text": "Jun, the client called again about the invoice. She says the total doesn't match our quote."
+   },
+   {
+    "speaker": "M",
+    "text": "I double-checked it this morning. The difference is the shipping fee, which wasn't included in the original quote."
+   },
+   {
+    "speaker": "W",
+    "text": "Hmm. She's a long-term customer. Do you think we could waive it just this once?"
+   },
+   {
+    "speaker": "M",
+    "text": "That's up to the sales director. I'm not authorized to change a total once an invoice has been issued."
+   },
+   {
+    "speaker": "W",
+    "text": "Right. I'll send her an email explaining the charge and copy Ms. Tran so she can decide."
+   },
+   {
+    "speaker": "M",
+    "text": "That works. I'll attach the original quote so everything is clear."
+   }
+  ],
+  "questions": [
+   {
+    "id": "lc3-27-1",
+    "type": "목적",
+    "difficulty": 2,
+    "q": "What problem does the woman mention?",
+    "c": [
+     "A shipment was lost.",
+     "A customer disputes an invoice amount.",
+     "An order was canceled.",
+     "A quote was never sent."
+    ],
+    "a": 1,
+    "ex": "고객이 청구서 총액이 견적과 다르다고 항의했습니다."
+   },
+   {
+    "id": "lc3-27-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "According to the man, what explains the difference in the total?",
+    "c": [
+     "A discount expired.",
+     "A product price increased.",
+     "A tax was miscalculated.",
+     "A shipping fee was added."
+    ],
+    "a": 3,
+    "ex": "남자는 처음 견적에 배송비가 포함되지 않았다고 설명합니다."
+   },
+   {
+    "id": "lc3-27-3",
+    "type": "추론",
+    "difficulty": 3,
+    "q": "Who most likely is Ms. Tran?",
+    "c": [
+     "The customer",
+     "A sales director",
+     "A shipping clerk",
+     "An accountant"
+    ],
+    "a": 1,
+    "ex": "청구서 금액 변경은 영업 이사가 결정한다고 했고 여자가 결정권자로 Ms. Tran을 참조에 넣겠다고 하므로 Ms. Tran이 영업 이사임을 알 수 있습니다."
+   }
+  ]
+ },
+ {
+  "id": "lc3-28",
+  "part": "3",
+  "difficulty": 1,
+  "script": [
+   {
+    "speaker": "M",
+    "text": "Excuse me, I'm looking for a gift for my sister. She's just started a new job as a graphic designer."
+   },
+   {
+    "speaker": "W",
+    "text": "Congratulations to her! We have some nice desk accessories over here, and these sketchbooks are very popular."
+   },
+   {
+    "speaker": "M",
+    "text": "The sketchbooks look nice. Do they come in other sizes?"
+   },
+   {
+    "speaker": "W",
+    "text": "They do. The larger size is ten dollars more, but it has thicker paper."
+   },
+   {
+    "speaker": "M",
+    "text": "I'll take the larger one. Could you wrap it?"
+   },
+   {
+    "speaker": "W",
+    "text": "Of course. It'll take about five minutes."
+   }
+  ],
+  "questions": [
+   {
+    "id": "lc3-28-1",
+    "type": "장소",
+    "difficulty": 1,
+    "q": "Where is the conversation taking place?",
+    "c": [
+     "In a design studio",
+     "In a bank",
+     "In a gift shop",
+     "In a print shop"
+    ],
+    "a": 2,
+    "ex": "남자가 선물을 찾고 점원이 상품을 안내하므로 선물 가게입니다."
+   },
+   {
+    "id": "lc3-28-2",
+    "type": "세부 정보",
+    "difficulty": 1,
+    "q": "What does the woman say about the larger sketchbook?",
+    "c": [
+     "It is on sale.",
+     "It is out of stock.",
+     "It comes in several colors.",
+     "It costs more."
+    ],
+    "a": 3,
+    "ex": "큰 사이즈는 10달러 더 비싸다고 말합니다."
+   },
+   {
+    "id": "lc3-28-3",
+    "type": "다음 행동",
+    "difficulty": 1,
+    "q": "What will the woman most likely do next?",
+    "c": [
+     "Wrap a gift",
+     "Call the manufacturer",
+     "Process a refund",
+     "Check the inventory"
+    ],
+    "a": 0,
+    "ex": "남자가 포장을 부탁했고 여자는 5분쯤 걸린다고 대답하므로 선물을 포장할 것입니다."
+   }
+  ]
+ },
+ {
+  "id": "lc3-29",
+  "part": "3",
+  "difficulty": 3,
+  "script": [
+   {
+    "speaker": "W",
+    "text": "Hi, Mr. Baptiste, it's Alana from the Oakdale Library. I'm calling about the community event next month."
+   },
+   {
+    "speaker": "M",
+    "text": "Oh, yes. We're looking forward to hosting the book fair."
+   },
+   {
+    "speaker": "W",
+    "text": "Unfortunately, the auditorium will be under repair on the fifteenth. We'd like to move your event to the following Saturday."
+   },
+   {
+    "speaker": "M",
+    "text": "I'm afraid that would be difficult. Most of our authors are only available on the fifteenth."
+   },
+   {
+    "speaker": "W",
+    "text": "I understand. In that case, I could offer you the courtyard. It's outdoors, but we have large tents."
+   },
+   {
+    "speaker": "M",
+    "text": "That could work, as long as the weather cooperates. Can I let you know tomorrow?"
+   }
+  ],
+  "questions": [
+   {
+    "id": "lc3-29-1",
+    "type": "목적",
+    "difficulty": 2,
+    "q": "Why is the woman calling?",
+    "c": [
+     "To confirm a ticket order",
+     "To ask for a donation",
+     "To inform the man about a scheduling problem",
+     "To cancel an event"
+    ],
+    "a": 2,
+    "ex": "여자는 강당 수리 때문에 행사를 옮겨야 한다고 알리려고 전화했습니다."
+   },
+   {
+    "id": "lc3-29-2",
+    "type": "추론",
+    "difficulty": 3,
+    "q": "What does the man imply when he says, \"Most of our authors are only available on the fifteenth\"?",
+    "c": [
+     "He cannot accept the date change.",
+     "He wants to cancel the book fair.",
+     "He has not invited anyone yet.",
+     "He needs more authors."
+    ],
+    "a": 0,
+    "ex": "15일에만 가능한 작가가 많다는 말은 다음 주 토요일로의 변경이 어렵다는 뜻입니다."
+   },
+   {
+    "id": "lc3-29-3",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What does the woman offer as an alternative?",
+    "c": [
+     "A larger auditorium",
+     "A discount",
+     "A different library branch",
+     "An outdoor courtyard"
+    ],
+    "a": 3,
+    "ex": "여자는 텐트가 있는 안뜰을 대안으로 제시합니다."
+   }
+  ]
+ },
+ {
+  "id": "lc3-30",
+  "part": "3",
+  "difficulty": 2,
+  "script": [
+   {
+    "speaker": "M",
+    "text": "Rosa, I just heard that the Kimura account is switching to a monthly billing plan."
+   },
+   {
+    "speaker": "W",
+    "text": "Yes, they asked for it last week. It will make our cash flow a bit harder to predict."
+   },
+   {
+    "speaker": "M",
+    "text": "Do you want me to update the billing system?"
+   },
+   {
+    "speaker": "W",
+    "text": "Please. And while you're at it, could you also change their contact person to Ms. Hall? Mr. Kimura is retiring."
+   },
+   {
+    "speaker": "M",
+    "text": "Sure. Should I send her a welcome packet?"
+   },
+   {
+    "speaker": "W",
+    "text": "Good idea. I'll write a short note to include in it."
+   }
+  ],
+  "questions": [
+   {
+    "id": "lc3-30-1",
+    "type": "주제",
+    "difficulty": 2,
+    "q": "What are the speakers mainly talking about?",
+    "c": [
+     "A delayed payment",
+     "Changes to a client's account",
+     "A retirement party",
+     "A software upgrade"
+    ],
+    "a": 1,
+    "ex": "Kimura 계정의 청구 방식과 담당자 변경에 대한 대화입니다."
+   },
+   {
+    "id": "lc3-30-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "Why is the contact person being changed?",
+    "c": [
+     "The client was unhappy.",
+     "The current contact is retiring.",
+     "The client moved.",
+     "The account was closed."
+    ],
+    "a": 1,
+    "ex": "Mr. Kimura가 퇴직하므로 담당자가 Ms. Hall로 바뀝니다."
+   },
+   {
+    "id": "lc3-30-3",
+    "type": "다음 행동",
+    "difficulty": 2,
+    "q": "What will the woman do?",
+    "c": [
+     "Call Ms. Hall",
+     "Visit the client",
+     "Update a database",
+     "Write a note"
+    ],
+    "a": 3,
+    "ex": "여자는 환영 자료에 넣을 짧은 메모를 쓰겠다고 합니다. 시스템 수정은 남자가 합니다."
+   }
+  ]
+ },
+ {
+  "id": "lc3-31",
+  "part": "3",
+  "difficulty": 2,
+  "script": [
+   {
+    "speaker": "W",
+    "text": "Good morning. I'm calling to ask about the delivery I scheduled for today. The tracking page hasn't updated since yesterday."
+   },
+   {
+    "speaker": "M",
+    "text": "Let me look it up. Could you give me your order number?"
+   },
+   {
+    "speaker": "W",
+    "text": "It's 4471-B. I ordered a standing desk for my home office."
+   },
+   {
+    "speaker": "M",
+    "text": "I see it. It was held at our regional depot because the address on file was missing an apartment number."
+   },
+   {
+    "speaker": "W",
+    "text": "Oh, that's my mistake. It's apartment 12C."
+   },
+   {
+    "speaker": "M",
+    "text": "Thanks. I'll update it now, and the driver should arrive between two and five this afternoon."
+   }
+  ],
+  "questions": [
+   {
+    "id": "lc3-31-1",
+    "type": "목적",
+    "difficulty": 1,
+    "q": "Why is the woman calling?",
+    "c": [
+     "To change a payment method",
+     "To return an item",
+     "To check on a delivery",
+     "To order a desk"
+    ],
+    "a": 2,
+    "ex": "여자는 오늘 배송 예정 상품의 상태를 문의하려고 전화했습니다."
+   },
+   {
+    "id": "lc3-31-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What caused the problem?",
+    "c": [
+     "An address was incomplete.",
+     "A payment was declined.",
+     "A product was damaged.",
+     "A driver was ill."
+    ],
+    "a": 0,
+    "ex": "주소에 아파트 호수가 빠져 있어 물건이 물류 센터에 보류되었습니다."
+   },
+   {
+    "id": "lc3-31-3",
+    "type": "다음 행동",
+    "difficulty": 2,
+    "q": "What will the man most likely do next?",
+    "c": [
+     "Call the driver's supervisor",
+     "Correct the address",
+     "Send a replacement desk",
+     "Refund the order"
+    ],
+    "a": 1,
+    "ex": "남자는 지금 주소를 수정하겠다고 말합니다."
+   }
+  ]
+ },
+ {
+  "id": "lc3-32",
+  "part": "3",
+  "difficulty": 3,
+  "script": [
+   {
+    "speaker": "M",
+    "text": "Lena, did you see the email from the facilities team? They're closing the east parking lot starting Monday."
+   },
+   {
+    "speaker": "W",
+    "text": "I did. It's for the repaving project, right? I wonder how long it'll take."
+   },
+   {
+    "speaker": "M",
+    "text": "About three weeks. In the meantime, they're offering free shuttle service from the lot behind the library."
+   },
+   {
+    "speaker": "W",
+    "text": "That lot is a ten-minute walk from here. I'm not sure I want to rely on a shuttle that only comes every twenty minutes."
+   },
+   {
+    "speaker": "M",
+    "text": "Then maybe we can carpool. I live just two blocks from you."
+   },
+   {
+    "speaker": "W",
+    "text": "That would save a lot of trouble. I'll bring coffee for both of us on Monday."
+   }
+  ],
+  "questions": [
+   {
+    "id": "lc3-32-1",
+    "type": "주제",
+    "difficulty": 1,
+    "q": "What are the speakers discussing?",
+    "c": [
+     "A company picnic",
+     "A building renovation",
+     "A new bus route",
+     "A temporary parking closure"
+    ],
+    "a": 3,
+    "ex": "동쪽 주차장 폐쇄와 그 대안에 대한 대화입니다."
+   },
+   {
+    "id": "lc3-32-2",
+    "type": "의도 파악",
+    "difficulty": 3,
+    "q": "What does the woman imply when she says, \"I'm not sure I want to rely on a shuttle that only comes every twenty minutes\"?",
+    "c": [
+     "She prefers walking to work.",
+     "She wants a different shuttle company.",
+     "She is worried about long waits.",
+     "She will move closer to work."
+    ],
+    "a": 2,
+    "ex": "셔틀이 20분 간격이라는 점을 들어 기다리는 시간이 길 것을 걱정하고 있습니다."
+   },
+   {
+    "id": "lc3-32-3",
+    "type": "다음 행동",
+    "difficulty": 2,
+    "q": "What will the speakers most likely do on Monday?",
+    "c": [
+     "Travel to work together",
+     "Park behind the library",
+     "Visit the facilities office",
+     "Attend a project meeting"
+    ],
+    "a": 0,
+    "ex": "남자의 카풀 제안에 여자가 동의하며 월요일에 커피를 가져오겠다고 하므로 함께 출근할 것입니다."
+   }
+  ]
+ },
+ {
+  "id": "lc3-33",
+  "part": "3",
+  "difficulty": 2,
+  "script": [
+   {
+    "speaker": "W",
+    "text": "Welcome to Greenfield Fitness. How can I help you?"
+   },
+   {
+    "speaker": "M",
+    "text": "Hi, I'm interested in a membership. I work odd hours at the hospital, so I need something flexible."
+   },
+   {
+    "speaker": "W",
+    "text": "Our Premium plan gives you twenty-four-hour access, and it includes group classes."
+   },
+   {
+    "speaker": "M",
+    "text": "What about the Basic plan?"
+   },
+   {
+    "speaker": "W",
+    "text": "It's cheaper, but access is limited to six a.m. to ten p.m., and classes cost extra."
+   },
+   {
+    "speaker": "M",
+    "text": "Then Premium sounds better. Can I try it for a week before I commit?"
+   },
+   {
+    "speaker": "W",
+    "text": "Of course. I'll give you a free guest pass to start."
+   }
+  ],
+  "questions": [
+   {
+    "id": "lc3-33-1",
+    "type": "추론",
+    "difficulty": 2,
+    "q": "What is the man's occupation?",
+    "c": [
+     "A bank teller",
+     "A taxi driver",
+     "A hospital worker",
+     "A fitness instructor"
+    ],
+    "a": 2,
+    "ex": "남자는 병원에서 불규칙한 시간에 일한다고 했으므로 병원 근무자입니다."
+   },
+   {
+    "id": "lc3-33-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What is one benefit of the Premium plan?",
+    "c": [
+     "A personal trainer",
+     "Round-the-clock access",
+     "Free parking",
+     "A locker rental"
+    ],
+    "a": 1,
+    "ex": "프리미엄은 24시간 이용이 가능하며 단체 수업이 포함됩니다."
+   },
+   {
+    "id": "lc3-33-3",
+    "type": "다음 행동",
+    "difficulty": 1,
+    "q": "What will the woman give the man?",
+    "c": [
+     "A free guest pass",
+     "A water bottle",
+     "A class schedule",
+     "A discount coupon"
+    ],
+    "a": 0,
+    "ex": "여자는 먼저 무료 게스트 패스를 주겠다고 합니다."
+   }
+  ]
+ },
+ {
+  "id": "lc3-34",
+  "part": "3",
+  "difficulty": 3,
+  "script": [
+   {
+    "speaker": "W",
+    "text": "Have you looked at the sales report for the second quarter, Hector?"
+   },
+   {
+    "speaker": "M",
+    "text": "Yes. Overall it's up, but one of our products dropped significantly."
+   },
+   {
+    "speaker": "W",
+    "text": "The one that fell the most is also the one we spent the most on advertising last spring, I think."
+   },
+   {
+    "speaker": "M",
+    "text": "Right. We should figure out why before we plan the next campaign."
+   },
+   {
+    "speaker": "W",
+    "text": "I'll ask the marketing team to look into it. Meanwhile, the product that grew the most should get more shelf space in the stores."
+   },
+   {
+    "speaker": "M",
+    "text": "Agreed. I'll talk to our retail partners about that tomorrow."
+   }
+  ],
+  "graphic": "Quarterly Sales Report (units sold)\nProduct | Jan–Mar | Apr–Jun\nWireless Speaker | 420 | 380\nSmart Watch | 310 | 510\nLaptop Stand | 250 | 270\nPhone Charger | 600 | 480",
+  "questions": [
+   {
+    "id": "lc3-34-1",
+    "type": "목적",
+    "difficulty": 2,
+    "q": "What are the speakers reviewing?",
+    "c": [
+     "An advertising budget",
+     "A hiring plan",
+     "A product design",
+     "Quarterly sales figures"
+    ],
+    "a": 3,
+    "ex": "두 사람은 2분기 판매 보고서를 검토하고 있습니다."
+   },
+   {
+    "id": "lc3-34-2",
+    "type": "시각 자료",
+    "difficulty": 3,
+    "q": "Look at the graphic. Which product will the man talk to retail partners about?",
+    "c": [
+     "Wireless Speaker",
+     "Laptop Stand",
+     "Smart Watch",
+     "Phone Charger"
+    ],
+    "a": 2,
+    "ex": "가장 많이 성장한 제품은 310에서 510으로 늘어난 Smart Watch이므로 진열 공간 확대를 소매 파트너와 논의합니다."
+   },
+   {
+    "id": "lc3-34-3",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What will the woman ask the marketing team to do?",
+    "c": [
+     "Investigate a drop in sales",
+     "Design a new logo",
+     "Hire an agency",
+     "Reduce its budget"
+    ],
+    "a": 0,
+    "ex": "여자는 마케팅팀에 매출 하락 원인을 조사해 달라고 하겠다고 말합니다."
+   }
+  ]
+ },
+ {
+  "id": "lc3-35",
+  "part": "3",
+  "difficulty": 2,
+  "script": [
+   {
+    "speaker": "M",
+    "text": "Ms. Patel, I wanted to let you know that I'll need to leave early today. My daughter's school called, and she isn't feeling well."
+   },
+   {
+    "speaker": "W",
+    "text": "Of course, Samir. Family comes first. Are you done with the inventory count?"
+   },
+   {
+    "speaker": "M",
+    "text": "Almost. I have about twenty items left in aisle nine. I can finish those tomorrow morning."
+   },
+   {
+    "speaker": "W",
+    "text": "That's fine. Just send me the spreadsheet you have so far so I can check the numbers for the auditors."
+   },
+   {
+    "speaker": "M",
+    "text": "I'll email it before I go. Thanks for understanding."
+   }
+  ],
+  "questions": [
+   {
+    "id": "lc3-35-1",
+    "type": "주제",
+    "difficulty": 1,
+    "q": "Why does the man need to leave early?",
+    "c": [
+     "He has a doctor's appointment.",
+     "His child is ill.",
+     "He is meeting an auditor.",
+     "His car broke down."
+    ],
+    "a": 1,
+    "ex": "학교에서 딸이 아프다는 전화가 와서 일찍 나가야 한다고 합니다."
+   },
+   {
+    "id": "lc3-35-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What work does the man still have to do?",
+    "c": [
+     "Meet with auditors",
+     "Order supplies",
+     "Update a schedule",
+     "Count some items"
+    ],
+    "a": 3,
+    "ex": "아홉 번째 통로의 약 20개 품목 재고 조사가 남았습니다."
+   },
+   {
+    "id": "lc3-35-3",
+    "type": "다음 행동",
+    "difficulty": 2,
+    "q": "What will the man do before leaving?",
+    "c": [
+     "Send a spreadsheet",
+     "Talk with the auditors",
+     "Finish the inventory",
+     "Call the school"
+    ],
+    "a": 0,
+    "ex": "남자는 나가기 전에 스프레드시트를 이메일로 보내겠다고 합니다."
+   }
+  ]
+ },
+ {
+  "id": "lc3-36",
+  "part": "3",
+  "difficulty": 3,
+  "script": [
+   {
+    "speaker": "W1",
+    "text": "Welcome to the weekly operations meeting. First on the agenda is the new customer-service portal."
+   },
+   {
+    "speaker": "M",
+    "text": "The developers say it will be ready for testing in two weeks. They've asked for volunteers from each team."
+   },
+   {
+    "speaker": "W2",
+    "text": "I'd be happy to volunteer from billing. We get so many questions about invoices, and the portal might cut that down."
+   },
+   {
+    "speaker": "W1",
+    "text": "Thanks, Grace. Mr. Kim, can your team provide someone, too?"
+   },
+   {
+    "speaker": "M",
+    "text": "Our team is stretched thin this month, but I'll see who can spare a few hours a week."
+   },
+   {
+    "speaker": "W1",
+    "text": "Okay. Please let me know by Friday so I can pass the names to the developers."
+   }
+  ],
+  "questions": [
+   {
+    "id": "lc3-36-1",
+    "type": "주제",
+    "difficulty": 2,
+    "q": "What is the meeting mainly about?",
+    "c": [
+     "A billing error",
+     "A customer-service portal",
+     "A budget report",
+     "A staffing shortage"
+    ],
+    "a": 1,
+    "ex": "회의의 첫 안건은 새 고객 서비스 포털의 테스트입니다."
+   },
+   {
+    "id": "lc3-36-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "Why does Grace want to volunteer?",
+    "c": [
+     "Her team has extra time.",
+     "She is a former developer.",
+     "She wants a promotion.",
+     "The portal could reduce customer questions."
+    ],
+    "a": 3,
+    "ex": "Grace(W2)는 포털이 청구서 관련 문의를 줄여 줄 수 있다고 말합니다."
+   },
+   {
+    "id": "lc3-36-3",
+    "type": "추론",
+    "difficulty": 3,
+    "q": "What does Mr. Kim imply about his team?",
+    "c": [
+     "It has no volunteers.",
+     "It does not use the portal.",
+     "It is very busy.",
+     "It will be reorganized."
+    ],
+    "a": 2,
+    "ex": "이번 달 팀이 인력이 빠듯하다고 하므로 매우 바쁘다는 뜻입니다. 지원자가 없다고 단정한 것은 아닙니다."
+   }
+  ]
+ },
+ {
+  "id": "lc3-37",
+  "part": "3",
+  "difficulty": 1,
+  "script": [
+   {
+    "speaker": "M",
+    "text": "Excuse me, does this bus go to the airport?"
+   },
+   {
+    "speaker": "W",
+    "text": "No, this is the number 12. You need the express line, which stops on the other side of the station."
+   },
+   {
+    "speaker": "M",
+    "text": "Thanks. How often does it run?"
+   },
+   {
+    "speaker": "W",
+    "text": "Every fifteen minutes. But today it may be late because of road construction."
+   },
+   {
+    "speaker": "M",
+    "text": "I have a flight at three, so I should be fine."
+   },
+   {
+    "speaker": "W",
+    "text": "You should be. Just remember to buy your ticket at the machine before boarding."
+   }
+  ],
+  "questions": [
+   {
+    "id": "lc3-37-1",
+    "type": "목적",
+    "difficulty": 1,
+    "q": "What does the man want to know?",
+    "c": [
+     "How much a taxi costs",
+     "Where to buy a ticket",
+     "Which bus goes to the airport",
+     "When a flight departs"
+    ],
+    "a": 2,
+    "ex": "남자는 이 버스가 공항에 가는지 묻고 있습니다."
+   },
+   {
+    "id": "lc3-37-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What does the woman say may cause a delay?",
+    "c": [
+     "Bad weather",
+     "Road construction",
+     "A bus strike",
+     "A broken ticket machine"
+    ],
+    "a": 1,
+    "ex": "오늘 도로 공사 때문에 버스가 늦을 수 있다고 말합니다."
+   },
+   {
+    "id": "lc3-37-3",
+    "type": "다음 행동",
+    "difficulty": 1,
+    "q": "What does the woman remind the man to do?",
+    "c": [
+     "Check in online",
+     "Arrive early",
+     "Carry a map",
+     "Buy a ticket before boarding"
+    ],
+    "a": 3,
+    "ex": "탑승 전에 기계에서 표를 사라고 상기시킵니다."
+   }
+  ]
+ },
+ {
+  "id": "lc3-38",
+  "part": "3",
+  "difficulty": 3,
+  "script": [
+   {
+    "speaker": "M",
+    "text": "Julie, I read your draft of the press release. It's clear, but I think the opening paragraph buries the main news."
+   },
+   {
+    "speaker": "W",
+    "text": "You mean the merger announcement? I wanted to start with a quote from the CEO."
+   },
+   {
+    "speaker": "M",
+    "text": "A quote is good, but readers need to know right away that the two companies are combining."
+   },
+   {
+    "speaker": "W",
+    "text": "I see your point. What if I lead with the merger and move the quote to the second paragraph?"
+   },
+   {
+    "speaker": "M",
+    "text": "That's better. Also, could you double-check the date of the closing? Legal sent an update this morning."
+   },
+   {
+    "speaker": "W",
+    "text": "I'll look at it now and send you a revised version before lunch."
+   }
+  ],
+  "questions": [
+   {
+    "id": "lc3-38-1",
+    "type": "주제",
+    "difficulty": 2,
+    "q": "What are the speakers discussing?",
+    "c": [
+     "A draft press release",
+     "A legal contract",
+     "A company merger celebration",
+     "A new advertising campaign"
+    ],
+    "a": 0,
+    "ex": "보도 자료 초안에 대한 의견 교환입니다."
+   },
+   {
+    "id": "lc3-38-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What does the man suggest changing?",
+    "c": [
+     "The CEO's title",
+     "The font size",
+     "The order of information",
+     "The release date"
+    ],
+    "a": 2,
+    "ex": "남자는 합병 소식이 첫 단락에 묻혀 있다며 정보의 순서를 바꾸자고 제안합니다."
+   },
+   {
+    "id": "lc3-38-3",
+    "type": "다음 행동",
+    "difficulty": 2,
+    "q": "What will the woman do before lunch?",
+    "c": [
+     "Contact the legal team",
+     "Send a revised draft",
+     "Interview the CEO",
+     "Print the release"
+    ],
+    "a": 1,
+    "ex": "여자는 점심 전에 수정본을 보내겠다고 합니다. 날짜 확인은 하지만 법무팀에 연락하겠다고 말하지는 않았습니다."
+   }
+  ]
+ },
+ {
+  "id": "lc3-39",
+  "part": "3",
+  "difficulty": 2,
+  "script": [
+   {
+    "speaker": "W",
+    "text": "Thanks for coming in, Mr. Okoye. I reviewed your résumé, and your experience with logistics software is impressive."
+   },
+   {
+    "speaker": "M",
+    "text": "Thank you. I led the migration to a new tracking system at my previous company, which cut shipping errors by about thirty percent."
+   },
+   {
+    "speaker": "W",
+    "text": "That's exactly what we need. Our warehouse in Dayton is still using paper records."
+   },
+   {
+    "speaker": "M",
+    "text": "I'd be glad to help modernize it. Would the position involve travel?"
+   },
+   {
+    "speaker": "W",
+    "text": "About one week a month to our regional sites. Is that a concern?"
+   },
+   {
+    "speaker": "M",
+    "text": "Not at all. I enjoy it."
+   }
+  ],
+  "questions": [
+   {
+    "id": "lc3-39-1",
+    "type": "장소",
+    "difficulty": 1,
+    "q": "Where is the conversation most likely taking place?",
+    "c": [
+     "At a software exhibition",
+     "At a travel agency",
+     "At a shipping dock",
+     "At a job interview"
+    ],
+    "a": 3,
+    "ex": "경력 검토, 직무 설명, 출장 여부 등으로 보아 면접 자리입니다."
+   },
+   {
+    "id": "lc3-39-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What does the man say he accomplished at his previous company?",
+    "c": [
+     "He reduced shipping errors.",
+     "He designed a tracking device.",
+     "He opened a new warehouse.",
+     "He trained new employees."
+    ],
+    "a": 0,
+    "ex": "새 추적 시스템 도입으로 배송 오류를 약 30% 줄였다고 말합니다."
+   },
+   {
+    "id": "lc3-39-3",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "How often would the man have to travel?",
+    "c": [
+     "Every other month",
+     "About one week per month",
+     "Once a year",
+     "Twice a week"
+    ],
+    "a": 1,
+    "ex": "여자는 한 달에 한 주 정도 출장이 있다고 말합니다."
+   }
+  ]
+ },
+ {
+  "id": "lc3-40",
+  "part": "3",
+  "difficulty": 3,
+  "script": [
+   {
+    "speaker": "M",
+    "text": "Hi, Shirin. I'm trying to decide between two venues for the sales kickoff dinner. The Harbor View can seat a hundred, but it's expensive."
+   },
+   {
+    "speaker": "W",
+    "text": "What's the other one?"
+   },
+   {
+    "speaker": "M",
+    "text": "The Beacon Hotel ballroom. It's about a third cheaper, but it holds only eighty-five people."
+   },
+   {
+    "speaker": "W",
+    "text": "How many have confirmed so far?"
+   },
+   {
+    "speaker": "M",
+    "text": "Seventy-eight, and a few more replies could still come in."
+   },
+   {
+    "speaker": "W",
+    "text": "In that case, I'd pick the cheaper one. Even with a handful of late replies, you'd still be under capacity."
+   }
+  ],
+  "questions": [
+   {
+    "id": "lc3-40-1",
+    "type": "주제",
+    "difficulty": 1,
+    "q": "What are the speakers deciding?",
+    "c": [
+     "When to hold a meeting",
+     "What food to order",
+     "Whom to invite",
+     "Where to hold a dinner"
+    ],
+    "a": 3,
+    "ex": "영업 시작 기념 만찬 장소를 정하는 대화입니다."
+   },
+   {
+    "id": "lc3-40-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What is the main advantage of the Beacon Hotel?",
+    "c": [
+     "It is closer to the office.",
+     "It seats more guests.",
+     "It costs less.",
+     "It has a better view."
+    ],
+    "a": 2,
+    "ex": "Beacon Hotel은 약 3분의 1 저렴합니다."
+   },
+   {
+    "id": "lc3-40-3",
+    "type": "추론",
+    "difficulty": 3,
+    "q": "Why does the woman recommend the Beacon Hotel?",
+    "c": [
+     "The expected attendance fits its capacity.",
+     "It has better food.",
+     "It is newer.",
+     "The Harbor View is fully booked."
+    ],
+    "a": 0,
+    "ex": "확정 인원이 78명이고 정원이 85명이라 늦은 응답이 몇 개 더 와도 수용할 수 있기 때문입니다."
+   }
+  ]
+ },
+ {
+  "id": "lc3-41",
+  "part": "3",
+  "difficulty": 3,
+  "script": [
+   {
+    "speaker": "W",
+    "text": "Thanks for calling Brightside Furniture. How can I help you?"
+   },
+   {
+    "speaker": "M",
+    "text": "I'd like to have a bookcase delivered. I live about twelve kilometers from your store."
+   },
+   {
+    "speaker": "W",
+    "text": "Certainly. The delivery fee depends on the distance. Is the bookcase assembled or flat-packed?"
+   },
+   {
+    "speaker": "M",
+    "text": "Flat-packed. Can your driver assemble it, too?"
+   },
+   {
+    "speaker": "W",
+    "text": "We do offer assembly for an extra twenty dollars, which is billed separately from the delivery fee."
+   },
+   {
+    "speaker": "M",
+    "text": "That's fine. I'll take the assembly. Do you have a time slot on Saturday?"
+   }
+  ],
+  "graphic": "Delivery Zone Fees\nZone | Distance from Store | Fee\nA | Under 5 km | $5\nB | 5–10 km | $9\nC | 10–20 km | $14\nD | Over 20 km | $22",
+  "questions": [
+   {
+    "id": "lc3-41-1",
+    "type": "목적",
+    "difficulty": 1,
+    "q": "Why is the man calling?",
+    "c": [
+     "To arrange a furniture delivery",
+     "To ask for store hours",
+     "To return a bookcase",
+     "To complain about a late order"
+    ],
+    "a": 0,
+    "ex": "남자는 책장 배송을 요청하려고 전화했습니다."
+   },
+   {
+    "id": "lc3-41-2",
+    "type": "시각 자료",
+    "difficulty": 3,
+    "q": "Look at the graphic. How much will the man pay for delivery?",
+    "c": [
+     "$22",
+     "$14",
+     "$5",
+     "$9"
+    ],
+    "a": 1,
+    "ex": "남자의 집은 약 12km 떨어져 있어 10–20km 구간인 Zone C이며 요금은 14달러입니다. 조립비 20달러는 별도입니다."
+   },
+   {
+    "id": "lc3-41-3",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What additional service does the man request?",
+    "c": [
+     "Gift wrapping",
+     "Removal of old furniture",
+     "Extended warranty",
+     "Assembly"
+    ],
+    "a": 3,
+    "ex": "남자는 기사의 조립 서비스를 선택합니다."
+   }
+  ]
+ },
+ {
+  "id": "lc3-42",
+  "part": "3",
+  "difficulty": 2,
+  "script": [
+   {
+    "speaker": "M1",
+    "text": "Good afternoon. I'm Daniel, and this is my colleague Frank. We're here to install the new security cameras."
+   },
+   {
+    "speaker": "W",
+    "text": "Thank you for coming. The lobby cameras are the priority, because we've had a few packages go missing."
+   },
+   {
+    "speaker": "M2",
+    "text": "We can do those first. Is there a place where we can store our equipment while we work?"
+   },
+   {
+    "speaker": "W",
+    "text": "You can use the supply closet by the elevator. Here's the key. I also need to let you know the elevators will be shut off from three to four for inspection."
+   },
+   {
+    "speaker": "M1",
+    "text": "Then we'll plan to finish the lobby before three. We'll move to the parking garage afterward."
+   },
+   {
+    "speaker": "W",
+    "text": "Great. Call me at extension 210 if you need anything."
+   }
+  ],
+  "questions": [
+   {
+    "id": "lc3-42-1",
+    "type": "목적",
+    "difficulty": 1,
+    "q": "Why have the men come to the building?",
+    "c": [
+     "To inspect elevators",
+     "To clean the lobby",
+     "To install cameras",
+     "To deliver packages"
+    ],
+    "a": 2,
+    "ex": "남자들은 새 보안 카메라를 설치하러 왔습니다."
+   },
+   {
+    "id": "lc3-42-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What does the woman give the men?",
+    "c": [
+     "A parking pass",
+     "A floor plan",
+     "A key",
+     "A work schedule"
+    ],
+    "a": 2,
+    "ex": "여자는 비품실 열쇠를 줍니다."
+   },
+   {
+    "id": "lc3-42-3",
+    "type": "추론",
+    "difficulty": 3,
+    "q": "What will happen between three and four?",
+    "c": [
+     "A delivery will arrive.",
+     "The lobby will be closed.",
+     "The parking garage will be cleaned.",
+     "The elevators will be unavailable."
+    ],
+    "a": 3,
+    "ex": "3시부터 4시까지 점검으로 엘리베이터가 꺼진다고 합니다. 이 때문에 로비 작업을 3시 전에 마치려는 것입니다."
+   }
+  ]
+ },
+ {
+  "id": "lc3-43",
+  "part": "3",
+  "difficulty": 3,
+  "script": [
+   {
+    "speaker": "W",
+    "text": "Tomas, you look worried. What's going on?"
+   },
+   {
+    "speaker": "M",
+    "text": "The software demo for the Leeds client is tomorrow, and the new feature keeps crashing on my laptop."
+   },
+   {
+    "speaker": "W",
+    "text": "Did you try it on a different computer?"
+   },
+   {
+    "speaker": "M",
+    "text": "Not yet. I only have this one. The testing lab's computers don't have the latest update."
+   },
+   {
+    "speaker": "W",
+    "text": "Mine does. I'm not using it this afternoon, so you can borrow it to run a few tests."
+   },
+   {
+    "speaker": "M",
+    "text": "That would be a huge help. I'll bring it back before I leave tonight."
+   }
+  ],
+  "questions": [
+   {
+    "id": "lc3-43-1",
+    "type": "주제",
+    "difficulty": 1,
+    "q": "What is the man concerned about?",
+    "c": [
+     "A software demonstration",
+     "A lab schedule",
+     "A client contract",
+     "A laptop purchase"
+    ],
+    "a": 0,
+    "ex": "내일 있을 소프트웨어 시연에서 새 기능이 계속 멈추는 문제를 걱정합니다."
+   },
+   {
+    "id": "lc3-43-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "Why can't the man use the testing lab computers?",
+    "c": [
+     "They are reserved.",
+     "They lack the latest update.",
+     "They are being repaired.",
+     "They are too slow."
+    ],
+    "a": 1,
+    "ex": "시험실 컴퓨터에는 최신 업데이트가 없다고 합니다."
+   },
+   {
+    "id": "lc3-43-3",
+    "type": "의도 파악",
+    "difficulty": 3,
+    "q": "What does the woman mean when she says, \"I'm not using it this afternoon\"?",
+    "c": [
+     "She is offering to lend her laptop.",
+     "She plans to buy a new one.",
+     "She wants to test the software herself.",
+     "She will be absent."
+    ],
+    "a": 0,
+    "ex": "오후에 쓰지 않으니 빌려 가도 좋다는 제안입니다."
+   }
+  ]
+ },
+ {
+  "id": "lc3-44",
+  "part": "3",
+  "difficulty": 2,
+  "script": [
+   {
+    "speaker": "W",
+    "text": "Hi, I'm calling about the community garden. I saw a notice that plots are available for the spring season."
+   },
+   {
+    "speaker": "M",
+    "text": "That's right. We have a few left. Each plot is four by eight feet, and the fee is forty dollars for the season."
+   },
+   {
+    "speaker": "W",
+    "text": "Does that include tools?"
+   },
+   {
+    "speaker": "M",
+    "text": "There's a shared tool shed, but you need to bring your own seeds and gloves."
+   },
+   {
+    "speaker": "W",
+    "text": "That's fine. How do I reserve one?"
+   },
+   {
+    "speaker": "M",
+    "text": "You can fill out the form on our website, and we'll contact you within two days."
+   }
+  ],
+  "questions": [
+   {
+    "id": "lc3-44-1",
+    "type": "주제",
+    "difficulty": 1,
+    "q": "What is the woman asking about?",
+    "c": [
+     "A job opening",
+     "A seed sale",
+     "A garden plot",
+     "A gardening class"
+    ],
+    "a": 2,
+    "ex": "여자는 봄 시즌에 이용 가능한 공동 텃밭 구획에 대해 문의합니다."
+   },
+   {
+    "id": "lc3-44-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What must the woman bring herself?",
+    "c": [
+     "A membership card",
+     "Seeds and gloves",
+     "Water and fertilizer",
+     "A shovel"
+    ],
+    "a": 1,
+    "ex": "공동 도구 창고는 있지만 씨앗과 장갑은 직접 가져와야 합니다."
+   },
+   {
+    "id": "lc3-44-3",
+    "type": "다음 행동",
+    "difficulty": 1,
+    "q": "How can the woman reserve a plot?",
+    "c": [
+     "By visiting the garden",
+     "By paying in person",
+     "By sending a letter",
+     "By completing an online form"
+    ],
+    "a": 3,
+    "ex": "웹사이트의 양식을 작성하면 된다고 안내합니다."
+   }
+  ]
+ },
+ {
+  "id": "lc3-45",
+  "part": "3",
+  "difficulty": 3,
+  "script": [
+   {
+    "speaker": "M",
+    "text": "Ms. Wong, the printing company says our catalog will be ready on the twelfth, not the tenth as planned."
+   },
+   {
+    "speaker": "W",
+    "text": "That's two days later than we told the sales team. They'll be upset."
+   },
+   {
+    "speaker": "M",
+    "text": "I know. The paper supplier was late. I could ask if they would pay extra to rush the job."
+   },
+   {
+    "speaker": "W",
+    "text": "How much extra?"
+   },
+   {
+    "speaker": "M",
+    "text": "About three hundred dollars."
+   },
+   {
+    "speaker": "W",
+    "text": "Hmm, that's within the contingency budget. But let's wait until we hear back from the printer about whether rushing is even possible."
+   }
+  ],
+  "questions": [
+   {
+    "id": "lc3-45-1",
+    "type": "주제",
+    "difficulty": 2,
+    "q": "What problem does the man report?",
+    "c": [
+     "A supplier went out of business.",
+     "A price has increased.",
+     "A catalog will be delayed.",
+     "A sales team has resigned."
+    ],
+    "a": 2,
+    "ex": "카탈로그가 계획보다 이틀 늦은 12일에 준비된다는 문제를 보고합니다."
+   },
+   {
+    "id": "lc3-45-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "According to the man, what caused the problem?",
+    "c": [
+     "A paper supplier was late.",
+     "A driver got lost.",
+     "The design was changed.",
+     "A printer broke down."
+    ],
+    "a": 0,
+    "ex": "종이 공급업체가 늦었다고 합니다."
+   },
+   {
+    "id": "lc3-45-3",
+    "type": "추론",
+    "difficulty": 3,
+    "q": "What does the woman imply about the extra cost?",
+    "c": [
+     "It has already been paid.",
+     "It is affordable but she is not ready to approve it.",
+     "It is too expensive.",
+     "It must be paid by the sales team."
+    ],
+    "a": 1,
+    "ex": "예비비 범위 안이라고 하면서도 인쇄소의 답을 들을 때까지 기다리자고 하므로 비용은 감당 가능하지만 아직 승인하지 않았다는 뜻입니다."
+   }
+  ]
+ },
+ {
+  "id": "lc3-46",
+  "part": "3",
+  "difficulty": 2,
+  "script": [
+   {
+    "speaker": "W",
+    "text": "Welcome to the Maplewood Museum. Would you like to join the guided tour that starts in ten minutes?"
+   },
+   {
+    "speaker": "M",
+    "text": "I'd love to. How long does it take?"
+   },
+   {
+    "speaker": "W",
+    "text": "About an hour. It covers the main galleries, and the guide will take you to the new sculpture exhibit."
+   },
+   {
+    "speaker": "M",
+    "text": "Is there a discount for students? I'm still in graduate school."
+   },
+   {
+    "speaker": "W",
+    "text": "Yes, students pay half price with a valid ID."
+   },
+   {
+    "speaker": "M",
+    "text": "Great. Here's mine. I'll take one ticket, please."
+   }
+  ],
+  "questions": [
+   {
+    "id": "lc3-46-1",
+    "type": "장소",
+    "difficulty": 1,
+    "q": "Where are the speakers?",
+    "c": [
+     "At a theater",
+     "At a university",
+     "At a gallery supply store",
+     "At a museum"
+    ],
+    "a": 3,
+    "ex": "박물관 입구에서 가이드 투어를 안내하는 대화입니다."
+   },
+   {
+    "id": "lc3-46-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What does the woman say about the discount?",
+    "c": [
+     "It ends today.",
+     "Students receive half off.",
+     "Groups get a coupon.",
+     "Seniors enter free."
+    ],
+    "a": 1,
+    "ex": "유효한 학생증을 보여 주면 반값이라고 말합니다."
+   },
+   {
+    "id": "lc3-46-3",
+    "type": "다음 행동",
+    "difficulty": 1,
+    "q": "What will the man do next?",
+    "c": [
+     "Visit the gift shop",
+     "Apply to graduate school",
+     "Join a group of friends",
+     "Buy a ticket"
+    ],
+    "a": 3,
+    "ex": "남자는 학생증을 건네며 표 한 장을 달라고 합니다."
+   }
+  ]
+ },
+ {
+  "id": "lc3-47",
+  "part": "3",
+  "difficulty": 3,
+  "script": [
+   {
+    "speaker": "M",
+    "text": "I need to find a cheaper place to park. The company raised the garage fee again."
+   },
+   {
+    "speaker": "W",
+    "text": "I looked into this last month. I decided that anything over fifteen minutes' walk wasn't worth it, since I'd have to leave earlier."
+   },
+   {
+    "speaker": "M",
+    "text": "That's about right for me, too. And I don't want to spend more than sixty dollars a month."
+   },
+   {
+    "speaker": "W",
+    "text": "Then there's really only one lot that fits both of those limits."
+   },
+   {
+    "speaker": "M",
+    "text": "Perfect. Is there a form I need to fill out?"
+   },
+   {
+    "speaker": "W",
+    "text": "You sign up at the facilities desk. I'll go with you at lunch if you like."
+   }
+  ],
+  "graphic": "Monthly Parking Rates\nLot | Walking Time to Office | Monthly Rate\nNorth Garage | 2 minutes | $120\nElm Street Lot | 5 minutes | $85\nRiverside Lot | 12 minutes | $50\nOpen Lot (Gate 4) | 20 minutes | Free",
+  "questions": [
+   {
+    "id": "lc3-47-1",
+    "type": "주제",
+    "difficulty": 1,
+    "q": "What problem does the man mention?",
+    "c": [
+     "The cost of parking",
+     "A traffic accident",
+     "A long commute",
+     "A lack of garage space"
+    ],
+    "a": 0,
+    "ex": "회사가 주차 요금을 또 올려서 더 싼 곳을 찾고 있습니다."
+   },
+   {
+    "id": "lc3-47-2",
+    "type": "시각 자료",
+    "difficulty": 3,
+    "q": "Look at the graphic. Which lot will the man most likely choose?",
+    "c": [
+     "North Garage",
+     "Elm Street Lot",
+     "Riverside Lot",
+     "Open Lot (Gate 4)"
+    ],
+    "a": 2,
+    "ex": "도보 15분 이내이고 월 60달러 이하인 곳은 12분, 50달러인 Riverside Lot뿐입니다."
+   },
+   {
+    "id": "lc3-47-3",
+    "type": "다음 행동",
+    "difficulty": 2,
+    "q": "What does the woman offer to do?",
+    "c": [
+     "Drive the man to work",
+     "Send an email",
+     "Accompany the man to a desk",
+     "Pay the man's fee"
+    ],
+    "a": 2,
+    "ex": "점심 때 시설 데스크에 함께 가 주겠다고 제안합니다."
+   }
+  ]
+ },
+ {
+  "id": "lc3-48",
+  "part": "3",
+  "difficulty": 2,
+  "script": [
+   {
+    "speaker": "W1",
+    "text": "Hi, Carlos. Have you met our new graphic designer, Miyuki?"
+   },
+   {
+    "speaker": "M",
+    "text": "Not yet. Nice to meet you, Miyuki. Welcome to the marketing team."
+   },
+   {
+    "speaker": "W2",
+    "text": "Thank you. I've heard a lot about the spring campaign. I'd love to see what's been prepared so far."
+   },
+   {
+    "speaker": "W1",
+    "text": "The designs are in a shared folder. Carlos can set up your access this afternoon."
+   },
+   {
+    "speaker": "M",
+    "text": "Sure. I just need your employee ID number."
+   },
+   {
+    "speaker": "W2",
+    "text": "I'll get it from my badge. It's right here."
+   }
+  ],
+  "questions": [
+   {
+    "id": "lc3-48-1",
+    "type": "주제",
+    "difficulty": 1,
+    "q": "What is the main purpose of the conversation?",
+    "c": [
+     "To schedule an interview",
+     "To introduce a new employee",
+     "To plan a party",
+     "To announce a promotion"
+    ],
+    "a": 1,
+    "ex": "새 그래픽 디자이너 Miyuki를 소개하고 접속 준비를 하는 대화입니다."
+   },
+   {
+    "id": "lc3-48-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What does Miyuki want to see?",
+    "c": [
+     "Designs for a campaign",
+     "A product sample",
+     "A budget report",
+     "A list of clients"
+    ],
+    "a": 0,
+    "ex": "Miyuki는 봄 캠페인을 위해 준비된 것들을 보고 싶다고 합니다."
+   },
+   {
+    "id": "lc3-48-3",
+    "type": "다음 행동",
+    "difficulty": 2,
+    "q": "What will Carlos do this afternoon?",
+    "c": [
+     "Order business cards",
+     "Update a badge",
+     "Give a tour",
+     "Set up access to a folder"
+    ],
+    "a": 3,
+    "ex": "Carlos는 공유 폴더 접근 권한을 설정해 줄 예정입니다."
+   }
+  ]
+ },
+ {
+  "id": "lc3-49",
+  "part": "3",
+  "difficulty": 3,
+  "script": [
+   {
+    "speaker": "M",
+    "text": "Hello, this is Gareth from the maintenance team. I'm calling about the water leak on the fourth floor."
+   },
+   {
+    "speaker": "W",
+    "text": "Thanks for getting back to me. It's coming from the ceiling above the break room, and it's getting worse."
+   },
+   {
+    "speaker": "M",
+    "text": "I see. Normally I'd send someone right away, but the plumber won't be here until tomorrow morning."
+   },
+   {
+    "speaker": "W",
+    "text": "Can't someone at least put a bucket under it? We've already moved the coffee machine."
+   },
+   {
+    "speaker": "M",
+    "text": "I'll send someone with a tarp and a bucket within thirty minutes. In the meantime, please keep people away from the area."
+   },
+   {
+    "speaker": "W",
+    "text": "I'll put up a sign. Thanks."
+   }
+  ],
+  "questions": [
+   {
+    "id": "lc3-49-1",
+    "type": "목적",
+    "difficulty": 1,
+    "q": "Why is the man calling?",
+    "c": [
+     "To ask for a payment",
+     "To order supplies",
+     "To respond to a leak report",
+     "To schedule a meeting"
+    ],
+    "a": 2,
+    "ex": "남자는 4층 누수 신고에 대해 답하려고 전화했습니다."
+   },
+   {
+    "id": "lc3-49-2",
+    "type": "추론",
+    "difficulty": 3,
+    "q": "What does the woman imply when she says, \"We've already moved the coffee machine\"?",
+    "c": [
+     "The problem is serious.",
+     "She wants a new machine.",
+     "The leak has stopped.",
+     "The break room is closed permanently."
+    ],
+    "a": 0,
+    "ex": "커피 머신까지 옮겼다는 말은 누수가 이미 심각한 수준이라는 뜻입니다."
+   },
+   {
+    "id": "lc3-49-3",
+    "type": "다음 행동",
+    "difficulty": 2,
+    "q": "What will the woman do next?",
+    "c": [
+     "Move to another floor",
+     "Call the plumber",
+     "Buy a new bucket",
+     "Put up a sign"
+    ],
+    "a": 3,
+    "ex": "여자는 사람들이 그 구역에 접근하지 않도록 표지판을 붙이겠다고 합니다."
+   }
+  ]
+ },
+ {
+  "id": "lc3-50",
+  "part": "3",
+  "difficulty": 2,
+  "script": [
+   {
+    "speaker": "W",
+    "text": "Sanjay, how did the interviews go for the sales assistant position?"
+   },
+   {
+    "speaker": "M",
+    "text": "We met four candidates. Two were strong, but only one has experience with our customer database."
+   },
+   {
+    "speaker": "W",
+    "text": "That's a big plus. When could she start?"
+   },
+   {
+    "speaker": "M",
+    "text": "She'd need to give two weeks' notice to her current employer, so probably the first of next month."
+   },
+   {
+    "speaker": "W",
+    "text": "That works. Let's make her an offer by the end of the week."
+   },
+   {
+    "speaker": "M",
+    "text": "I'll draft the letter and send it to you for approval tomorrow."
+   }
+  ],
+  "questions": [
+   {
+    "id": "lc3-50-1",
+    "type": "주제",
+    "difficulty": 1,
+    "q": "What are the speakers discussing?",
+    "c": [
+     "A database upgrade",
+     "A hiring decision",
+     "A sales target",
+     "A training program"
+    ],
+    "a": 1,
+    "ex": "영업 보조 직책의 면접 결과와 채용 결정에 대한 대화입니다."
+   },
+   {
+    "id": "lc3-50-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "Why is one candidate preferred?",
+    "c": [
+     "She can start immediately.",
+     "She has a degree in sales.",
+     "She knows the customer database.",
+     "She asked for a low salary."
+    ],
+    "a": 2,
+    "ex": "한 후보만이 고객 데이터베이스 경험이 있다는 점이 장점으로 언급됩니다."
+   },
+   {
+    "id": "lc3-50-3",
+    "type": "다음 행동",
+    "difficulty": 2,
+    "q": "What will the man do tomorrow?",
+    "c": [
+     "Interview more candidates",
+     "Send a draft letter for approval",
+     "Notify the other candidates",
+     "Visit the candidate's employer"
+    ],
+    "a": 1,
+    "ex": "남자는 제안서 초안을 작성해 내일 승인을 받으러 보내겠다고 합니다."
+   }
+  ]
+ },
+ {
+  "id": "lc3-51",
+  "part": "3",
+  "difficulty": 3,
+  "script": [
+   {
+    "speaker": "W",
+    "text": "Dario, are you all set for the trip to the Lisbon conference?"
+   },
+   {
+    "speaker": "M",
+    "text": "Almost. My flight departs at ten thirty, and the airline says to be at the airport ninety minutes before an international departure."
+   },
+   {
+    "speaker": "W",
+    "text": "Then you'll want the latest bus that still gets you there in time. Don't cut it too close."
+   },
+   {
+    "speaker": "M",
+    "text": "Good point. There's a schedule posted on the transit website."
+   },
+   {
+    "speaker": "W",
+    "text": "Also, remember to bring the printed registration confirmation. They check it at the entrance."
+   }
+  ],
+  "graphic": "Bus Route 8 — Weekday Departures from Central Station\nDeparture | Arrives at Airport\n7:10 a.m. | 7:50 a.m.\n8:00 a.m. | 8:40 a.m.\n8:45 a.m. | 9:25 a.m.\n9:30 a.m. | 10:10 a.m.",
+  "questions": [
+   {
+    "id": "lc3-51-1",
+    "type": "주제",
+    "difficulty": 1,
+    "q": "What are the speakers discussing?",
+    "c": [
+     "Preparations for a business trip",
+     "An airline strike",
+     "A new bus route",
+     "A hotel reservation"
+    ],
+    "a": 0,
+    "ex": "리스본 학회 출장 준비에 대한 대화입니다."
+   },
+   {
+    "id": "lc3-51-2",
+    "type": "시각 자료",
+    "difficulty": 3,
+    "q": "Look at the graphic. Which bus will the man most likely take?",
+    "c": [
+     "The 9:30 a.m. bus",
+     "The 7:10 a.m. bus",
+     "The 8:45 a.m. bus",
+     "The 8:00 a.m. bus"
+    ],
+    "a": 3,
+    "ex": "10시 30분 비행기이고 90분 전인 9시까지 공항에 도착해야 합니다. 9시 이전에 도착하는 마지막 버스는 8:40에 도착하는 8:00 버스입니다."
+   },
+   {
+    "id": "lc3-51-3",
+    "type": "다음 행동",
+    "difficulty": 1,
+    "q": "What does the woman remind the man to bring?",
+    "c": [
+     "A printed confirmation",
+     "A passport photo",
+     "A business card",
+     "A parking pass"
+    ],
+    "a": 0,
+    "ex": "여자는 인쇄한 등록 확인서를 가져가라고 상기시킵니다."
+   }
+  ]
+ },
+ {
+  "id": "lc3-52",
+  "part": "3",
+  "difficulty": 2,
+  "script": [
+   {
+    "speaker": "M1",
+    "text": "Thanks for meeting with us, Ms. Alvarez. We're both on the new-store planning committee."
+   },
+   {
+    "speaker": "W",
+    "text": "Happy to help. I understand you want to know about foot traffic around the Westgate Mall."
+   },
+   {
+    "speaker": "M2",
+    "text": "Yes. We're leaning toward opening our next store there, but the rent is higher than anywhere else we've looked."
+   },
+   {
+    "speaker": "W",
+    "text": "In my experience, it pays off. About twenty thousand people visit each weekend."
+   },
+   {
+    "speaker": "M1",
+    "text": "That's helpful. Could you send us the traffic report you mentioned?"
+   },
+   {
+    "speaker": "W",
+    "text": "Sure. I'll email it to both of you by tomorrow."
+   }
+  ],
+  "questions": [
+   {
+    "id": "lc3-52-1",
+    "type": "주제",
+    "difficulty": 2,
+    "q": "What are the speakers talking about?",
+    "c": [
+     "Reducing a rent",
+     "Planning a mall renovation",
+     "Choosing a location for a store",
+     "Hiring mall security"
+    ],
+    "a": 2,
+    "ex": "새 매장을 열 위치로 Westgate Mall을 고려하는 대화입니다."
+   },
+   {
+    "id": "lc3-52-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What concern do the men have about the mall?",
+    "c": [
+     "There is not enough parking.",
+     "The rent is expensive.",
+     "Few customers visit it.",
+     "It is too far from their office."
+    ],
+    "a": 1,
+    "ex": "남자들은 임대료가 다른 곳보다 높다는 점을 걱정합니다."
+   },
+   {
+    "id": "lc3-52-3",
+    "type": "다음 행동",
+    "difficulty": 1,
+    "q": "What will Ms. Alvarez do tomorrow?",
+    "c": [
+     "Tour the mall",
+     "Sign a lease",
+     "Visit the committee",
+     "Email a report"
+    ],
+    "a": 3,
+    "ex": "Ms. Alvarez는 내일까지 교통량 보고서를 이메일로 보내겠다고 합니다."
+   }
+  ]
+ },
+ {
+  "id": "lc3-53",
+  "part": "3",
+  "difficulty": 3,
+  "script": [
+   {
+    "speaker": "W",
+    "text": "Mr. Lim, have you had a chance to look at my proposal for the new filing system?"
+   },
+   {
+    "speaker": "M",
+    "text": "I read it last night. The idea is sound, but I'm concerned about the cost of the scanning equipment."
+   },
+   {
+    "speaker": "W",
+    "text": "I got a quote for refurbished scanners, which are about forty percent cheaper, and the vendor offers a one-year warranty."
+   },
+   {
+    "speaker": "M",
+    "text": "That helps. What about training for the staff?"
+   },
+   {
+    "speaker": "W",
+    "text": "The vendor includes two online sessions, and I can handle follow-up questions myself."
+   },
+   {
+    "speaker": "M",
+    "text": "Then I think we can move forward. Please put the final numbers in a one-page summary for the budget committee."
+   }
+  ],
+  "questions": [
+   {
+    "id": "lc3-53-1",
+    "type": "목적",
+    "difficulty": 2,
+    "q": "What is the woman's proposal about?",
+    "c": [
+     "An office relocation",
+     "A warranty extension",
+     "A new filing system",
+     "A staff reorganization"
+    ],
+    "a": 2,
+    "ex": "여자는 새로운 문서 보관(파일링) 시스템을 제안했습니다."
+   },
+   {
+    "id": "lc3-53-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "How does the woman reduce the cost?",
+    "c": [
+     "By purchasing refurbished equipment",
+     "By hiring fewer workers",
+     "By postponing the project",
+     "By negotiating a discount on training"
+    ],
+    "a": 0,
+    "ex": "여자는 약 40% 저렴한 재생 스캐너 견적을 받았다고 말합니다."
+   },
+   {
+    "id": "lc3-53-3",
+    "type": "다음 행동",
+    "difficulty": 2,
+    "q": "What does the man ask the woman to prepare?",
+    "c": [
+     "A staff survey",
+     "A vendor contract",
+     "A training video",
+     "A one-page summary"
+    ],
+    "a": 3,
+    "ex": "남자는 예산 위원회를 위해 최종 수치를 한 쪽 요약으로 정리해 달라고 합니다."
+   }
+  ]
+ },
+ {
+  "id": "lc3-54",
+  "part": "3",
+  "difficulty": 2,
+  "script": [
+   {
+    "speaker": "W",
+    "text": "Have you decided which class to sign up for, Nathan?"
+   },
+   {
+    "speaker": "M",
+    "text": "I'd like something that builds strength, but not too intense. I work until five thirty, so I need a class that starts after that."
+   },
+   {
+    "speaker": "W",
+    "text": "I've done the one on Tuesdays and Thursdays at seven, and it really improved my posture. I think you'd like it."
+   },
+   {
+    "speaker": "M",
+    "text": "Sounds good. And the other evening class I was considering conflicts with my language lesson anyway."
+   },
+   {
+    "speaker": "W",
+    "text": "Great! Let's go together next week."
+   }
+  ],
+  "graphic": "Fitness Center — Spring Class Schedule\nClass | Day | Time\nYoga | Mon / Wed | 6:00 p.m.\nSpin | Tue / Thu | 6:00 p.m.\nBoxing | Mon / Wed | 7:00 p.m.\nPilates | Tue / Thu | 7:00 p.m.",
+  "questions": [
+   {
+    "id": "lc3-54-1",
+    "type": "주제",
+    "difficulty": 1,
+    "q": "What are the speakers mainly discussing?",
+    "c": [
+     "Renewing a membership",
+     "Choosing an exercise class",
+     "Moving to a new gym",
+     "Buying exercise equipment"
+    ],
+    "a": 1,
+    "ex": "남자가 어떤 운동 수업을 들을지 고르는 대화입니다."
+   },
+   {
+    "id": "lc3-54-2",
+    "type": "시각 자료",
+    "difficulty": 3,
+    "q": "Look at the graphic. Which class does the woman recommend?",
+    "c": [
+     "Yoga",
+     "Boxing",
+     "Spin",
+     "Pilates"
+    ],
+    "a": 3,
+    "ex": "여자가 추천한 수업은 화·목 오후 7시에 열리는 Pilates입니다."
+   },
+   {
+    "id": "lc3-54-3",
+    "type": "추론",
+    "difficulty": 2,
+    "q": "What does the man say about his schedule?",
+    "c": [
+     "He works on weekends.",
+     "He finishes work at four.",
+     "He has a language lesson in the evening.",
+     "He cannot attend on Tuesdays."
+    ],
+    "a": 2,
+    "ex": "다른 저녁 수업은 어학 수업과 겹친다고 말합니다."
+   }
+  ]
+ },
+ {
+  "id": "lc3-55",
+  "part": "3",
+  "difficulty": 3,
+  "script": [
+   {
+    "speaker": "W1",
+    "text": "Have you both seen the budget request from the research department?"
+   },
+   {
+    "speaker": "M",
+    "text": "I did. They're asking for twice as much as last year, which seems like a lot."
+   },
+   {
+    "speaker": "W2",
+    "text": "In their defense, they're adding two new lab technicians, and the equipment costs have gone up."
+   },
+   {
+    "speaker": "W1",
+    "text": "True, but I'd like them to justify the full increase. Could you ask for a breakdown, Nina?"
+   },
+   {
+    "speaker": "W2",
+    "text": "Certainly. I'll ask them to send it in writing before our next meeting."
+   },
+   {
+    "speaker": "M",
+    "text": "I'd also suggest approving the technicians first, since the work can't proceed without them."
+   }
+  ],
+  "questions": [
+   {
+    "id": "lc3-55-1",
+    "type": "주제",
+    "difficulty": 2,
+    "q": "What are the speakers discussing?",
+    "c": [
+     "A budget request",
+     "A research result",
+     "A hiring freeze",
+     "A lab accident"
+    ],
+    "a": 0,
+    "ex": "연구 부서의 예산 요청에 대한 논의입니다."
+   },
+   {
+    "id": "lc3-55-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "Why does the research department need more money?",
+    "c": [
+     "It is closing a lab.",
+     "It is hiring more staff.",
+     "It lost a grant.",
+     "It is moving to a new building."
+    ],
+    "a": 1,
+    "ex": "연구 부서는 두 명의 실험 기사를 새로 채용하고 장비 비용이 올랐다고 합니다."
+   },
+   {
+    "id": "lc3-55-3",
+    "type": "다음 행동",
+    "difficulty": 2,
+    "q": "What will Nina most likely do?",
+    "c": [
+     "Request a detailed cost breakdown",
+     "Approve the full budget",
+     "Interview technicians",
+     "Visit the lab"
+    ],
+    "a": 0,
+    "ex": "Nina(W2)는 부서에 서면 내역을 요청하겠다고 합니다."
+   }
+  ]
+ },
+ {
+  "id": "lc3-56",
+  "part": "3",
+  "difficulty": 2,
+  "script": [
+   {
+    "speaker": "M",
+    "text": "Pardon me, I'm looking for the returns counter. I bought this jacket yesterday, but it's too small."
+   },
+   {
+    "speaker": "W",
+    "text": "The returns desk is on the second floor, but I can help you here. Do you have your receipt?"
+   },
+   {
+    "speaker": "M",
+    "text": "Yes, here it is. I'd prefer an exchange for a larger size rather than a refund."
+   },
+   {
+    "speaker": "W",
+    "text": "Let me check. We have the large in navy, but not in black."
+   },
+   {
+    "speaker": "M",
+    "text": "Navy is fine, thanks. Is there any price difference?"
+   },
+   {
+    "speaker": "W",
+    "text": "No, they're the same price. I'll go get it from the stockroom."
+   }
+  ],
+  "questions": [
+   {
+    "id": "lc3-56-1",
+    "type": "장소",
+    "difficulty": 1,
+    "q": "Where does the conversation most likely take place?",
+    "c": [
+     "In a warehouse",
+     "In a post office",
+     "In a tailor shop",
+     "In a clothing store"
+    ],
+    "a": 3,
+    "ex": "재킷 교환 문의로 보아 의류 매장입니다."
+   },
+   {
+    "id": "lc3-56-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What problem does the man mention?",
+    "c": [
+     "A receipt is missing.",
+     "A jacket is too small.",
+     "A price is incorrect.",
+     "A jacket is damaged."
+    ],
+    "a": 1,
+    "ex": "재킷이 너무 작다고 말합니다."
+   },
+   {
+    "id": "lc3-56-3",
+    "type": "다음 행동",
+    "difficulty": 1,
+    "q": "What will the woman do next?",
+    "c": [
+     "Call the manager",
+     "Take the man to the second floor",
+     "Get an item from the stockroom",
+     "Process a refund"
+    ],
+    "a": 2,
+    "ex": "여자는 창고에서 재킷을 가져오겠다고 합니다."
+   }
+  ]
+ },
+ {
+  "id": "lc3-57",
+  "part": "3",
+  "difficulty": 3,
+  "script": [
+   {
+    "speaker": "W",
+    "text": "Hi, I'm calling about the weekend workshops at the Elmhurst Arts Center. Do I need to be a member to register?"
+   },
+   {
+    "speaker": "M",
+    "text": "No, but members get a discount. If you join today, the membership is only twenty dollars for a year."
+   },
+   {
+    "speaker": "W",
+    "text": "I'm only interested in one workshop, the one on editing digital images. Would it be cheaper to join?"
+   },
+   {
+    "speaker": "M",
+    "text": "Let me do the math. With the membership, you'd pay the member price plus twenty dollars."
+   },
+   {
+    "speaker": "W",
+    "text": "So it would actually cost more than the regular price. I'll just register as a non-member."
+   },
+   {
+    "speaker": "M",
+    "text": "That's fine. Can I take your credit card number?"
+   }
+  ],
+  "graphic": "Workshop Fees\nWorkshop | Members | Non-members\nPottery Basics | $30 | $45\nWatercolor Painting | $25 | $40\nPhoto Editing | $35 | $50\nWoodworking | $40 | $60",
+  "questions": [
+   {
+    "id": "lc3-57-1",
+    "type": "목적",
+    "difficulty": 1,
+    "q": "Why is the woman calling?",
+    "c": [
+     "To ask about workshop registration",
+     "To volunteer at the center",
+     "To rent a studio",
+     "To cancel a class"
+    ],
+    "a": 0,
+    "ex": "여자는 주말 워크숍 등록에 대해 문의합니다."
+   },
+   {
+    "id": "lc3-57-2",
+    "type": "시각 자료",
+    "difficulty": 3,
+    "q": "Look at the graphic. How much will the woman pay?",
+    "c": [
+     "$55",
+     "$35",
+     "$15",
+     "$50"
+    ],
+    "a": 3,
+    "ex": "여자가 듣는 것은 이미지 편집인 Photo Editing이고, 비회원 가격은 50달러입니다. 회원 가격 35달러에 가입비 20달러를 더하면 55달러여서 더 비쌉니다."
+   },
+   {
+    "id": "lc3-57-3",
+    "type": "다음 행동",
+    "difficulty": 1,
+    "q": "What will the man ask the woman for?",
+    "c": [
+     "Her membership number",
+     "Her credit card number",
+     "Her address",
+     "Her email address"
+    ],
+    "a": 1,
+    "ex": "남자는 신용카드 번호를 받겠다고 합니다."
+   }
+  ]
+ },
+ {
+  "id": "lc3-58",
+  "part": "3",
+  "difficulty": 2,
+  "script": [
+   {
+    "speaker": "M",
+    "text": "Rebecca, the clients from Seoul arrive on Tuesday. Have you booked their hotel?"
+   },
+   {
+    "speaker": "W",
+    "text": "Yes, I reserved three rooms at the Grand Plaza for four nights. It's just a short walk from our office."
+   },
+   {
+    "speaker": "M",
+    "text": "Good. What about transportation from the airport?"
+   },
+   {
+    "speaker": "W",
+    "text": "I arranged a shuttle service. The driver will hold a sign with the company name."
+   },
+   {
+    "speaker": "M",
+    "text": "And the welcome dinner?"
+   },
+   {
+    "speaker": "W",
+    "text": "That's the one thing I haven't finalized. The Italian restaurant I wanted is booked, so I'm trying another place."
+   }
+  ],
+  "questions": [
+   {
+    "id": "lc3-58-1",
+    "type": "주제",
+    "difficulty": 1,
+    "q": "What are the speakers discussing?",
+    "c": [
+     "A company anniversary",
+     "A flight cancellation",
+     "Preparations for a client visit",
+     "A hotel renovation"
+    ],
+    "a": 2,
+    "ex": "서울에서 오는 고객 방문을 위한 준비 상황에 대한 대화입니다."
+   },
+   {
+    "id": "lc3-58-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What has the woman arranged for the clients' arrival?",
+    "c": [
+     "A shuttle service",
+     "A press conference",
+     "A rental car",
+     "A city tour"
+    ],
+    "a": 0,
+    "ex": "공항에서 이동할 셔틀 서비스를 마련했습니다."
+   },
+   {
+    "id": "lc3-58-3",
+    "type": "추론",
+    "difficulty": 3,
+    "q": "What does the woman imply about the welcome dinner?",
+    "c": [
+     "It will be held in the office.",
+     "It is not yet arranged.",
+     "It will be at the hotel.",
+     "It has been canceled."
+    ],
+    "a": 1,
+    "ex": "원하는 식당이 예약이 차서 다른 곳을 알아보는 중이라는 말은 아직 확정되지 않았다는 뜻입니다."
+   }
+  ]
+ },
+ {
+  "id": "lc3-59",
+  "part": "3",
+  "difficulty": 3,
+  "script": [
+   {
+    "speaker": "W",
+    "text": "Pedro, have you looked at the schedule for Friday's product launch?"
+   },
+   {
+    "speaker": "M",
+    "text": "I did. The keynote is at ten, but the demo room isn't available until eleven. That leaves a gap."
+   },
+   {
+    "speaker": "W",
+    "text": "What if we move the keynote back an hour? Then the demo follows right after it."
+   },
+   {
+    "speaker": "M",
+    "text": "I don't think the speaker can do that. She has to leave for the airport by noon to catch a return flight."
+   },
+   {
+    "speaker": "W",
+    "text": "That's tight. Okay, then let's keep the keynote at ten and add a networking break before the demo."
+   },
+   {
+    "speaker": "M",
+    "text": "Good idea. I'll update the program and notify the attendees."
+   }
+  ],
+  "questions": [
+   {
+    "id": "lc3-59-1",
+    "type": "주제",
+    "difficulty": 2,
+    "q": "What problem are the speakers trying to solve?",
+    "c": [
+     "A venue change",
+     "A speaker cancellation",
+     "A lack of attendees",
+     "A gap in an event schedule"
+    ],
+    "a": 3,
+    "ex": "기조연설과 시연 사이에 비는 시간이 문제입니다."
+   },
+   {
+    "id": "lc3-59-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "Why can't the keynote be moved later?",
+    "c": [
+     "The room is booked.",
+     "Attendees would leave.",
+     "The speaker must leave before noon.",
+     "The demo takes too long."
+    ],
+    "a": 2,
+    "ex": "연사가 정오까지 공항으로 출발해야 해서 기조연설을 한 시간 늦출 수 없다고 합니다."
+   },
+   {
+    "id": "lc3-59-3",
+    "type": "다음 행동",
+    "difficulty": 2,
+    "q": "What will the man do next?",
+    "c": [
+     "Revise a program",
+     "Book a flight",
+     "Call the speaker",
+     "Cancel the demo"
+    ],
+    "a": 0,
+    "ex": "남자는 프로그램을 수정하고 참석자에게 알리겠다고 합니다."
+   }
+  ]
+ },
+ {
+  "id": "lc3-60",
+  "part": "3",
+  "difficulty": 2,
+  "script": [
+   {
+    "speaker": "W",
+    "text": "Hello, Clearview Dental. How may I help you?"
+   },
+   {
+    "speaker": "M",
+    "text": "Hi, I'm calling to reschedule my cleaning on Thursday at nine. I have to travel for work that day."
+   },
+   {
+    "speaker": "W",
+    "text": "Certainly. I have an opening next Monday at ten or the following Wednesday at one."
+   },
+   {
+    "speaker": "M",
+    "text": "Monday would be great. By the way, I recently changed my insurance. Do I need to give you the new card?"
+   },
+   {
+    "speaker": "W",
+    "text": "Yes, please bring it with you, and arrive ten minutes early to update your information."
+   }
+  ],
+  "questions": [
+   {
+    "id": "lc3-60-1",
+    "type": "목적",
+    "difficulty": 1,
+    "q": "Why is the man calling?",
+    "c": [
+     "To report a problem",
+     "To ask about prices",
+     "To change an appointment",
+     "To cancel his insurance"
+    ],
+    "a": 2,
+    "ex": "남자는 목요일 치아 세정 예약을 변경하려고 전화했습니다."
+   },
+   {
+    "id": "lc3-60-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "Why can't the man come on Thursday?",
+    "c": [
+     "The office is closed.",
+     "He will be traveling.",
+     "He has a meeting.",
+     "He is sick."
+    ],
+    "a": 1,
+    "ex": "그날 출장을 가야 한다고 말합니다."
+   },
+   {
+    "id": "lc3-60-3",
+    "type": "다음 행동",
+    "difficulty": 2,
+    "q": "What does the woman ask the man to do?",
+    "c": [
+     "Call back tomorrow",
+     "Send a form by email",
+     "Pay in advance",
+     "Bring his new insurance card"
+    ],
+    "a": 3,
+    "ex": "여자는 새 보험 카드를 가져오고 10분 일찍 도착하라고 합니다."
+   }
+  ]
+ },
+ {
+  "id": "lc3-61",
+  "part": "3",
+  "difficulty": 3,
+  "script": [
+   {
+    "speaker": "W1",
+    "text": "Good morning, everyone. Let's start with the status of the website redesign."
+   },
+   {
+    "speaker": "M",
+    "text": "The new homepage is done, but the checkout page is behind schedule. The payment provider changed its requirements."
+   },
+   {
+    "speaker": "W2",
+    "text": "How far behind are we?"
+   },
+   {
+    "speaker": "M",
+    "text": "About a week. I don't think we can launch on the first as planned."
+   },
+   {
+    "speaker": "W1",
+    "text": "Hmm. The marketing campaign is already scheduled for that date, though."
+   },
+   {
+    "speaker": "W2",
+    "text": "We can move the campaign by a week. I'll check with the agency this afternoon and let you know."
+   }
+  ],
+  "questions": [
+   {
+    "id": "lc3-61-1",
+    "type": "주제",
+    "difficulty": 2,
+    "q": "What is the main topic of the meeting?",
+    "c": [
+     "An advertising agency",
+     "The progress of a website project",
+     "A hiring plan",
+     "A payment provider contract"
+    ],
+    "a": 1,
+    "ex": "웹사이트 개편 프로젝트의 진행 상황이 안건입니다."
+   },
+   {
+    "id": "lc3-61-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "Why is the checkout page delayed?",
+    "c": [
+     "The budget was cut.",
+     "A designer left.",
+     "A requirement was changed.",
+     "A server failed."
+    ],
+    "a": 2,
+    "ex": "결제 서비스 업체가 요건을 바꿨기 때문입니다."
+   },
+   {
+    "id": "lc3-61-3",
+    "type": "다음 행동",
+    "difficulty": 2,
+    "q": "What will the second woman do this afternoon?",
+    "c": [
+     "Test the homepage",
+     "Call the payment provider",
+     "Launch the campaign",
+     "Contact an agency"
+    ],
+    "a": 3,
+    "ex": "W2는 오후에 대행사와 확인해 알려 주겠다고 합니다."
+   }
+  ]
+ },
+ {
+  "id": "lc3-62",
+  "part": "3",
+  "difficulty": 2,
+  "script": [
+   {
+    "speaker": "M",
+    "text": "Hi, I'd like to open a business account. I'm starting a small catering company."
+   },
+   {
+    "speaker": "W",
+    "text": "Congratulations! You'll need two forms of identification and your business registration certificate."
+   },
+   {
+    "speaker": "M",
+    "text": "I have my passport and driver's license, but the registration is still being processed."
+   },
+   {
+    "speaker": "W",
+    "text": "In that case, I'm afraid we can't open the account today. The city usually mails the certificate within a week."
+   },
+   {
+    "speaker": "M",
+    "text": "I see. Could I make an appointment for next week so that I don't have to wait in line?"
+   },
+   {
+    "speaker": "W",
+    "text": "Absolutely. How about Wednesday at eleven?"
+   }
+  ],
+  "questions": [
+   {
+    "id": "lc3-62-1",
+    "type": "장소",
+    "difficulty": 1,
+    "q": "Where is the conversation taking place?",
+    "c": [
+     "At a bank",
+     "At a post office",
+     "At a restaurant",
+     "At a city office"
+    ],
+    "a": 0,
+    "ex": "사업자 계좌를 개설하려는 대화이므로 은행입니다."
+   },
+   {
+    "id": "lc3-62-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "Why can't the account be opened today?",
+    "c": [
+     "The man lacks identification.",
+     "A document is not available yet.",
+     "The system is down.",
+     "A fee has not been paid."
+    ],
+    "a": 1,
+    "ex": "남자의 사업자 등록증이 아직 처리 중이어서 발급되지 않았습니다."
+   },
+   {
+    "id": "lc3-62-3",
+    "type": "다음 행동",
+    "difficulty": 1,
+    "q": "What does the man ask to do?",
+    "c": [
+     "Pay a fee",
+     "Speak with a manager",
+     "Cancel an order",
+     "Make an appointment"
+    ],
+    "a": 3,
+    "ex": "남자는 다음 주에 예약을 잡을 수 있느냐고 묻습니다."
+   }
+  ]
+ },
+ {
+  "id": "lc3-63",
+  "part": "3",
+  "difficulty": 3,
+  "script": [
+   {
+    "speaker": "M1",
+    "text": "Welcome to the safety orientation. I'm Terrence, the plant supervisor, and this is Ms. Gomez from the training department."
+   },
+   {
+    "speaker": "W",
+    "text": "Hi, everyone. Please put on your safety glasses and gloves before entering the floor."
+   },
+   {
+    "speaker": "M2",
+    "text": "Excuse me, is hearing protection required, too?"
+   },
+   {
+    "speaker": "W",
+    "text": "Only in the cutting area. The earplugs are in the bins by the door."
+   },
+   {
+    "speaker": "M1",
+    "text": "After the tour, you'll each be assigned to a team. Please stay with your team leader at all times."
+   },
+   {
+    "speaker": "M2",
+    "text": "Understood. Thanks."
+   }
+  ],
+  "questions": [
+   {
+    "id": "lc3-63-1",
+    "type": "목적",
+    "difficulty": 1,
+    "q": "What is the purpose of the event?",
+    "c": [
+     "To inspect equipment",
+     "To introduce a product",
+     "To orient new employees on safety",
+     "To celebrate a milestone"
+    ],
+    "a": 2,
+    "ex": "공장 안전 오리엔테이션입니다."
+   },
+   {
+    "id": "lc3-63-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "According to the woman, where are earplugs required?",
+    "c": [
+     "In the cutting area",
+     "In the loading dock",
+     "In the office",
+     "In the entire plant"
+    ],
+    "a": 0,
+    "ex": "귀마개는 절단 구역에서만 필요하다고 합니다."
+   },
+   {
+    "id": "lc3-63-3",
+    "type": "추론",
+    "difficulty": 3,
+    "q": "Who most likely is the second man?",
+    "c": [
+     "A trainer",
+     "A new employee",
+     "An inspector",
+     "A plant supervisor"
+    ],
+    "a": 1,
+    "ex": "M2는 오리엔테이션 참가자로 질문을 하고 팀 배정을 받을 사람이므로 신입 직원입니다."
+   }
+  ]
+ },
+ {
+  "id": "lc3-64",
+  "part": "3",
+  "difficulty": 3,
+  "script": [
+   {
+    "speaker": "W",
+    "text": "Gerald, I'm looking over the registration numbers for next week's seminars, and one of them has a problem."
+   },
+   {
+    "speaker": "M",
+    "text": "Is it the one that's popular every year?"
+   },
+   {
+    "speaker": "W",
+    "text": "No, that one fits fine. It's the other one. It has more people signed up than the room can hold."
+   },
+   {
+    "speaker": "M",
+    "text": "We could move it to the auditorium, but that's already booked for the all-staff meeting."
+   },
+   {
+    "speaker": "W",
+    "text": "What about the training annex? It seats forty."
+   },
+   {
+    "speaker": "M",
+    "text": "That works. I'll update the registration page and email the participants."
+   }
+  ],
+  "graphic": "Seminar Rooms — Registration Totals\nSeminar | Registered | Room Capacity\nLeadership Skills | 18 | 25\nData Analysis | 34 | 30\nPublic Speaking | 22 | 25\nTime Management | 41 | 45",
+  "questions": [
+   {
+    "id": "lc3-64-1",
+    "type": "주제",
+    "difficulty": 1,
+    "q": "What problem does the woman mention?",
+    "c": [
+     "A seminar was canceled.",
+     "A speaker is unavailable.",
+     "A deadline was missed.",
+     "A room is too small for a seminar."
+    ],
+    "a": 3,
+    "ex": "한 세미나의 등록 인원이 방의 정원을 넘었다는 문제입니다."
+   },
+   {
+    "id": "lc3-64-2",
+    "type": "시각 자료",
+    "difficulty": 3,
+    "q": "Look at the graphic. Which seminar is the woman concerned about?",
+    "c": [
+     "Data Analysis",
+     "Time Management",
+     "Leadership Skills",
+     "Public Speaking"
+    ],
+    "a": 0,
+    "ex": "등록자 34명이 정원 30명을 초과한 세미나는 Data Analysis입니다. Time Management는 41명이지만 정원 45명이라 문제가 없습니다."
+   },
+   {
+    "id": "lc3-64-3",
+    "type": "다음 행동",
+    "difficulty": 2,
+    "q": "What will the man do next?",
+    "c": [
+     "Reserve the auditorium",
+     "Call a speaker",
+     "Update a web page",
+     "Print some handouts"
+    ],
+    "a": 2,
+    "ex": "남자는 등록 페이지를 수정하고 참가자에게 메일을 보내겠다고 합니다."
+   }
+  ]
+ },
+ {
+  "id": "lc3-65",
+  "part": "3",
+  "difficulty": 2,
+  "script": [
+   {
+    "speaker": "W",
+    "text": "Dr. Ahn's office. How can I help you?"
+   },
+   {
+    "speaker": "M",
+    "text": "Hello, this is Michael Torres. I have an appointment tomorrow at two, but I'm stuck at the airport. My flight was delayed."
+   },
+   {
+    "speaker": "W",
+    "text": "I see. When do you expect to arrive?"
+   },
+   {
+    "speaker": "M",
+    "text": "Probably around four. Is there any way to see the doctor then?"
+   },
+   {
+    "speaker": "W",
+    "text": "The doctor has a patient at four, but there's a slot at four forty-five. Would that work?"
+   },
+   {
+    "speaker": "M",
+    "text": "That's perfect. Thank you for being flexible."
+   }
+  ],
+  "questions": [
+   {
+    "id": "lc3-65-1",
+    "type": "목적",
+    "difficulty": 1,
+    "q": "Why is the man calling?",
+    "c": [
+     "He lost a prescription.",
+     "His doctor is ill.",
+     "His insurance expired.",
+     "His flight is delayed."
+    ],
+    "a": 3,
+    "ex": "남자는 비행기가 지연되어 예약 시각에 갈 수 없다고 알리려고 전화했습니다."
+   },
+   {
+    "id": "lc3-65-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What does the woman offer?",
+    "c": [
+     "A refund",
+     "A later appointment time",
+     "A home visit",
+     "A new doctor"
+    ],
+    "a": 1,
+    "ex": "여자는 4시 45분에 가능한 시간을 제안합니다."
+   },
+   {
+    "id": "lc3-65-3",
+    "type": "의도 파악",
+    "difficulty": 3,
+    "q": "What does the man mean when he says, \"That's perfect\"?",
+    "c": [
+     "He wants to cancel.",
+     "He wants a different doctor.",
+     "He accepts the offered time.",
+     "He needs more time."
+    ],
+    "a": 2,
+    "ex": "제안받은 4시 45분 예약을 수락한다는 뜻입니다."
+   }
+  ]
+ },
+ {
+  "id": "lc3-66",
+  "part": "3",
+  "difficulty": 3,
+  "script": [
+   {
+    "speaker": "W",
+    "text": "Alan, the new copier on the third floor keeps jamming, and two people have complained already."
+   },
+   {
+    "speaker": "M",
+    "text": "I know. I called the vendor, and they said it's a problem with the paper tray. They'll replace it free of charge."
+   },
+   {
+    "speaker": "W",
+    "text": "When?"
+   },
+   {
+    "speaker": "M",
+    "text": "Next Tuesday. In the meantime, I'd suggest everyone use the printer on the second floor."
+   },
+   {
+    "speaker": "W",
+    "text": "That's a bit of a hike for the people on three. Can we put up a notice about the delay?"
+   },
+   {
+    "speaker": "M",
+    "text": "Good point. I'll write one up and post it by the copier."
+   }
+  ],
+  "questions": [
+   {
+    "id": "lc3-66-1",
+    "type": "주제",
+    "difficulty": 1,
+    "q": "What are the speakers discussing?",
+    "c": [
+     "A malfunctioning copier",
+     "A paper shortage",
+     "A building renovation",
+     "A new filing system"
+    ],
+    "a": 0,
+    "ex": "3층 복사기가 계속 걸리는 문제를 이야기합니다."
+   },
+   {
+    "id": "lc3-66-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What will the vendor do?",
+    "c": [
+     "Replace a part at no charge",
+     "Send a replacement next week",
+     "Offer training",
+     "Install a new machine"
+    ],
+    "a": 0,
+    "ex": "업체는 용지함을 무상으로 교체해 주기로 했습니다."
+   },
+   {
+    "id": "lc3-66-3",
+    "type": "의도 파악",
+    "difficulty": 3,
+    "q": "Why does the woman say, \"That's a bit of a hike for the people on three\"?",
+    "c": [
+     "To complain about a long meeting",
+     "To praise the second-floor printer",
+     "To suggest moving offices",
+     "To point out that an alternative is inconvenient"
+    ],
+    "a": 3,
+    "ex": "2층까지 가기가 불편하다는 뜻으로, 안내문을 붙이자는 제안으로 이어집니다."
+   }
+  ]
+ },
+ {
+  "id": "lc3-67",
+  "part": "3",
+  "difficulty": 2,
+  "script": [
+   {
+    "speaker": "M1",
+    "text": "Ms. Fisher, I'd like you to meet Paul Chen. He's the contractor who'll be remodeling our kitchen."
+   },
+   {
+    "speaker": "W",
+    "text": "Nice to meet you, Paul. I'd like to discuss the timeline first."
+   },
+   {
+    "speaker": "M2",
+    "text": "Sure. The demolition will take two days, and the cabinets should be installed within the following week."
+   },
+   {
+    "speaker": "W",
+    "text": "And will we be able to use the dining room during that time?"
+   },
+   {
+    "speaker": "M2",
+    "text": "Yes, but I'd recommend keeping children away from the work area."
+   },
+   {
+    "speaker": "M1",
+    "text": "That's fine. We'll make arrangements for them to stay with their grandparents."
+   }
+  ],
+  "questions": [
+   {
+    "id": "lc3-67-1",
+    "type": "주제",
+    "difficulty": 1,
+    "q": "What are the speakers discussing?",
+    "c": [
+     "A restaurant opening",
+     "A kitchen remodeling project",
+     "A furniture sale",
+     "A family vacation"
+    ],
+    "a": 1,
+    "ex": "주방 리모델링 일정이 대화의 중심입니다."
+   },
+   {
+    "id": "lc3-67-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What does Paul recommend?",
+    "c": [
+     "Using only the kitchen",
+     "Moving out of the house",
+     "Keeping children away from the work area",
+     "Buying new appliances"
+    ],
+    "a": 2,
+    "ex": "Paul은 아이들을 작업 구역에서 멀리하라고 권합니다."
+   },
+   {
+    "id": "lc3-67-3",
+    "type": "다음 행동",
+    "difficulty": 2,
+    "q": "What will the family most likely do?",
+    "c": [
+     "Order cabinets",
+     "Arrange for children to stay elsewhere",
+     "Buy a dining table",
+     "Hire another contractor"
+    ],
+    "a": 1,
+    "ex": "아이들을 조부모 집에 머물게 하겠다고 합니다."
+   }
+  ]
+ },
+ {
+  "id": "lc3-68",
+  "part": "3",
+  "difficulty": 3,
+  "script": [
+   {
+    "speaker": "M",
+    "text": "Excuse me, I think there's a mistake on my receipt. I was charged for two allergy medications, but I only bought one."
+   },
+   {
+    "speaker": "W",
+    "text": "Let me see. Oh, I see what happened. The cashier scanned it twice. I'm sorry about that."
+   },
+   {
+    "speaker": "M",
+    "text": "No problem. Can you fix it?"
+   },
+   {
+    "speaker": "W",
+    "text": "Certainly. I'll refund the extra charge to your card right now. It should appear in your account in three to five days."
+   },
+   {
+    "speaker": "M",
+    "text": "Thank you. I appreciate it."
+   }
+  ],
+  "graphic": "Pharmacy Receipt — Hillside Pharmacy\nItem | Qty | Price\nVitamin C Tablets | 1 | $12.00\nAllergy Relief | 2 | $9.50 each\nBandages | 1 | $4.25\nHand Sanitizer | 1 | $3.75\nSubtotal | | $39.00",
+  "questions": [
+   {
+    "id": "lc3-68-1",
+    "type": "목적",
+    "difficulty": 1,
+    "q": "Why does the man talk to the woman?",
+    "c": [
+     "To apply for a job",
+     "To request a prescription",
+     "To dispute a charge",
+     "To return a product"
+    ],
+    "a": 2,
+    "ex": "남자는 영수증의 중복 청구를 지적합니다."
+   },
+   {
+    "id": "lc3-68-2",
+    "type": "시각 자료",
+    "difficulty": 3,
+    "q": "Look at the graphic. How much will the woman refund?",
+    "c": [
+     "$9.50",
+     "$19.00",
+     "$4.25",
+     "$12.00"
+    ],
+    "a": 0,
+    "ex": "두 번 찍힌 알레르기약 한 개 값인 9.50달러를 환불합니다."
+   },
+   {
+    "id": "lc3-68-3",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What does the woman say about the refund?",
+    "c": [
+     "It requires a manager's approval.",
+     "It is limited to store credit.",
+     "It will be paid in cash.",
+     "It will take several days to appear."
+    ],
+    "a": 3,
+    "ex": "카드 환불이 3~5일 안에 계좌에 반영된다고 합니다."
+   }
+  ]
+ },
+ {
+  "id": "lc3-69",
+  "part": "3",
+  "difficulty": 2,
+  "script": [
+   {
+    "speaker": "W",
+    "text": "Hi, Ravi. I just finished the draft of the annual report. Could you take a look at the financial section?"
+   },
+   {
+    "speaker": "M",
+    "text": "Of course. Is there anything specific you want me to check?"
+   },
+   {
+    "speaker": "W",
+    "text": "Mostly the chart on page eight. I'm not confident I've used the right figures for the third quarter."
+   },
+   {
+    "speaker": "M",
+    "text": "I should be able to review it this afternoon. I just need to finish a client call first."
+   },
+   {
+    "speaker": "W",
+    "text": "No rush. The deadline isn't until Friday."
+   }
+  ],
+  "questions": [
+   {
+    "id": "lc3-69-1",
+    "type": "주제",
+    "difficulty": 1,
+    "q": "What does the woman ask the man to do?",
+    "c": [
+     "Draft a budget",
+     "Prepare a chart",
+     "Review part of a report",
+     "Call a client"
+    ],
+    "a": 2,
+    "ex": "여자는 연간 보고서의 재무 부분 검토를 부탁합니다."
+   },
+   {
+    "id": "lc3-69-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What is the woman worried about?",
+    "c": [
+     "A client's complaint",
+     "The accuracy of some figures",
+     "The report's length",
+     "A late deadline"
+    ],
+    "a": 1,
+    "ex": "3분기 수치가 맞는지 확신이 없다고 합니다."
+   },
+   {
+    "id": "lc3-69-3",
+    "type": "다음 행동",
+    "difficulty": 1,
+    "q": "What will the man do before reviewing the report?",
+    "c": [
+     "Finish a call",
+     "Have lunch",
+     "Print a draft",
+     "Attend a meeting"
+    ],
+    "a": 0,
+    "ex": "남자는 먼저 고객과의 통화를 마쳐야 한다고 합니다."
+   }
+  ]
+ },
+ {
+  "id": "lc3-70",
+  "part": "3",
+  "difficulty": 3,
+  "script": [
+   {
+    "speaker": "M",
+    "text": "Maria, I got an email from the software vendor saying our license will expire at the end of the month."
+   },
+   {
+    "speaker": "W",
+    "text": "Already? I thought we had until the spring. Did we sign for only one year?"
+   },
+   {
+    "speaker": "M",
+    "text": "Apparently so. They're offering a discount if we renew for three years."
+   },
+   {
+    "speaker": "W",
+    "text": "That'd save money, but I'm not sure we'll still be using this program in three years. IT is considering a cloud-based alternative."
+   },
+   {
+    "speaker": "M",
+    "text": "Right. Maybe we should renew for one more year and then reevaluate."
+   },
+   {
+    "speaker": "W",
+    "text": "Agreed. Please ask the vendor if the one-year price stays the same."
+   }
+  ],
+  "questions": [
+   {
+    "id": "lc3-70-1",
+    "type": "목적",
+    "difficulty": 2,
+    "q": "What does the man tell the woman about?",
+    "c": [
+     "A new employee",
+     "A system failure",
+     "A cancelled meeting",
+     "A software license that will expire"
+    ],
+    "a": 3,
+    "ex": "소프트웨어 라이선스가 월말에 만료된다는 이메일을 받았습니다."
+   },
+   {
+    "id": "lc3-70-2",
+    "type": "추론",
+    "difficulty": 3,
+    "q": "Why is the woman hesitant about a three-year renewal?",
+    "c": [
+     "The contract has hidden fees.",
+     "The vendor's prices are too high.",
+     "The company may switch to another program.",
+     "The software is hard to use."
+    ],
+    "a": 2,
+    "ex": "IT가 클라우드 기반 대안을 검토 중이라 3년 뒤에도 쓸지 불확실하기 때문입니다."
+   },
+   {
+    "id": "lc3-70-3",
+    "type": "다음 행동",
+    "difficulty": 2,
+    "q": "What will the man most likely do next?",
+    "c": [
+     "Install an update",
+     "Ask the vendor about pricing",
+     "Sign a three-year contract",
+     "Cancel the license"
+    ],
+    "a": 1,
+    "ex": "여자는 1년 갱신 가격이 같은지 업체에 물어보라고 요청합니다."
+   }
+  ]
+ }
+]

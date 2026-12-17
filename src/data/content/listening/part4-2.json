@@ -1,0 +1,2053 @@
+[
+ {
+  "id": "lc4-21",
+  "part": "4",
+  "type": "announcement",
+  "difficulty": 1,
+  "script": "Attention, passengers on Flight 218 to Vancouver. Due to a mechanical inspection, boarding has been delayed by about forty minutes. The flight will now depart from Gate 14 instead of Gate 9. We apologize for the inconvenience. While you wait, complimentary beverages are available at the customer service counter near Gate 12. Please keep your boarding pass with you and listen for further announcements.",
+  "questions": [
+   {
+    "id": "lc4-21-1",
+    "type": "주제",
+    "difficulty": 1,
+    "q": "What is the announcement mainly about?",
+    "c": [
+     "A flight delay",
+     "A security check",
+     "A seat upgrade",
+     "A lost passport"
+    ],
+    "a": 0,
+    "ex": "정비 점검으로 탑승이 약 40분 지연된다는 안내입니다."
+   },
+   {
+    "id": "lc4-21-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What has changed besides the departure time?",
+    "c": [
+     "The destination",
+     "The seat numbers",
+     "The airline",
+     "The departure gate"
+    ],
+    "a": 3,
+    "ex": "탑승구가 9번에서 14번으로 바뀌었습니다."
+   },
+   {
+    "id": "lc4-21-3",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What can passengers get at the customer service counter?",
+    "c": [
+     "Hotel rooms",
+     "New boarding passes",
+     "Free beverages",
+     "Meal vouchers"
+    ],
+    "a": 2,
+    "ex": "고객 서비스 카운터에서 무료 음료를 받을 수 있습니다."
+   }
+  ]
+ },
+ {
+  "id": "lc4-22",
+  "part": "4",
+  "type": "voicemail",
+  "difficulty": 2,
+  "script": "Hello, this is Alicia Ford from Ford & Daughters Catering. I'm returning your call about the retirement luncheon on the twenty-second. We can definitely provide a menu for sixty guests, but I need to know if any attendees have food allergies. I'd also like to visit the venue before the event to check the kitchen facilities. I'm free on Wednesday afternoon or anytime Thursday. Please call me back at 555-0143 by the end of the day.",
+  "questions": [
+   {
+    "id": "lc4-22-1",
+    "type": "목적",
+    "difficulty": 1,
+    "q": "Why is the speaker calling?",
+    "c": [
+     "To request a refund",
+     "To respond to an inquiry",
+     "To offer a job",
+     "To cancel an event"
+    ],
+    "a": 1,
+    "ex": "여자는 은퇴 오찬 문의에 대한 회신 전화를 하고 있습니다."
+   },
+   {
+    "id": "lc4-22-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What does the speaker ask about?",
+    "c": [
+     "The number of tables",
+     "The venue's address",
+     "The date of the luncheon",
+     "Whether guests have food allergies"
+    ],
+    "a": 3,
+    "ex": "메뉴를 위해 알레르기가 있는 참석자가 있는지 묻습니다."
+   },
+   {
+    "id": "lc4-22-3",
+    "type": "다음 행동",
+    "difficulty": 2,
+    "q": "What does the speaker ask the listener to do?",
+    "c": [
+     "Send an email",
+     "Return her call",
+     "Visit her office",
+     "Sign a contract"
+    ],
+    "a": 1,
+    "ex": "오늘 안에 555-0143으로 전화해 달라고 요청합니다."
+   }
+  ]
+ },
+ {
+  "id": "lc4-23",
+  "part": "4",
+  "type": "tour",
+  "difficulty": 2,
+  "script": "Good morning, everyone, and welcome to the Hartley Chocolate Factory. I'm Jenna, and I'll be your guide for the next ninety minutes. We'll begin in the roasting room, where the cocoa beans are prepared, and then move on to the packaging area. Please remember that photography is only allowed in the visitor center, not on the factory floor. At the end of the tour, you'll receive a free sample bar, and there's a discount coupon for the gift shop.",
+  "questions": [
+   {
+    "id": "lc4-23-1",
+    "type": "주제",
+    "difficulty": 1,
+    "q": "Who is the speaker?",
+    "c": [
+     "A tour guide",
+     "A food inspector",
+     "A factory manager",
+     "A shop owner"
+    ],
+    "a": 0,
+    "ex": "화자는 자신을 안내를 맡은 Jenna라고 소개한 가이드입니다."
+   },
+   {
+    "id": "lc4-23-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "Where can visitors take photographs?",
+    "c": [
+     "In the gift shop",
+     "In the roasting room",
+     "In the visitor center",
+     "In the packaging area"
+    ],
+    "a": 2,
+    "ex": "사진 촬영은 방문객 센터에서만 허용됩니다."
+   },
+   {
+    "id": "lc4-23-3",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What will visitors receive at the end of the tour?",
+    "c": [
+     "A cookbook",
+     "A free ticket",
+     "A sample and a coupon",
+     "A certificate"
+    ],
+    "a": 2,
+    "ex": "끝에 무료 샘플 바와 기프트숍 할인 쿠폰을 받습니다."
+   }
+  ]
+ },
+ {
+  "id": "lc4-24",
+  "part": "4",
+  "type": "meeting excerpt",
+  "difficulty": 3,
+  "script": "Before we wrap up, I'd like to talk about the customer feedback we received this quarter. Overall, satisfaction is up, but there's one area that keeps coming up: the wait time for support calls. Some customers are holding for more than ten minutes. To address this, we're going to add two more agents during peak hours, which are between noon and two. I'll also be sending out a survey next week to find out whether the changes are making a difference. Questions?",
+  "questions": [
+   {
+    "id": "lc4-24-1",
+    "type": "주제",
+    "difficulty": 2,
+    "q": "What problem does the speaker mention?",
+    "c": [
+     "A shortage of agents on weekends",
+     "Rising product prices",
+     "Poor product quality",
+     "Long waits for support calls"
+    ],
+    "a": 3,
+    "ex": "지원 전화 대기 시간이 길다는 것이 문제로 언급됩니다."
+   },
+   {
+    "id": "lc4-24-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What will be done during peak hours?",
+    "c": [
+     "More agents will be added.",
+     "The office will close.",
+     "Prices will be reduced.",
+     "Calls will be recorded."
+    ],
+    "a": 0,
+    "ex": "피크 시간대에 상담원 두 명을 더 배치하겠다고 합니다."
+   },
+   {
+    "id": "lc4-24-3",
+    "type": "다음 행동",
+    "difficulty": 2,
+    "q": "What will the speaker do next week?",
+    "c": [
+     "Announce a promotion",
+     "Send a survey",
+     "Visit a customer",
+     "Hire a consultant"
+    ],
+    "a": 1,
+    "ex": "다음 주에 설문을 보내겠다고 합니다."
+   }
+  ]
+ },
+ {
+  "id": "lc4-25",
+  "part": "4",
+  "type": "advertisement",
+  "difficulty": 1,
+  "script": "Looking for a fresh start this spring? Visit Bloom Home & Garden, the city's largest garden center. From March first to the fifteenth, all outdoor plants are thirty percent off, and every purchase over fifty dollars comes with a free bag of soil. Our friendly staff can help you choose the right flowers for your yard. We're located at 410 Oak Avenue, open daily from eight to six. Visit our website for a printable coupon.",
+  "questions": [
+   {
+    "id": "lc4-25-1",
+    "type": "주제",
+    "difficulty": 1,
+    "q": "What is being advertised?",
+    "c": [
+     "A landscaping course",
+     "A garden center sale",
+     "A cleaning service",
+     "A new restaurant"
+    ],
+    "a": 1,
+    "ex": "봄 정원용품 할인 행사를 광고합니다."
+   },
+   {
+    "id": "lc4-25-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What do customers receive with a purchase over fifty dollars?",
+    "c": [
+     "A coupon",
+     "A free plant",
+     "A bag of soil",
+     "A gift card"
+    ],
+    "a": 2,
+    "ex": "50달러 넘게 사면 흙 한 포대를 무료로 받습니다."
+   },
+   {
+    "id": "lc4-25-3",
+    "type": "세부 정보",
+    "difficulty": 1,
+    "q": "How can listeners get a coupon?",
+    "c": [
+     "By visiting a website",
+     "By mailing a form",
+     "By calling the store",
+     "By signing up in person"
+    ],
+    "a": 0,
+    "ex": "웹사이트에서 인쇄용 쿠폰을 받을 수 있습니다."
+   }
+  ]
+ },
+ {
+  "id": "lc4-26",
+  "part": "4",
+  "type": "broadcast",
+  "difficulty": 2,
+  "script": "And now for the local traffic report. Drivers on Route 9 should expect long delays this morning. A water main break has closed the two eastbound lanes near the Carter Bridge, and crews expect repairs to continue until early afternoon. City officials recommend taking Highway 40 or the commuter train, which is running on its regular schedule. In other news, the downtown parking garage on Pine Street reopens today after two weeks of construction.",
+  "questions": [
+   {
+    "id": "lc4-26-1",
+    "type": "주제",
+    "difficulty": 1,
+    "q": "What is the report mostly about?",
+    "c": [
+     "Weather forecasts",
+     "A construction contract",
+     "A new train line",
+     "Traffic conditions"
+    ],
+    "a": 3,
+    "ex": "도로 교통 상황을 알리는 방송입니다."
+   },
+   {
+    "id": "lc4-26-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What caused the road closure?",
+    "c": [
+     "A car accident",
+     "A bridge inspection",
+     "A parade",
+     "A broken water pipe"
+    ],
+    "a": 3,
+    "ex": "상수도관 파손으로 차로가 폐쇄되었습니다."
+   },
+   {
+    "id": "lc4-26-3",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What reopens today?",
+    "c": [
+     "A parking garage",
+     "A train station",
+     "A bridge",
+     "A commuter lane"
+    ],
+    "a": 0,
+    "ex": "Pine Street의 주차장이 공사 후 오늘 다시 문을 엽니다."
+   }
+  ]
+ },
+ {
+  "id": "lc4-27",
+  "part": "4",
+  "type": "speech",
+  "difficulty": 2,
+  "script": "Good evening, and thank you all for coming to this year's Community Service Awards. It is my honor to present this year's Volunteer of the Year to Ms. Ramona Estrada. For the past eight years, Ramona has organized our weekend food drive, which has now provided over thirty thousand meals to local families. She's also trained more than two hundred new volunteers. Please join me in welcoming her to the stage.",
+  "questions": [
+   {
+    "id": "lc4-27-1",
+    "type": "목적",
+    "difficulty": 1,
+    "q": "What is the purpose of the speech?",
+    "c": [
+     "To introduce a new service",
+     "To present an award",
+     "To announce a fundraiser",
+     "To thank a donor"
+    ],
+    "a": 1,
+    "ex": "올해의 자원봉사자 상을 수여하며 수상자를 소개하는 연설입니다."
+   },
+   {
+    "id": "lc4-27-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What has Ramona organized?",
+    "c": [
+     "A job fair",
+     "A neighborhood cleanup",
+     "A weekend food drive",
+     "A charity concert"
+    ],
+    "a": 2,
+    "ex": "8년간 주말 식품 나눔 행사를 운영했다고 합니다."
+   },
+   {
+    "id": "lc4-27-3",
+    "type": "다음 행동",
+    "difficulty": 1,
+    "q": "What will Ramona most likely do next?",
+    "c": [
+     "Train some volunteers",
+     "Give a donation",
+     "Sign a contract",
+     "Walk onto the stage"
+    ],
+    "a": 3,
+    "ex": "화자가 무대로 맞이해 달라고 했으므로 무대에 오를 것입니다."
+   }
+  ]
+ },
+ {
+  "id": "lc4-28",
+  "part": "4",
+  "type": "instructions",
+  "difficulty": 2,
+  "script": "Thank you for purchasing the Aero 300 air purifier. Before using it for the first time, please remove all packaging and place the unit on a flat surface at least thirty centimeters away from walls. Plug the power cord into an outlet, and press the green button to turn it on. The filter should be replaced every six months. When the red light turns on, it's time to change the filter. Replacement filters can be ordered from our website.",
+  "questions": [
+   {
+    "id": "lc4-28-1",
+    "type": "목적",
+    "difficulty": 1,
+    "q": "What is the purpose of the talk?",
+    "c": [
+     "To compare models",
+     "To advertise a sale",
+     "To explain how to use a product",
+     "To announce a recall"
+    ],
+    "a": 2,
+    "ex": "제품 사용 방법을 설명하는 안내입니다."
+   },
+   {
+    "id": "lc4-28-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What should the listeners do when the red light turns on?",
+    "c": [
+     "Move the unit",
+     "Replace the filter",
+     "Call customer service",
+     "Press the green button"
+    ],
+    "a": 1,
+    "ex": "빨간 불이 켜지면 필터를 교체할 때입니다."
+   },
+   {
+    "id": "lc4-28-3",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "How can replacement filters be obtained?",
+    "c": [
+     "Through a website",
+     "By mail request form",
+     "At a retail store",
+     "Through a technician"
+    ],
+    "a": 0,
+    "ex": "교체용 필터는 웹사이트에서 주문할 수 있습니다."
+   }
+  ]
+ },
+ {
+  "id": "lc4-29",
+  "part": "4",
+  "type": "news",
+  "difficulty": 3,
+  "script": "In business news, Delmar Foods announced today that it will open a new processing plant in the town of Harrington, creating about four hundred jobs over the next two years. The company's CEO said the location was chosen for its access to local farms and its proximity to the main rail line. Construction is scheduled to begin in September, and the plant is expected to start operations by the end of next year. Local officials welcomed the news, calling it a boost to the regional economy.",
+  "questions": [
+   {
+    "id": "lc4-29-1",
+    "type": "주제",
+    "difficulty": 1,
+    "q": "What is the news report about?",
+    "c": [
+     "A new plant",
+     "A company merger",
+     "A product recall",
+     "A rail strike"
+    ],
+    "a": 0,
+    "ex": "Delmar Foods의 새 가공 공장 건설 소식입니다."
+   },
+   {
+    "id": "lc4-29-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "Why was Harrington chosen?",
+    "c": [
+     "It has many skilled workers.",
+     "It has low taxes.",
+     "It is close to farms and rail lines.",
+     "It is near a port."
+    ],
+    "a": 2,
+    "ex": "지역 농장과 접근성, 철도 노선과의 근접성 때문에 선택되었습니다."
+   },
+   {
+    "id": "lc4-29-3",
+    "type": "세부 정보",
+    "difficulty": 3,
+    "q": "When is the plant expected to begin operating?",
+    "c": [
+     "In two weeks",
+     "Next September",
+     "Within six months",
+     "At the end of next year"
+    ],
+    "a": 3,
+    "ex": "착공은 9월이고 가동은 내년 말로 예상됩니다. September는 착공 시기입니다."
+   }
+  ]
+ },
+ {
+  "id": "lc4-30",
+  "part": "4",
+  "type": "presentation",
+  "difficulty": 3,
+  "script": "Thanks for joining, everyone. This slide summarizes the results of our customer survey. As you can see, most departments are performing well, but one stands out as needing attention. Customers have told us the invoices are confusing and that they often receive them late. Our goal is to bring that score above four by the end of the year. To do so, we'll be redesigning the invoice template and moving to electronic delivery. I'd like to hear your thoughts on this plan.",
+  "graphic": "Customer Satisfaction by Department (out of 5)\nDepartment | Score\nShipping | 4.6\nBilling | 3.2\nTechnical Support | 4.1\nReturns | 3.8",
+  "questions": [
+   {
+    "id": "lc4-30-1",
+    "type": "주제",
+    "difficulty": 1,
+    "q": "What does the speaker mainly discuss?",
+    "c": [
+     "A shipping delay",
+     "Survey results",
+     "A hiring plan",
+     "A budget increase"
+    ],
+    "a": 1,
+    "ex": "고객 설문 결과를 발표하고 있습니다."
+   },
+   {
+    "id": "lc4-30-2",
+    "type": "시각 자료",
+    "difficulty": 3,
+    "q": "Look at the graphic. Which department does the speaker say needs attention?",
+    "c": [
+     "Billing",
+     "Shipping",
+     "Returns",
+     "Technical Support"
+    ],
+    "a": 0,
+    "ex": "청구서가 혼란스럽고 늦게 온다는 말은 Billing 부서에 관한 것이며 점수는 3.2로 가장 낮습니다."
+   },
+   {
+    "id": "lc4-30-3",
+    "type": "다음 행동",
+    "difficulty": 2,
+    "q": "What does the speaker invite the listeners to do?",
+    "c": [
+     "Take a survey",
+     "Share their opinions",
+     "Approve a budget",
+     "Visit a department"
+    ],
+    "a": 1,
+    "ex": "화자는 계획에 대한 의견을 듣고 싶다고 합니다."
+   }
+  ]
+ },
+ {
+  "id": "lc4-31",
+  "part": "4",
+  "type": "announcement",
+  "difficulty": 2,
+  "script": "Attention, shoppers. Thank you for visiting Lindell's Department Store. We'd like to remind you about our holiday hours. As you can see on the schedule posted at the entrance, the store will close early on the twenty-fourth and will be closed all day on the twenty-fifth. On the twenty-sixth, we'll reopen in the afternoon for our post-holiday sale. Gift cards purchased today are valid for two years. Customers who spend over one hundred dollars today will receive a free tote bag at the register.",
+  "graphic": "Store Hours — Holiday Schedule\nDate | Hours\nDec 24 | 9:00 a.m.–5:00 p.m.\nDec 25 | Closed\nDec 26 | 12:00 p.m.–6:00 p.m.\nDec 31 | 9:00 a.m.–3:00 p.m.",
+  "questions": [
+   {
+    "id": "lc4-31-1",
+    "type": "목적",
+    "difficulty": 1,
+    "q": "What is the purpose of the announcement?",
+    "c": [
+     "To advertise a new product",
+     "To announce a store closure",
+     "To remind shoppers of holiday hours",
+     "To introduce a manager"
+    ],
+    "a": 2,
+    "ex": "연휴 기간 영업시간을 알리는 안내 방송입니다."
+   },
+   {
+    "id": "lc4-31-2",
+    "type": "시각 자료",
+    "difficulty": 3,
+    "q": "Look at the graphic. On which date will the store reopen at noon?",
+    "c": [
+     "December 31",
+     "December 25",
+     "December 24",
+     "December 26"
+    ],
+    "a": 3,
+    "ex": "화자는 26일 오후에 다시 문을 연다고 하며, 표에서 12월 26일은 정오에 시작합니다."
+   },
+   {
+    "id": "lc4-31-3",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What will customers receive if they spend over one hundred dollars?",
+    "c": [
+     "A discount coupon",
+     "A free meal",
+     "A gift card",
+     "A tote bag"
+    ],
+    "a": 3,
+    "ex": "100달러 넘게 쓰면 계산대에서 토트백을 받습니다."
+   }
+  ]
+ },
+ {
+  "id": "lc4-32",
+  "part": "4",
+  "type": "voicemail",
+  "difficulty": 3,
+  "script": "Hi, Mr. Nakamura, this is Priya from Westside Auto Repair. I'm calling about your sedan. We finished the brake inspection, and it turns out the rear pads need to be replaced. The part is about ninety dollars, plus labor. I know this wasn't in the original estimate, so I wanted to check with you before we go ahead. If you give us approval by noon, we can have it ready by closing time today. Otherwise, you can pick it up as is, and the inspection fee will be waived.",
+  "questions": [
+   {
+    "id": "lc4-32-1",
+    "type": "목적",
+    "difficulty": 1,
+    "q": "Why is the speaker calling?",
+    "c": [
+     "To offer a discount",
+     "To schedule a delivery",
+     "To get approval for additional work",
+     "To announce a recall"
+    ],
+    "a": 2,
+    "ex": "추가 수리 항목에 대한 승인을 받으려는 전화입니다."
+   },
+   {
+    "id": "lc4-32-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What will happen if the listener approves by noon?",
+    "c": [
+     "The part will be free.",
+     "The car will be ready today.",
+     "The fee will be waived.",
+     "A rental car will be provided."
+    ],
+    "a": 1,
+    "ex": "정오까지 승인하면 오늘 영업 종료 시간까지 준비해 주겠다고 합니다."
+   },
+   {
+    "id": "lc4-32-3",
+    "type": "추론",
+    "difficulty": 3,
+    "q": "What can be inferred about the brake work?",
+    "c": [
+     "It was not part of the original estimate.",
+     "It is covered by a warranty.",
+     "It has already been completed.",
+     "It will cost ninety dollars in total."
+    ],
+    "a": 0,
+    "ex": "원래 견적에 없던 작업이라고 말합니다. 부품값 90달러에 인건비가 추가되므로 총액은 90달러가 아닙니다."
+   }
+  ]
+ },
+ {
+  "id": "lc4-33",
+  "part": "4",
+  "type": "tour",
+  "difficulty": 2,
+  "script": "Welcome to the Old Town walking tour. Our first stop is the Town Hall behind me, built in 1870. Please stay with the group, and watch your step on the cobblestones. Next, we'll walk to the market, where you'll have thirty minutes to explore and try some local snacks. After the museum, there's a break for lunch on your own. Since the final stop is a short bus ride away, we need to be back at the bus stop by noon. Any questions?",
+  "graphic": "Walking Tour Stops\nStop | Landmark | Time\n1 | Old Town Hall | 10:00\n2 | Riverside Market | 10:30\n3 | Heritage Museum | 11:15\n4 | Lighthouse Point | 12:00",
+  "questions": [
+   {
+    "id": "lc4-33-1",
+    "type": "세부 정보",
+    "difficulty": 1,
+    "q": "What are the listeners asked to do?",
+    "c": [
+     "Buy a ticket",
+     "Wear a hat",
+     "Take photographs",
+     "Stay with the group"
+    ],
+    "a": 3,
+    "ex": "일행과 함께 있어 달라고 요청합니다."
+   },
+   {
+    "id": "lc4-33-2",
+    "type": "시각 자료",
+    "difficulty": 3,
+    "q": "Look at the graphic. Which stop will the group visit by bus?",
+    "c": [
+     "Lighthouse Point",
+     "Riverside Market",
+     "Old Town Hall",
+     "Heritage Museum"
+    ],
+    "a": 0,
+    "ex": "마지막 정류장은 버스로 이동한다고 하며, 표의 마지막 정류장은 Lighthouse Point입니다."
+   },
+   {
+    "id": "lc4-33-3",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What can the listeners do at the market?",
+    "c": [
+     "Buy museum tickets",
+     "Try local snacks",
+     "Meet an artist",
+     "Take a cooking class"
+    ],
+    "a": 1,
+    "ex": "시장에서 30분 동안 현지 간식을 맛볼 수 있습니다."
+   }
+  ]
+ },
+ {
+  "id": "lc4-34",
+  "part": "4",
+  "type": "meeting excerpt",
+  "difficulty": 2,
+  "script": "Good morning, team. Before we begin, I have two quick updates. First, the Henderson project has been approved, which means we'll need to start hiring this month. I'd like each department head to send me a list of the positions you need by Friday. Second, the office will be closed next Monday for the national holiday, so please make sure your weekend deliveries are scheduled accordingly. Now, let's move on to the sales figures.",
+  "questions": [
+   {
+    "id": "lc4-34-1",
+    "type": "주제",
+    "difficulty": 1,
+    "q": "What is the main purpose of the talk?",
+    "c": [
+     "To announce a layoff",
+     "To explain a policy",
+     "To give updates",
+     "To introduce a new employee"
+    ],
+    "a": 2,
+    "ex": "회의 시작 전에 두 가지 소식을 전달합니다."
+   },
+   {
+    "id": "lc4-34-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What does the speaker ask the department heads to do?",
+    "c": [
+     "Approve a budget",
+     "Attend a training",
+     "Send a list of positions",
+     "Visit a client"
+    ],
+    "a": 2,
+    "ex": "필요한 직책 목록을 금요일까지 보내 달라고 합니다."
+   },
+   {
+    "id": "lc4-34-3",
+    "type": "다음 행동",
+    "difficulty": 1,
+    "q": "What will the speaker discuss next?",
+    "c": [
+     "Sales figures",
+     "A holiday party",
+     "A client visit",
+     "A hiring plan"
+    ],
+    "a": 0,
+    "ex": "마지막에 판매 수치로 넘어가자고 합니다."
+   }
+  ]
+ },
+ {
+  "id": "lc4-35",
+  "part": "4",
+  "type": "advertisement",
+  "difficulty": 2,
+  "script": "Tired of overpaying for your phone service? Switch to QuickTalk Mobile and keep more of your money. With our flexible plans, you only pay for the data you need. This month only, new customers who sign up online get their first month free, and we'll even cover your fees for transferring your number. Our most popular plan gives you eight gigabytes, enough for streaming and video calls without any surprise charges, and it costs less than forty dollars a month. Visit quicktalk dot com today.",
+  "graphic": "Phone Plans — QuickTalk Mobile\nPlan | Data | Monthly Price\nBasic | 2 GB | $20\nStandard | 8 GB | $35\nPlus | 20 GB | $50\nUnlimited | No limit | $70",
+  "questions": [
+   {
+    "id": "lc4-35-1",
+    "type": "주제",
+    "difficulty": 1,
+    "q": "What is being advertised?",
+    "c": [
+     "A computer store",
+     "A phone repair shop",
+     "A streaming site",
+     "A mobile phone service"
+    ],
+    "a": 3,
+    "ex": "휴대폰 요금제를 광고합니다."
+   },
+   {
+    "id": "lc4-35-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What is offered to new customers who sign up online?",
+    "c": [
+     "A discount on accessories",
+     "A free first month",
+     "A gift card",
+     "A free phone"
+    ],
+    "a": 1,
+    "ex": "온라인 신규 가입자는 첫 달이 무료입니다."
+   },
+   {
+    "id": "lc4-35-3",
+    "type": "시각 자료",
+    "difficulty": 3,
+    "q": "Look at the graphic. Which plan is the most popular?",
+    "c": [
+     "Basic",
+     "Standard",
+     "Unlimited",
+     "Plus"
+    ],
+    "a": 1,
+    "ex": "가장 인기 있는 요금제는 8GB를 제공합니다. 8GB를 제공하고 월 40달러 미만인 Standard(35달러)가 해당합니다."
+   }
+  ]
+ },
+ {
+  "id": "lc4-36",
+  "part": "4",
+  "type": "broadcast",
+  "difficulty": 3,
+  "script": "Good afternoon, and welcome to Business Today. Our guest this week is Elena Park, founder of Sprout Kitchen, a meal-kit company that began in her apartment five years ago. Elena will tell us how she grew the business from one customer to over fifty thousand subscribers. She'll also share her advice for new entrepreneurs who are looking for investors. But first, a short message from our sponsor. Stay with us.",
+  "questions": [
+   {
+    "id": "lc4-36-1",
+    "type": "주제",
+    "difficulty": 1,
+    "q": "What is the program mostly about?",
+    "c": [
+     "An interview with a business owner",
+     "A cooking competition",
+     "A weather forecast",
+     "A new law"
+    ],
+    "a": 0,
+    "ex": "창업자 Elena Park와의 인터뷰를 소개하는 방송입니다."
+   },
+   {
+    "id": "lc4-36-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What will the guest explain?",
+    "c": [
+     "Where to find an apartment",
+     "How to cook a meal",
+     "How her company grew",
+     "Why she retired"
+    ],
+    "a": 2,
+    "ex": "회사를 한 명의 고객에서 5만 명 이상의 구독자로 키운 방법을 설명합니다."
+   },
+   {
+    "id": "lc4-36-3",
+    "type": "다음 행동",
+    "difficulty": 1,
+    "q": "What will the audience hear next?",
+    "c": [
+     "A music segment",
+     "A phone-in question",
+     "A news report",
+     "A sponsor's message"
+    ],
+    "a": 3,
+    "ex": "곧바로 후원사 광고가 나온다고 합니다."
+   }
+  ]
+ },
+ {
+  "id": "lc4-37",
+  "part": "4",
+  "type": "speech",
+  "difficulty": 3,
+  "script": "Good morning, graduates, families, and faculty. Four years ago, many of you walked into this building not knowing what to expect. Today, you leave with a degree and, hopefully, with friends who will last a lifetime. When I graduated from this very school, I was told that my first job would not define me. I didn't believe it then, but I do now. So my advice is simple: be curious, be kind, and don't be afraid to change direction. Congratulations to the class of this year.",
+  "questions": [
+   {
+    "id": "lc4-37-1",
+    "type": "목적",
+    "difficulty": 1,
+    "q": "Who is the speaker most likely addressing?",
+    "c": [
+     "Prospective students",
+     "New employees",
+     "Retired teachers",
+     "Graduating students"
+    ],
+    "a": 3,
+    "ex": "졸업생과 가족, 교수진에게 하는 졸업 연설입니다."
+   },
+   {
+    "id": "lc4-37-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What did the speaker do before?",
+    "c": [
+     "Graduated from the school",
+     "Founded the school",
+     "Led a research team",
+     "Taught at the school"
+    ],
+    "a": 0,
+    "ex": "화자는 이 학교를 졸업했다고 합니다."
+   },
+   {
+    "id": "lc4-37-3",
+    "type": "의도 파악",
+    "difficulty": 3,
+    "q": "What does the speaker imply by saying, \"I didn't believe it then, but I do now\"?",
+    "c": [
+     "She disliked school.",
+     "She has changed her opinion over time.",
+     "She plans to retire.",
+     "She regrets her first job."
+    ],
+    "a": 1,
+    "ex": "그때는 믿지 않았지만 지금은 믿는다는 말은 시간이 지나며 생각이 바뀌었다는 뜻입니다."
+   }
+  ]
+ },
+ {
+  "id": "lc4-38",
+  "part": "4",
+  "type": "instructions",
+  "difficulty": 3,
+  "script": "Welcome to the new employee orientation for Northbridge Hospital. Before your first shift, you'll need to complete three steps. First, go to the human resources office on the ground floor to pick up your photo ID badge. Second, attend the safety training in Room 310 at nine a.m. tomorrow. Finally, ask your department supervisor for your locker assignment. If you have trouble with any of these steps, call the help desk at extension 5. Please do not leave the building during the training.",
+  "questions": [
+   {
+    "id": "lc4-38-1",
+    "type": "목적",
+    "difficulty": 1,
+    "q": "Who is the talk for?",
+    "c": [
+     "Maintenance workers",
+     "Visiting doctors",
+     "New hospital employees",
+     "Hospital patients"
+    ],
+    "a": 2,
+    "ex": "새 직원 오리엔테이션 안내입니다."
+   },
+   {
+    "id": "lc4-38-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "Where should the listeners go to get a badge?",
+    "c": [
+     "The supervisor's office",
+     "The human resources office",
+     "Room 310",
+     "The help desk"
+    ],
+    "a": 1,
+    "ex": "신분증 배지는 1층 인사부에서 받습니다."
+   },
+   {
+    "id": "lc4-38-3",
+    "type": "세부 정보",
+    "difficulty": 3,
+    "q": "What should listeners do if they have a problem?",
+    "c": [
+     "Email their supervisor",
+     "Visit Room 310",
+     "Return to the entrance",
+     "Call the help desk"
+    ],
+    "a": 3,
+    "ex": "문제가 있으면 5번 내선의 헬프데스크로 전화하라고 합니다."
+   }
+  ]
+ },
+ {
+  "id": "lc4-39",
+  "part": "4",
+  "type": "news",
+  "difficulty": 2,
+  "script": "The city council voted last night to approve a plan for a new community library in the Eastside district. The two-story building will include a children's reading room, a computer lab, and a café. Construction is expected to cost twelve million dollars, which will be paid for through a combination of city funds and private donations. Council member Daniel Wu said the library will serve about fifteen thousand residents who currently have to travel across town. The project is expected to be completed in two years.",
+  "questions": [
+   {
+    "id": "lc4-39-1",
+    "type": "주제",
+    "difficulty": 1,
+    "q": "What did the city council approve?",
+    "c": [
+     "A new library",
+     "A park expansion",
+     "A highway project",
+     "A school renovation"
+    ],
+    "a": 0,
+    "ex": "이스트사이드 지구에 새 공공 도서관을 짓는 계획을 승인했습니다."
+   },
+   {
+    "id": "lc4-39-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "How will the project be paid for?",
+    "c": [
+     "Ticket sales",
+     "A loan",
+     "City funds and donations",
+     "A tax increase"
+    ],
+    "a": 2,
+    "ex": "시 예산과 민간 기부금을 합쳐 충당합니다."
+   },
+   {
+    "id": "lc4-39-3",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "According to Daniel Wu, who will benefit from the project?",
+    "c": [
+     "Residents who must travel far",
+     "Local students only",
+     "Tourists",
+     "City employees"
+    ],
+    "a": 0,
+    "ex": "현재 도시 반대편까지 가야 하는 약 1만 5천 명의 주민에게 도움이 된다고 합니다."
+   }
+  ]
+ },
+ {
+  "id": "lc4-40",
+  "part": "4",
+  "type": "presentation",
+  "difficulty": 3,
+  "script": "As part of our sustainability plan, I've reviewed energy usage across all four of our buildings. The highest cost is the one where we keep our inventory, mostly because of the lighting and the large heating system. We're proposing to replace all the old light fixtures there with LED lights, which would reduce the cost by about twenty percent. The upfront investment is about eight thousand dollars, but it should pay for itself in under a year. We'd like your approval to start the work next month.",
+  "graphic": "Annual Energy Costs by Building\nBuilding | Cost\nHeadquarters | $48,000\nWarehouse | $62,000\nRegional Office | $21,000\nLab | $35,000",
+  "questions": [
+   {
+    "id": "lc4-40-1",
+    "type": "목적",
+    "difficulty": 2,
+    "q": "What is the purpose of the presentation?",
+    "c": [
+     "To report a safety problem",
+     "To introduce a new employee",
+     "To announce a layoff",
+     "To seek approval for a project"
+    ],
+    "a": 3,
+    "ex": "LED 조명 교체 프로젝트의 승인을 요청하는 발표입니다."
+   },
+   {
+    "id": "lc4-40-2",
+    "type": "시각 자료",
+    "difficulty": 3,
+    "q": "Look at the graphic. Which building does the speaker want to improve?",
+    "c": [
+     "The regional office",
+     "The lab",
+     "The warehouse",
+     "Headquarters"
+    ],
+    "a": 2,
+    "ex": "재고를 보관하는 건물로 가장 비용이 높은 곳이라면 Warehouse(62,000달러)입니다."
+   },
+   {
+    "id": "lc4-40-3",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What does the speaker say about the investment?",
+    "c": [
+     "It has already been approved.",
+     "It will pay for itself within a year.",
+     "It is covered by a grant.",
+     "It will take five years to recover."
+    ],
+    "a": 1,
+    "ex": "1년 안에 비용을 회수할 수 있다고 말합니다."
+   }
+  ]
+ },
+ {
+  "id": "lc4-41",
+  "part": "4",
+  "type": "announcement",
+  "difficulty": 2,
+  "script": "May I have your attention, please. Passengers traveling on the nine-fifteen train to Granville, please note that this service has been moved to Platform 6. The train will be arriving about ten minutes later than scheduled due to signal repairs on the northern line. Passengers who purchased tickets for this train may exchange them at the ticket office at no charge if they wish to travel on a later service. We thank you for your patience.",
+  "questions": [
+   {
+    "id": "lc4-41-1",
+    "type": "주제",
+    "difficulty": 1,
+    "q": "What is the announcement about?",
+    "c": [
+     "A train schedule change",
+     "A lost item",
+     "A ticket price increase",
+     "A station closure"
+    ],
+    "a": 0,
+    "ex": "9시 15분 열차의 승강장 변경과 지연 안내입니다."
+   },
+   {
+    "id": "lc4-41-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What caused the delay?",
+    "c": [
+     "A staff shortage",
+     "Bad weather",
+     "A mechanical failure",
+     "Signal repairs"
+    ],
+    "a": 3,
+    "ex": "북쪽 노선의 신호 수리 때문입니다."
+   },
+   {
+    "id": "lc4-41-3",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What can passengers do at the ticket office?",
+    "c": [
+     "Get a meal voucher",
+     "Exchange their tickets for free",
+     "Buy a monthly pass",
+     "Reserve a seat"
+    ],
+    "a": 1,
+    "ex": "원하면 요금 없이 나중 열차표로 교환할 수 있습니다."
+   }
+  ]
+ },
+ {
+  "id": "lc4-42",
+  "part": "4",
+  "type": "voicemail",
+  "difficulty": 2,
+  "script": "Hello, this is Mr. Duval from Lakeside Properties. I'm calling in response to your rental application for the apartment on Maple Street. I'm pleased to say that your application has been approved. To hold the unit, we'll need a security deposit of one month's rent by Friday. I've also attached the lease agreement to the email I sent you this morning. Please review it carefully and let me know if you have any questions. You can reach me at 555-0127.",
+  "questions": [
+   {
+    "id": "lc4-42-1",
+    "type": "목적",
+    "difficulty": 1,
+    "q": "Why is the speaker calling?",
+    "c": [
+     "To cancel a lease",
+     "To request a repair",
+     "To announce an application result",
+     "To lower a rent"
+    ],
+    "a": 2,
+    "ex": "임대 신청이 승인되었음을 알리는 전화입니다."
+   },
+   {
+    "id": "lc4-42-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What does the speaker say the listener must do by Friday?",
+    "c": [
+     "Pay a deposit",
+     "Move in",
+     "Visit the property",
+     "Sign a lease"
+    ],
+    "a": 0,
+    "ex": "금요일까지 한 달치 월세에 해당하는 보증금을 내야 합니다."
+   },
+   {
+    "id": "lc4-42-3",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What was included in the email?",
+    "c": [
+     "A rent receipt",
+     "A floor plan",
+     "A payment schedule",
+     "A lease agreement"
+    ],
+    "a": 3,
+    "ex": "그날 아침 보낸 이메일에 임대 계약서가 첨부되었다고 합니다."
+   }
+  ]
+ },
+ {
+  "id": "lc4-43",
+  "part": "4",
+  "type": "tour",
+  "difficulty": 3,
+  "script": "Welcome to the Riverbend Botanical Garden. Today's tour will begin in the greenhouse, where you'll see plants from around the world. Since many of you have asked, I'll mention that the zone where butterflies fly freely requires a separate ticket, which can be bought at the entrance of that section. The tropical section can get humid, so you might want to take off any heavy jackets. We'll finish at the café by one o'clock, where the group discount applies.",
+  "graphic": "Greenhouse Zones\nZone | Plants | Entrance Fee\nA | Tropical Orchids | Included\nB | Desert Cactus | Included\nC | Rare Ferns | $5 extra\nD | Butterfly Garden | $8 extra",
+  "questions": [
+   {
+    "id": "lc4-43-1",
+    "type": "주제",
+    "difficulty": 1,
+    "q": "Where is the tour taking place?",
+    "c": [
+     "At a butterfly farm",
+     "At a museum",
+     "At a botanical garden",
+     "At a park"
+    ],
+    "a": 2,
+    "ex": "Riverbend Botanical Garden 온실 투어입니다."
+   },
+   {
+    "id": "lc4-43-2",
+    "type": "시각 자료",
+    "difficulty": 3,
+    "q": "Look at the graphic. How much extra will it cost to visit the zone mentioned by the speaker?",
+    "c": [
+     "$5",
+     "$8",
+     "$0",
+     "$13"
+    ],
+    "a": 1,
+    "ex": "나비가 자유롭게 날아다니는 구역은 Butterfly Garden이며 추가 요금은 8달러입니다."
+   },
+   {
+    "id": "lc4-43-3",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "Why does the speaker suggest taking off jackets?",
+    "c": [
+     "It may rain.",
+     "Photos are not allowed.",
+     "The tropical section is humid.",
+     "The café is warm."
+    ],
+    "a": 2,
+    "ex": "열대 구역이 습해질 수 있기 때문입니다."
+   }
+  ]
+ },
+ {
+  "id": "lc4-44",
+  "part": "4",
+  "type": "meeting excerpt",
+  "difficulty": 3,
+  "script": "Thanks for coming on short notice. I wanted to talk to you about a change in the way we handle expense reports. Starting next month, all expenses must be submitted through the new online system, not by paper. Receipts need to be uploaded as photos, and reimbursements will be processed within five business days. I know change can be frustrating, so we're holding two training sessions this week. If you can't attend either, please let me know, and I'll arrange a one-on-one demo.",
+  "questions": [
+   {
+    "id": "lc4-44-1",
+    "type": "주제",
+    "difficulty": 1,
+    "q": "What change is being announced?",
+    "c": [
+     "A new office location",
+     "A new expense reporting process",
+     "A salary increase",
+     "A new vacation policy"
+    ],
+    "a": 1,
+    "ex": "경비 보고서를 온라인 시스템으로 제출하는 변화입니다."
+   },
+   {
+    "id": "lc4-44-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "How long will reimbursements take?",
+    "c": [
+     "Five business days",
+     "One month",
+     "Two weeks",
+     "One day"
+    ],
+    "a": 0,
+    "ex": "환급은 영업일 기준 5일 이내에 처리됩니다."
+   },
+   {
+    "id": "lc4-44-3",
+    "type": "다음 행동",
+    "difficulty": 2,
+    "q": "What should listeners do if they cannot attend a training session?",
+    "c": [
+     "Watch a video",
+     "Ask a coworker",
+     "Submit paper reports",
+     "Let the speaker know"
+    ],
+    "a": 3,
+    "ex": "참석할 수 없으면 알려 주면 일대일 시연을 마련해 주겠다고 합니다."
+   }
+  ]
+ },
+ {
+  "id": "lc4-45",
+  "part": "4",
+  "type": "advertisement",
+  "difficulty": 2,
+  "script": "Is your office in need of a makeover? At Corner Office Furniture, we offer high-quality desks, chairs, and storage at prices you can afford. For the entire month of October, businesses that order ten or more items will receive free delivery and assembly. We also offer a thirty-day return policy on all chairs, so you can be sure you're comfortable. Visit our showroom on Fifth Avenue or browse our catalog at corneroffice dot com. Mention this ad and take an extra five percent off.",
+  "questions": [
+   {
+    "id": "lc4-45-1",
+    "type": "주제",
+    "difficulty": 1,
+    "q": "What type of business is being advertised?",
+    "c": [
+     "A furniture store",
+     "An interior design school",
+     "A cleaning service",
+     "A moving company"
+    ],
+    "a": 0,
+    "ex": "사무용 가구 판매점 광고입니다."
+   },
+   {
+    "id": "lc4-45-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What is offered to businesses that order ten or more items?",
+    "c": [
+     "A free catalog",
+     "A free chair",
+     "A ten percent discount",
+     "Free delivery and assembly"
+    ],
+    "a": 3,
+    "ex": "10개 이상 주문하면 무료 배송과 조립을 제공합니다."
+   },
+   {
+    "id": "lc4-45-3",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "How can listeners get an extra discount?",
+    "c": [
+     "By visiting in October",
+     "By ordering a chair",
+     "By mentioning the ad",
+     "By signing up online"
+    ],
+    "a": 2,
+    "ex": "광고를 언급하면 5% 추가 할인을 받습니다."
+   }
+  ]
+ },
+ {
+  "id": "lc4-46",
+  "part": "4",
+  "type": "broadcast",
+  "difficulty": 2,
+  "script": "And now for your weekly weather update. If you're planning outdoor activities this weekend, Saturday is your best bet, with plenty of sunshine and mild temperatures. Heavy showers are expected to move in on Sunday, so you may want to postpone any picnics or sports events. Things will dry out by early next week, but expect a cooler start to the workweek. The Riverfront Music Festival has announced that it will move its Sunday show to Saturday evening to avoid the rain.",
+  "graphic": "Weekend Forecast\nDay | High | Conditions\nSaturday | 22°C | Sunny\nSunday | 19°C | Rain\nMonday | 17°C | Cloudy",
+  "questions": [
+   {
+    "id": "lc4-46-1",
+    "type": "주제",
+    "difficulty": 1,
+    "q": "What is the report mostly about?",
+    "c": [
+     "A music festival",
+     "The weekend weather",
+     "A traffic accident",
+     "A local election"
+    ],
+    "a": 1,
+    "ex": "주말 날씨 예보입니다."
+   },
+   {
+    "id": "lc4-46-2",
+    "type": "시각 자료",
+    "difficulty": 3,
+    "q": "Look at the graphic. What is the forecast high on the day when the festival show will be held?",
+    "c": [
+     "22°C",
+     "17°C",
+     "20°C",
+     "19°C"
+    ],
+    "a": 0,
+    "ex": "콘서트가 토요일 저녁으로 옮겨졌고 토요일 최고 기온은 22°C입니다."
+   },
+   {
+    "id": "lc4-46-3",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What does the speaker suggest on Sunday?",
+    "c": [
+     "Buying tickets early",
+     "Driving carefully",
+     "Staying at home all day",
+     "Postponing outdoor events"
+    ],
+    "a": 3,
+    "ex": "일요일에 소나기가 예상되므로 야외 행사를 미루라고 권합니다."
+   }
+  ]
+ },
+ {
+  "id": "lc4-47",
+  "part": "4",
+  "type": "speech",
+  "difficulty": 2,
+  "script": "Good evening, everyone, and welcome to our company's twentieth anniversary celebration. When Mr. Hayes and I started this business, we had three employees and a small office above a bakery. Today, we have over four hundred staff members and offices in six countries. None of this would have been possible without your hard work. As a token of our appreciation, each employee will receive an extra day of paid vacation this year. Now, please enjoy the dinner and the entertainment.",
+  "questions": [
+   {
+    "id": "lc4-47-1",
+    "type": "목적",
+    "difficulty": 1,
+    "q": "What is the occasion?",
+    "c": [
+     "A retirement party",
+     "A company anniversary",
+     "A product launch",
+     "A shareholders' meeting"
+    ],
+    "a": 1,
+    "ex": "회사 설립 20주년 기념 행사입니다."
+   },
+   {
+    "id": "lc4-47-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What will employees receive?",
+    "c": [
+     "A gift card",
+     "A new uniform",
+     "An extra vacation day",
+     "A cash bonus"
+    ],
+    "a": 2,
+    "ex": "올해 유급 휴가를 하루 더 받습니다."
+   },
+   {
+    "id": "lc4-47-3",
+    "type": "다음 행동",
+    "difficulty": 1,
+    "q": "What will the listeners most likely do next?",
+    "c": [
+     "Tour the office",
+     "Vote on a proposal",
+     "Have dinner",
+     "Watch a presentation"
+    ],
+    "a": 2,
+    "ex": "화자는 저녁 식사와 공연을 즐기라고 말합니다."
+   }
+  ]
+ },
+ {
+  "id": "lc4-48",
+  "part": "4",
+  "type": "instructions",
+  "difficulty": 2,
+  "script": "Hello, and thank you for calling Riverside Cable Support. If you are experiencing problems with your internet connection, please follow these steps before speaking to a representative. First, check that all cables are firmly connected to your modem. Second, unplug the modem from the power outlet, wait thirty seconds, and plug it back in. If the lights on the front of the modem do not turn green within two minutes, press one to speak with a technician. For billing questions, press two.",
+  "questions": [
+   {
+    "id": "lc4-48-1",
+    "type": "주제",
+    "difficulty": 1,
+    "q": "What is the recording about?",
+    "c": [
+     "Troubleshooting an internet connection",
+     "Canceling a service",
+     "Setting up a new account",
+     "Changing a billing address"
+    ],
+    "a": 0,
+    "ex": "인터넷 연결 문제를 해결하는 안내 녹음입니다."
+   },
+   {
+    "id": "lc4-48-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What should listeners do after unplugging the modem?",
+    "c": [
+     "Replace the cables",
+     "Call a technician",
+     "Press the reset button",
+     "Wait thirty seconds"
+    ],
+    "a": 3,
+    "ex": "30초 기다린 뒤 다시 꽂으라고 합니다."
+   },
+   {
+    "id": "lc4-48-3",
+    "type": "다음 행동",
+    "difficulty": 2,
+    "q": "What should listeners do for billing questions?",
+    "c": [
+     "Visit a store",
+     "Press two",
+     "Press one",
+     "Send an email"
+    ],
+    "a": 1,
+    "ex": "청구 문의는 2번을 누르라고 합니다."
+   }
+  ]
+ },
+ {
+  "id": "lc4-49",
+  "part": "4",
+  "type": "news",
+  "difficulty": 3,
+  "script": "Local officials announced this morning that the Riverside Bridge will close for repairs for six weeks, starting on the fifth of next month. The bridge, which carries nearly twenty thousand vehicles a day, has been showing signs of wear for several years. During the closure, drivers will be directed to the Northgate Bridge, about three kilometers upstream, and extra buses will run along the route. Business owners in the area say they are worried about the effect on their sales, and the city has promised to offer small grants to help.",
+  "questions": [
+   {
+    "id": "lc4-49-1",
+    "type": "주제",
+    "difficulty": 1,
+    "q": "What is the report about?",
+    "c": [
+     "A road toll",
+     "A new bus line",
+     "A bridge closure",
+     "A traffic accident"
+    ],
+    "a": 2,
+    "ex": "다리 보수 공사로 인한 폐쇄 소식입니다."
+   },
+   {
+    "id": "lc4-49-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What will the city offer to local businesses?",
+    "c": [
+     "Small grants",
+     "Free parking",
+     "Advertising space",
+     "Tax cuts"
+    ],
+    "a": 0,
+    "ex": "시는 소규모 보조금을 제공하겠다고 약속했습니다."
+   },
+   {
+    "id": "lc4-49-3",
+    "type": "추론",
+    "difficulty": 3,
+    "q": "What can be inferred about the Northgate Bridge?",
+    "c": [
+     "It has toll gates.",
+     "It will be busier during the closure.",
+     "It is currently closed.",
+     "It is newer than the Riverside Bridge."
+    ],
+    "a": 1,
+    "ex": "운전자들이 그쪽으로 우회하므로 폐쇄 기간에 더 붐빌 것이라고 추론할 수 있습니다."
+   }
+  ]
+ },
+ {
+  "id": "lc4-50",
+  "part": "4",
+  "type": "presentation",
+  "difficulty": 3,
+  "script": "Thank you all for attending today. Looking at the feedback from last quarter's training sessions, you can see that most were very well received. One session, however, got a noticeably lower rating than the others. Comments suggest that the material was too basic for many employees, who were already familiar with the software. So, for the next quarter, we'll offer two levels, beginner and advanced, so that everyone gets the appropriate training. Sign-up sheets are at the back of the room.",
+  "graphic": "Training Session Feedback (Average Rating, 1–5)\nSession | Rating\nTime Management | 4.7\nCustomer Service | 4.2\nExcel Skills | 3.4\nTeam Communication | 4.5",
+  "questions": [
+   {
+    "id": "lc4-50-1",
+    "type": "주제",
+    "difficulty": 1,
+    "q": "What is the speaker mainly talking about?",
+    "c": [
+     "A hiring decision",
+     "A budget proposal",
+     "A new software release",
+     "Feedback on training sessions"
+    ],
+    "a": 3,
+    "ex": "지난 분기 교육 세션의 피드백을 다루고 있습니다."
+   },
+   {
+    "id": "lc4-50-2",
+    "type": "시각 자료",
+    "difficulty": 3,
+    "q": "Look at the graphic. Which session will be changed?",
+    "c": [
+     "Time Management",
+     "Excel Skills",
+     "Team Communication",
+     "Customer Service"
+    ],
+    "a": 1,
+    "ex": "평가가 가장 낮았고 소프트웨어에 대해 내용이 너무 기초적이었다는 세션은 Excel Skills(3.4)입니다."
+   },
+   {
+    "id": "lc4-50-3",
+    "type": "다음 행동",
+    "difficulty": 2,
+    "q": "What can the listeners do at the back of the room?",
+    "c": [
+     "Pick up a certificate",
+     "Collect a gift",
+     "Fill out a survey",
+     "Sign up for sessions"
+    ],
+    "a": 3,
+    "ex": "강의실 뒤에 신청서가 비치되어 있습니다."
+   }
+  ]
+ },
+ {
+  "id": "lc4-51",
+  "part": "4",
+  "type": "recorded message",
+  "difficulty": 1,
+  "script": "Thank you for calling the Eastgate Public Library. Our regular hours are Monday through Friday from nine a.m. to eight p.m., and Saturday from ten to five. The library is closed on Sundays and public holidays. To renew your books, press one. To speak with a librarian, press two. To hear about upcoming events, including our children's story hour on Wednesday mornings, press three. You may also renew books and reserve study rooms on our website.",
+  "questions": [
+   {
+    "id": "lc4-51-1",
+    "type": "주제",
+    "difficulty": 1,
+    "q": "What type of message is this?",
+    "c": [
+     "A job offer",
+     "A newspaper ad",
+     "A recorded greeting",
+     "A delivery notice"
+    ],
+    "a": 2,
+    "ex": "도서관에 전화했을 때 나오는 녹음 안내입니다."
+   },
+   {
+    "id": "lc4-51-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "When is the library closed?",
+    "c": [
+     "On Sundays",
+     "On Friday evenings",
+     "On Wednesday mornings",
+     "On Saturdays"
+    ],
+    "a": 0,
+    "ex": "일요일과 공휴일은 휴관이라고 합니다."
+   },
+   {
+    "id": "lc4-51-3",
+    "type": "다음 행동",
+    "difficulty": 2,
+    "q": "What should callers do to hear about upcoming events?",
+    "c": [
+     "Press one",
+     "Press three",
+     "Press two",
+     "Visit the library"
+    ],
+    "a": 1,
+    "ex": "행사 안내를 들으려면 3번을 누르라고 합니다."
+   }
+  ]
+ },
+ {
+  "id": "lc4-52",
+  "part": "4",
+  "type": "meeting excerpt",
+  "difficulty": 3,
+  "script": "I know many of you were hoping for good news on the schedule, so let me be upfront: the new inventory system won't be ready next week as planned. The software vendor found a compatibility issue with our barcode scanners, and they need at least two more weeks to resolve it. That means we'll have to continue counting by hand through the end of the month. I realize this is frustrating, and I appreciate your patience. I'll provide updates every Monday, and anyone who works overtime for the manual count will be paid the extra rate.",
+  "questions": [
+   {
+    "id": "lc4-52-1",
+    "type": "주제",
+    "difficulty": 1,
+    "q": "What is the speaker mainly discussing?",
+    "c": [
+     "A delay in a system rollout",
+     "A new hire",
+     "A safety inspection",
+     "A budget approval"
+    ],
+    "a": 0,
+    "ex": "새 재고 시스템 도입이 지연된다는 소식입니다."
+   },
+   {
+    "id": "lc4-52-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What caused the delay?",
+    "c": [
+     "A shortage of workers",
+     "A price dispute",
+     "A power outage",
+     "A compatibility problem"
+    ],
+    "a": 3,
+    "ex": "바코드 스캐너와의 호환성 문제가 발견되었습니다."
+   },
+   {
+    "id": "lc4-52-3",
+    "type": "의도 파악",
+    "difficulty": 3,
+    "q": "What does the speaker mean when she says, \"let me be upfront\"?",
+    "c": [
+     "She wants to change the subject.",
+     "She is about to ask a question.",
+     "She will state the news directly.",
+     "She needs more time."
+    ],
+    "a": 2,
+    "ex": "솔직하게 말하겠다는 뜻으로, 좋지 않은 소식을 먼저 직접 전하겠다는 표현입니다."
+   }
+  ]
+ },
+ {
+  "id": "lc4-53",
+  "part": "4",
+  "type": "advertisement",
+  "difficulty": 2,
+  "script": "Craving authentic Mexican food? Casa Verde is serving a special lunch menu this weekend only. Every order comes with a free drink, and children under ten eat for half price. Our most popular dish, which is wrapped in a warm tortilla and filled with rice, beans, and grilled chicken, is only nine dollars. If you bring a coworker, you'll both get a free dessert. We're open from eleven to three on Saturday and Sunday at 88 Harbor Road. Reservations are not required.",
+  "graphic": "Weekend Lunch Specials — Casa Verde\nDish | Price\nChicken Burrito | $9\nVeggie Tacos | $8\nBeef Quesadilla | $11\nSoup & Salad | $7",
+  "questions": [
+   {
+    "id": "lc4-53-1",
+    "type": "주제",
+    "difficulty": 1,
+    "q": "What type of business is being advertised?",
+    "c": [
+     "A grocery store",
+     "A cooking school",
+     "A catering service",
+     "A restaurant"
+    ],
+    "a": 3,
+    "ex": "주말 점심 특선을 파는 멕시코 음식점 광고입니다."
+   },
+   {
+    "id": "lc4-53-2",
+    "type": "시각 자료",
+    "difficulty": 3,
+    "q": "Look at the graphic. What is the price of the dish the speaker describes as most popular?",
+    "c": [
+     "$9",
+     "$7",
+     "$8",
+     "$11"
+    ],
+    "a": 0,
+    "ex": "tortilla에 밥, 콩, 구운 닭고기를 넣은 요리는 Chicken Burrito이고 9달러입니다."
+   },
+   {
+    "id": "lc4-53-3",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What do customers receive with every order?",
+    "c": [
+     "A coupon",
+     "A discount card",
+     "A free drink",
+     "A free dessert"
+    ],
+    "a": 2,
+    "ex": "모든 주문에 무료 음료가 포함됩니다."
+   }
+  ]
+ },
+ {
+  "id": "lc4-54",
+  "part": "4",
+  "type": "tour",
+  "difficulty": 2,
+  "script": "Welcome aboard the Harbor Lights sightseeing cruise. For the next two hours, we'll travel along the coast and pass the lighthouse, the old shipyard, and several small islands. Please remember to stay behind the yellow lines on the deck and keep your life jackets nearby. Refreshments are available in the lower cabin, and there's a gift shop on the main deck. If you'd like to take photos, the best views are on the right side of the boat as we pass the lighthouse.",
+  "questions": [
+   {
+    "id": "lc4-54-1",
+    "type": "주제",
+    "difficulty": 1,
+    "q": "Where is the talk taking place?",
+    "c": [
+     "At a harbor office",
+     "On a boat",
+     "In a museum",
+     "On a bus"
+    ],
+    "a": 1,
+    "ex": "관광 유람선에서 하는 안내입니다."
+   },
+   {
+    "id": "lc4-54-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What are passengers asked to do?",
+    "c": [
+     "Sit in the lower cabin",
+     "Wear a hat",
+     "Stay behind the yellow lines",
+     "Buy a ticket"
+    ],
+    "a": 2,
+    "ex": "갑판의 노란 선 뒤에 있어 달라고 합니다."
+   },
+   {
+    "id": "lc4-54-3",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "Where is the best place to take photos of the lighthouse?",
+    "c": [
+     "On the right side of the boat",
+     "On the dock",
+     "At the gift shop",
+     "In the lower cabin"
+    ],
+    "a": 0,
+    "ex": "등대를 지날 때 배의 오른쪽에서 보는 경치가 가장 좋다고 합니다."
+   }
+  ]
+ },
+ {
+  "id": "lc4-55",
+  "part": "4",
+  "type": "speech",
+  "difficulty": 3,
+  "script": "Ladies and gentlemen, it is with mixed emotions that I stand before you today. After thirty-two years with this company, I will be retiring at the end of the month. I started in the mailroom, and over the years, I've had the chance to work with some of the most talented people I've ever met. I'm especially proud of the mentoring program we created five years ago, which has helped over a hundred new hires. My successor, Ms. Oduya, has been part of this team for a decade, and I have no doubt she will do a wonderful job.",
+  "questions": [
+   {
+    "id": "lc4-55-1",
+    "type": "목적",
+    "difficulty": 1,
+    "q": "What is the speaker announcing?",
+    "c": [
+     "A new program",
+     "His retirement",
+     "A merger",
+     "A promotion"
+    ],
+    "a": 1,
+    "ex": "32년 근무 후 월말에 은퇴한다고 알리는 연설입니다."
+   },
+   {
+    "id": "lc4-55-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What is the speaker proud of?",
+    "c": [
+     "A sales record",
+     "An award",
+     "A new building",
+     "A mentoring program"
+    ],
+    "a": 3,
+    "ex": "5년 전 만든 멘토링 프로그램을 자랑스러워합니다."
+   },
+   {
+    "id": "lc4-55-3",
+    "type": "추론",
+    "difficulty": 3,
+    "q": "What does the speaker imply about Ms. Oduya?",
+    "c": [
+     "She is well qualified for the position.",
+     "She will retire soon.",
+     "She started in the mailroom.",
+     "She is new to the company."
+    ],
+    "a": 0,
+    "ex": "10년간 팀의 일원이었고 훌륭하게 해낼 것이라고 확신한다는 말로 적임자임을 시사합니다."
+   }
+  ]
+ },
+ {
+  "id": "lc4-56",
+  "part": "4",
+  "type": "announcement",
+  "difficulty": 2,
+  "script": "Attention, customers. Thank you for shopping at Brantley Home Center during our annual sale. Because of the large crowds, the lot closest to the main entrance is now full and has been closed. If you're driving, we recommend the lot at the back of the building, which has an entrance directly into the garden department. Shuttle service to the main doors runs every ten minutes. Items purchased today can be delivered for a flat fee of twelve dollars, and free delivery applies to orders over three hundred dollars.",
+  "graphic": "Parking Lot Closures — Annual Sale Weekend\nLot | Status\nLot A (Front) | Closed\nLot B (Side) | Open\nLot C (Rear) | Open\nLot D (Overflow) | Closed",
+  "questions": [
+   {
+    "id": "lc4-56-1",
+    "type": "목적",
+    "difficulty": 1,
+    "q": "What is the purpose of the announcement?",
+    "c": [
+     "To announce a sale",
+     "To promote a new product",
+     "To report a safety problem",
+     "To inform customers about parking"
+    ],
+    "a": 3,
+    "ex": "주차장 폐쇄와 대체 주차 안내입니다."
+   },
+   {
+    "id": "lc4-56-2",
+    "type": "시각 자료",
+    "difficulty": 3,
+    "q": "Look at the graphic. Which lot does the speaker recommend?",
+    "c": [
+     "Lot B",
+     "Lot A",
+     "Lot C",
+     "Lot D"
+    ],
+    "a": 2,
+    "ex": "뒤쪽 주차장을 권했고, 표에서 Rear인 Lot C가 열려 있습니다."
+   },
+   {
+    "id": "lc4-56-3",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "When is delivery free?",
+    "c": [
+     "On orders over $12",
+     "On orders over $300",
+     "On weekends",
+     "For members"
+    ],
+    "a": 1,
+    "ex": "300달러 넘는 주문은 무료 배송입니다."
+   }
+  ]
+ },
+ {
+  "id": "lc4-57",
+  "part": "4",
+  "type": "voicemail",
+  "difficulty": 3,
+  "script": "Hi, Tony, it's Hannah from the Boston office. I'm calling about the sales conference next week. I just checked the flight confirmations, and it looks like you and I are on different flights on Tuesday. Mine lands at eight in the morning, and yours doesn't arrive until three in the afternoon. I was hoping we could work on the presentation together before the first session on Wednesday. Could you see if there's any chance of changing to the earlier flight? If not, let's plan to meet for dinner Tuesday night. Just let me know.",
+  "questions": [
+   {
+    "id": "lc4-57-1",
+    "type": "목적",
+    "difficulty": 2,
+    "q": "Why is the speaker calling?",
+    "c": [
+     "To coordinate travel plans",
+     "To change a presentation topic",
+     "To cancel a conference",
+     "To book a hotel"
+    ],
+    "a": 0,
+    "ex": "출장 항공편이 서로 달라 일정을 조율하려는 전화입니다."
+   },
+   {
+    "id": "lc4-57-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What does the speaker ask the listener to do?",
+    "c": [
+     "Send a presentation",
+     "Check about an earlier flight",
+     "Book a dinner",
+     "Call the airline to cancel"
+    ],
+    "a": 1,
+    "ex": "더 이른 항공편으로 변경할 수 있는지 알아봐 달라고 합니다."
+   },
+   {
+    "id": "lc4-57-3",
+    "type": "추론",
+    "difficulty": 3,
+    "q": "What does the speaker suggest if the first request is not possible?",
+    "c": [
+     "Presenting separately",
+     "Rescheduling the conference",
+     "Working by phone",
+     "Having dinner together"
+    ],
+    "a": 3,
+    "ex": "그것이 안 되면 화요일 밤에 저녁을 먹으며 만나자고 제안합니다."
+   }
+  ]
+ },
+ {
+  "id": "lc4-58",
+  "part": "4",
+  "type": "broadcast",
+  "difficulty": 3,
+  "script": "This is Radio 99.5 with your community update. The annual Harvest Festival will take place this Saturday in Central Park. Over fifty local vendors will be selling fresh produce, baked goods, and handmade crafts. There's no entry fee, but organizers suggest bringing cash since many vendors don't accept cards. Parking near the park will be limited, so please consider taking the number 7 bus, which stops two blocks away. In case of rain, the festival will move to the Civic Center. Stay tuned for more details after the break.",
+  "questions": [
+   {
+    "id": "lc4-58-1",
+    "type": "주제",
+    "difficulty": 1,
+    "q": "What is being announced?",
+    "c": [
+     "A job fair",
+     "A new bus line",
+     "A community festival",
+     "A road closure"
+    ],
+    "a": 2,
+    "ex": "시민 수확 축제 안내입니다."
+   },
+   {
+    "id": "lc4-58-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "Why does the speaker suggest bringing cash?",
+    "c": [
+     "The ATM is far away.",
+     "The entry fee is high.",
+     "Parking is expensive.",
+     "Many vendors do not take cards."
+    ],
+    "a": 3,
+    "ex": "많은 상인이 카드를 받지 않기 때문입니다."
+   },
+   {
+    "id": "lc4-58-3",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What will happen if it rains?",
+    "c": [
+     "The event will be canceled.",
+     "Tickets will be refunded.",
+     "The event will move indoors.",
+     "The festival will be extended."
+    ],
+    "a": 2,
+    "ex": "비가 오면 Civic Center로 옮긴다고 합니다."
+   }
+  ]
+ },
+ {
+  "id": "lc4-59",
+  "part": "4",
+  "type": "instructions",
+  "difficulty": 3,
+  "script": "Welcome to the chemistry lab. Before you start any experiment, please put on the protective eyewear, which is kept in the cabinet by the door. Tie back long hair, and never eat or drink in the lab. If any chemicals spill on your skin, rinse the area immediately with water and notify me. In the unlikely event of a fire, don't try to put it out yourself. Leave the room quickly and use the nearest exit. Now, let's go over today's experiment.",
+  "graphic": "Lab Safety Equipment — Where to Find It\nItem | Location\nSafety Goggles | Cabinet by Door\nLab Coats | Rack in Hallway\nFirst Aid Kit | Wall near Sink\nFire Extinguisher | Next to Exit",
+  "questions": [
+   {
+    "id": "lc4-59-1",
+    "type": "목적",
+    "difficulty": 1,
+    "q": "Who is the speaker most likely addressing?",
+    "c": [
+     "Laboratory students",
+     "Safety inspectors",
+     "Hospital patients",
+     "Delivery workers"
+    ],
+    "a": 0,
+    "ex": "화학 실험실의 학생들에게 하는 안전 수칙 안내입니다."
+   },
+   {
+    "id": "lc4-59-2",
+    "type": "시각 자료",
+    "difficulty": 3,
+    "q": "Look at the graphic. Where can the listeners find the protective eyewear?",
+    "c": [
+     "Rack in Hallway",
+     "Cabinet by Door",
+     "Wall near Sink",
+     "Next to Exit"
+    ],
+    "a": 1,
+    "ex": "보호 안경은 문 옆 캐비닛에 있다고 하며 표에서 Safety Goggles의 위치와 같습니다."
+   },
+   {
+    "id": "lc4-59-3",
+    "type": "다음 행동",
+    "difficulty": 2,
+    "q": "What should listeners do if a fire starts?",
+    "c": [
+     "Call a supervisor",
+     "Open the windows",
+     "Use an extinguisher",
+     "Leave the room"
+    ],
+    "a": 3,
+    "ex": "불이 나면 직접 끄려 하지 말고 가까운 출구로 나가라고 합니다."
+   }
+  ]
+ },
+ {
+  "id": "lc4-60",
+  "part": "4",
+  "type": "presentation",
+  "difficulty": 3,
+  "script": "Good afternoon, everyone. Today I'd like to introduce our new customer loyalty program, which launches in March. Customers will earn one point for every dollar spent, and they can redeem points for discounts on future purchases. In our pilot test at three stores, members spent about fifteen percent more than non-members. Registration is free and takes just a couple of minutes, either online or at the register. Please be sure to ask every customer if they've signed up. I'll now hand out the training materials.",
+  "questions": [
+   {
+    "id": "lc4-60-1",
+    "type": "주제",
+    "difficulty": 1,
+    "q": "What is being introduced?",
+    "c": [
+     "A loyalty program",
+     "A pricing change",
+     "A new store",
+     "A return policy"
+    ],
+    "a": 0,
+    "ex": "고객 충성도 프로그램을 소개합니다."
+   },
+   {
+    "id": "lc4-60-2",
+    "type": "세부 정보",
+    "difficulty": 2,
+    "q": "What was found in the pilot test?",
+    "c": [
+     "Few customers signed up.",
+     "Members spent more than non-members.",
+     "Costs were too high.",
+     "Sales fell slightly."
+    ],
+    "a": 1,
+    "ex": "회원이 비회원보다 약 15% 더 썼다고 합니다."
+   },
+   {
+    "id": "lc4-60-3",
+    "type": "다음 행동",
+    "difficulty": 2,
+    "q": "What are the listeners asked to do?",
+    "c": [
+     "Offer free gifts",
+     "Update the website",
+     "Ask customers about signing up",
+     "Attend a workshop"
+    ],
+    "a": 2,
+    "ex": "모든 고객에게 가입했는지 물어보라고 요청합니다."
+   }
+  ]
+ }
+]

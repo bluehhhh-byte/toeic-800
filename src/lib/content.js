@@ -27,7 +27,14 @@ export const PART_LABEL = {
   6: 'Part 6 장문 빈칸',
   7: 'Part 7 독해',
 };
-export const MIN_COUNTS = { words: 1500, part5: 300, part6: 30, part7: 20, lc1: 20, lc2: 25, lc3: 13, lc4: 10 };
+export const MIN_COUNTS = {
+  words: 1500, part5: 300, part6: 30,
+  part7: 50, part7Questions: 150,
+  lc1: 40, lc2: 100, lc3: 60, lc4: 60,
+};
+// Part 7 문제 유형 중 반드시 한 번 이상 나와야 하는 것들
+export const P7_REQUIRED_TYPES = ['주제·목적', '세부 정보', '추론', '의도 파악', 'NOT 문제', '문장 삽입', '동의어', '지칭 확인', '복수 지문 연계'];
+export const GRAPHIC_TYPE = '시각 자료';
 
 const HANGUL = /[가-힣]/;
 const wordKey = (en, pos) => `${en.trim().toLowerCase()}|${pos}`;
@@ -167,6 +174,10 @@ export function validateContent(raw) {
   let p7 = 0;
   let p7single = 0;
   let p7multi = 0;
+  let p7q = 0;
+  let p7double = 0;
+  let p7triple = 0;
+  const p7types = new Set();
   for (const { file, data } of raw.part7 ?? []) {
     (data ?? []).forEach((set, i) => {
       const where = `${file}[${i}]`;
@@ -184,17 +195,44 @@ export function validateContent(raw) {
         if (n !== 5) err(`${where}: 복수 지문 문제는 5개여야 합니다 (현재 ${n})`);
         p7multi += 1;
       } else err(`${where}: setType은 single 또는 multi여야 합니다`);
-      (set.questions ?? []).forEach((q, j) => checkQ(q, `${where}.questions[${j}]`, '7', 4, p7ids, { needQ: true }));
+      (set.questions ?? []).forEach((q, j) => {
+        checkQ(q, `${where}.questions[${j}]`, '7', 4, p7ids, { needQ: true });
+        p7types.add(q?.type);
+        p7q += 1;
+        if (q?.type === '복수 지문 연계' && set.setType !== 'multi') err(`${where}.questions[${j}]: 복수 지문 연계 유형은 복수 지문 세트에만 쓸 수 있습니다`);
+        if (q?.type === '문장 삽입') {
+          const bodies = set.docs.map((d) => String(d.body));
+          const marked = bodies.filter((b) => [1, 2, 3, 4].every((k) => b.split(`[${k}]`).length === 2));
+          if (marked.length !== 1) err(`${where}.questions[${j}]: 문장 삽입 문제는 한 지문에 [1]~[4]가 각각 한 번씩 있어야 합니다`);
+          if (!Array.isArray(q.c) || q.c.join(',') !== '[1],[2],[3],[4]') err(`${where}.questions[${j}]: 문장 삽입 보기는 [1]~[4]여야 합니다`);
+          if (!/"[^"]{10,}"/.test(String(q.q))) err(`${where}.questions[${j}]: 문장 삽입 문제에는 따옴표로 묶은 삽입 문장이 필요합니다`);
+        }
+      });
+      if (set.setType === 'multi' && (set.questions ?? []).filter((q) => q?.type === '복수 지문 연계').length < 2) {
+        err(`${where}: 복수 지문 세트에는 복수 지문 연계 문제가 2개 이상 필요합니다`);
+      }
+      if (set.setType === 'multi' && set.docs.length === 2) p7double += 1;
+      if (set.setType === 'multi' && set.docs.length >= 3) p7triple += 1;
       p7 += 1;
     });
   }
   counts.part7 = p7;
   counts.part7Single = p7single;
   counts.part7Multi = p7multi;
+  counts.part7Questions = p7q;
+  counts.part7Double = p7double;
+  counts.part7Triple = p7triple;
+  for (const t of P7_REQUIRED_TYPES) if (!p7types.has(t)) err(`Part 7 유형 ${t} 문제가 없습니다`);
 
   // listening
   const lcIds = new Set();
   const lc = { 1: 0, 2: 0, 3: 0, 4: 0 };
+  const p2q = new Set();
+  const p1ctx = new Set();
+  let lc3three = 0;
+  const lcGraphic = { 3: 0, 4: 0 };
+  const lcIntent = { 3: 0, 4: 0 };
+  const lc4kinds = new Set();
   for (const { file, data } of raw.listening ?? []) {
     const part = /part(\d)/.exec(file)?.[1];
     if (!part) { err(`listening: 파일 이름에 파트 번호가 없습니다 ${file}`); continue; }
@@ -203,9 +241,16 @@ export function validateContent(raw) {
       if (part === '1') {
         checkQ(it, where, '1', 4, lcIds, { listenNoQ: true });
         if (!it.context) err(`${where}: 사진 설명(context)이 필요합니다`);
+        else if (p1ctx.has(it.context)) err(`${where}: 같은 사진 설명이 중복됩니다`);
+        else p1ctx.add(it.context);
         lc[1] += 1;
       } else if (part === '2') {
         checkQ(it, where, '2', 3, lcIds, { listenNoQ: false });
+        if (typeof it.q === 'string') {
+          const key = it.q.trim().toLowerCase();
+          if (p2q.has(key)) err(`${where}: 같은 Part 2 질문이 중복됩니다`);
+          p2q.add(key);
+        }
         lc[2] += 1;
       } else if (part === '3' || part === '4') {
         if (!it.id || !Array.isArray(it.questions) || it.questions.length !== 3) err(`${where}: 질문은 3개여야 합니다`);
@@ -215,6 +260,23 @@ export function validateContent(raw) {
           err(`${where}: Part 3 대본은 화자(speaker)와 text가 있는 줄 배열이어야 합니다`);
         }
         if (part === '4' && (typeof script !== 'string' || script.length < 200)) err(`${where}: Part 4 담화 대본이 너무 짧습니다`);
+        if (!DIFFICULTIES.includes(it.difficulty)) err(`${where}: 세트 difficulty는 1, 2, 3 중 하나여야 합니다`);
+        if (part === '3' && Array.isArray(script) && new Set(script.map((l) => l.speaker)).size >= 3) lc3three += 1;
+        if (part === '4') {
+          if (typeof it.type !== 'string' || !it.type) err(`${where}: Part 4 세트 type(담화 종류)이 필요합니다`);
+          else lc4kinds.add(it.type);
+        }
+        const hasGraphicQ = (it.questions ?? []).some((q) => q?.type === GRAPHIC_TYPE);
+        if (it.graphic !== undefined) {
+          if (typeof it.graphic !== 'string' || it.graphic.split('\n').length < 3 || !it.graphic.includes('|')) err(`${where}: graphic은 '|'로 칸을 나눈 3줄 이상의 표 문자열이어야 합니다`);
+          else lcGraphic[part] += 1;
+        }
+        if (hasGraphicQ && !it.graphic) err(`${where}: 시각 자료 문제가 있으면 세트에 graphic 표가 있어야 합니다`);
+        if (it.graphic && !hasGraphicQ) err(`${where}: graphic 표가 있으면 시각 자료 문제가 하나 이상 필요합니다`);
+        for (const q of it.questions ?? []) {
+          if (q?.type === '의도 파악') lcIntent[part] += 1;
+          if (q?.type === GRAPHIC_TYPE && !/graphic/i.test(String(q.q))) err(`${where}: 시각 자료 문제의 질문에 'Look at the graphic'이 들어가야 합니다`);
+        }
         (it.questions ?? []).forEach((q, j) => checkQ(q, `${where}.questions[${j}]`, part, 4, lcIds, { needQ: true }));
         lc[Number(part)] += 1;
       } else err(`${where}: 알 수 없는 듣기 파트`);
@@ -224,6 +286,18 @@ export function validateContent(raw) {
   counts.lc2 = lc[2];
   counts.lc3 = lc[3];
   counts.lc4 = lc[4];
+  counts.lc3ThreeSpeaker = lc3three;
+  counts.lc3Graphic = lcGraphic[3];
+  counts.lc4Graphic = lcGraphic[4];
+  counts.lc3Intent = lcIntent[3];
+  counts.lc4Intent = lcIntent[4];
+  counts.lc4Kinds = lc4kinds.size;
+  if (lc3three < 8) err(`Part 3 3인 대화가 8세트 미만입니다 (현재 ${lc3three})`);
+  if (lcGraphic[3] < 8) err(`Part 3 시각 자료 세트가 8개 미만입니다 (현재 ${lcGraphic[3]})`);
+  if (lcGraphic[4] < 8) err(`Part 4 시각 자료 세트가 8개 미만입니다 (현재 ${lcGraphic[4]})`);
+  if (lcIntent[3] < 5) err(`Part 3 의도 파악 문제가 5개 미만입니다 (현재 ${lcIntent[3]})`);
+  if (lcIntent[4] < 3) err(`Part 4 의도 파악 문제가 3개 미만입니다 (현재 ${lcIntent[4]})`);
+  if (lc4kinds.size < 6) err(`Part 4 담화 종류가 6가지 미만입니다 (현재 ${lc4kinds.size})`);
 
   counts.answerSpread = {};
   for (const [part, tallies] of Object.entries(answerTally)) {
@@ -238,8 +312,9 @@ export function validateContent(raw) {
   for (const [key, min] of Object.entries(MIN_COUNTS)) {
     if ((counts[key] ?? 0) < min) err(`수량 부족: ${key} ${counts[key] ?? 0}개 (최소 ${min}개)`);
   }
-  if (counts.part7Single < 15) err('Part 7 단일 지문이 15개 미만입니다');
-  if (counts.part7Multi < 5) err('Part 7 복수 지문이 5개 미만입니다');
+  if (counts.part7Single < 30) err('Part 7 단일 지문이 30개 미만입니다');
+  if (counts.part7Double < 5) err('Part 7 이중 지문이 5개 미만입니다');
+  if (counts.part7Triple < 8) err('Part 7 삼중 지문이 8개 미만입니다');
   return { errors, counts };
 }
 
@@ -333,7 +408,7 @@ export function buildContent(raw) {
     for (const set of data) {
       const gid = set.id;
       const context = set.docs.map((d) => `【${d.title}】\n${d.body}`).join('\n\n');
-      groups.push({ id: gid, part: '7', setType: set.setType, title: set.title, context, itemIds: [] });
+      groups.push({ id: gid, part: '7', setType: set.setType, docCount: set.docs.length, title: set.title, context, itemIds: [] });
       for (const q of set.questions) {
         const item = pushItem(q, { part: '7', context, groupId: gid });
         groups[groups.length - 1].itemIds.push(item.id);
@@ -353,16 +428,16 @@ export function buildContent(raw) {
         const gid = it.id;
         const listen = it.script.map((l) => l.text);
         const transcript = it.script.map((l) => `${l.speaker}: ${l.text}`).join('\n');
-        groups.push({ id: gid, part: '3', script: it.script, listen, transcript, itemIds: [] });
+        groups.push({ id: gid, part: '3', script: it.script, listen, transcript, graphic: it.graphic ?? null, difficulty: it.difficulty, itemIds: [] });
         for (const q of it.questions) {
-          const item = pushItem(q, { part: '3', groupId: gid, listen, transcript });
+          const item = pushItem(q, { part: '3', groupId: gid, listen, transcript, context: it.graphic ?? null });
           groups[groups.length - 1].itemIds.push(item.id);
         }
       } else if (part === '4') {
         const gid = it.id;
-        groups.push({ id: gid, part: '4', script: it.script, listen: [it.script], transcript: it.script, itemIds: [] });
+        groups.push({ id: gid, part: '4', talk: it.type, script: it.script, listen: [it.script], transcript: it.script, graphic: it.graphic ?? null, difficulty: it.difficulty, itemIds: [] });
         for (const q of it.questions) {
-          const item = pushItem(q, { part: '4', groupId: gid, listen: [it.script], transcript: it.script });
+          const item = pushItem(q, { part: '4', groupId: gid, listen: [it.script], transcript: it.script, context: it.graphic ?? null });
           groups[groups.length - 1].itemIds.push(item.id);
         }
       }

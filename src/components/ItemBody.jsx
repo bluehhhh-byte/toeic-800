@@ -23,7 +23,7 @@ export default function ItemBody({
     <>
       {view.contextVisible && (
         <details className="context" open>
-          <summary>{item.part === '1' ? '사진 설명' : '지문 보기'}</summary>
+          <summary>{item.part === '1' ? '사진 설명' : item.part === '3' || item.part === '4' ? '표 보기' : '지문 보기'}</summary>
           <pre className="passage">{item.context}</pre>
         </details>
       )}

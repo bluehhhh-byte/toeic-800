@@ -37,31 +37,31 @@
    },
    {
     "id": "p7-16-2",
-    "type": "세부 정보",
+    "type": "복수 지문 연계",
     "difficulty": 2,
-    "q": "What is included in the standard package at no extra cost?",
+    "q": "What does Mr. Mendez say about the dessert table that Ms. Benson requested?",
     "c": [
-     "Tables and chairs for all guests",
-     "Two vegetarian mains, a gluten-free option, and a dessert table",
-     "Setup staff and cleanup",
-     "Beverages and a bar service"
+     "It requires a separate deposit.",
+     "It is provided at no extra cost.",
+     "It is available only for fewer than fifty guests.",
+     "It must be ordered by June 5."
     ],
     "a": 1,
-    "ex": "Carlos는 표준 패키지에 채식 메인 2종, 글루텐 프리 요리, 디저트 테이블이 추가 비용 없이 포함된다고 말합니다."
+    "ex": "첫 이메일에서 Benson이 디저트 테이블을 요청했고, 두 번째 이메일에서 Mendez가 뷔페 패키지에 추가 비용 없이 포함된다고 답했습니다."
    },
    {
     "id": "p7-16-3",
-    "type": "세부 정보",
-    "difficulty": 2,
-    "q": "What does Ms. Benson decide to add to the order?",
+    "type": "복수 지문 연계",
+    "difficulty": 3,
+    "q": "How much extra will Ms. Benson pay for the service she decides to add?",
     "c": [
-     "A live music performance",
-     "Extra vegetarian dishes",
-     "A setup service",
-     "A second dessert table"
+     "$80",
+     "$800",
+     "$200",
+     "Nothing"
     ],
     "a": 2,
-    "ex": "Laura는 자사 직원이 바쁘다는 이유로 설치 서비스(setup service)를 추가하고 싶다고 말합니다."
+    "ex": "세 번째 이메일에서 Benson이 설치(setup) 서비스를 추가하겠다고 했고, 두 번째 이메일에서 그 서비스는 추가로 200달러라고 했습니다."
    },
    {
     "id": "p7-16-4",
@@ -131,9 +131,9 @@
    },
    {
     "id": "p7-17-2",
-    "type": "세부 정보",
+    "type": "복수 지문 연계",
     "difficulty": 2,
-    "q": "How often will the Route 14 bus run during weekday peak hours?",
+    "q": "How often will the bus that replaces Route 9 for park employees run during weekday peak hours?",
     "c": [
      "Every thirty minutes",
      "Every hour",
@@ -141,21 +141,21 @@
      "Every twelve minutes"
     ],
     "a": 3,
-    "ex": "공지에 평일 출퇴근 시간에는 12분 간격으로 운행한다고 나옵니다."
+    "ex": "기사에서 Route 9이 폐지되고 직원들은 Route 14로 갈아타게 된다고 했고, 공지에서 Route 14는 평일 혼잡 시간대에 12분마다 운행한다고 했습니다."
    },
    {
     "id": "p7-17-3",
-    "type": "세부 정보",
-    "difficulty": 2,
-    "q": "Why is the Route 9 bus being discontinued?",
+    "type": "복수 지문 연계",
+    "difficulty": 3,
+    "q": "Which route will employees who used Route 9 most likely need after April 30?",
     "c": [
-     "It was replaced by a train line",
-     "Few passengers used it",
-     "The bus company went bankrupt",
-     "The park closed permanently"
+     "Route 9, with a new schedule",
+     "Route 14, after transferring at Central Station",
+     "A shuttle to the nearest station",
+     "Route 14, with an additional fee"
     ],
     "a": 1,
-    "ex": "기사에서 시 당국은 Route 9를 이용하는 승객이 적어 폐지한다고 밝혔습니다."
+    "ex": "기사에 Route 9은 4월 30일 이후 폐지되고 Central Station에서 환승한다고 했습니다. 공지에서 Route 14가 비즈니스 파크까지 연장되고, 인사팀 메시지에서도 환승을 안내합니다. 월 정기권은 추가 요금이 없습니다."
    },
    {
     "id": "p7-17-4",
@@ -211,17 +211,17 @@
   "questions": [
    {
     "id": "p7-18-1",
-    "type": "세부 정보",
+    "type": "복수 지문 연계",
     "difficulty": 2,
-    "q": "What was the original unit price of the toner cartridges on the invoice?",
+    "q": "How much less per toner cartridge will Kimura Design Studio pay after the correction?",
     "c": [
      "$58.00",
+     "$6.00",
      "$64.00",
-     "$9.25",
-     "$18.50"
+     "$12.00"
     ],
     "a": 1,
-    "ex": "송장에는 토너 카트리지 1개당 64달러로 기재되어 있습니다. 이후 정정된 가격은 58달러입니다."
+    "ex": "송장에는 카트리지 단가가 64달러였고, 이메일과 답신에서 합의한 가격은 58달러로 확인되었습니다. 차액은 6달러입니다."
    },
    {
     "id": "p7-18-2",
@@ -239,17 +239,17 @@
    },
    {
     "id": "p7-18-3",
-    "type": "추론",
+    "type": "복수 지문 연계",
     "difficulty": 3,
-    "q": "What is the most likely amount of the corrected total?",
+    "q": "What will the subtotal on the revised invoice most likely be?",
     "c": [
-     "Exactly $1,563.50",
-     "Less than $1,532.23",
-     "Exactly $1,000.00",
-     "More than $1,563.50"
+     "$1,563.50",
+     "$1,491.50",
+     "$1,532.23",
+     "$1,500.00"
     ],
     "a": 1,
-    "ex": "카트리지 가격이 64달러에서 58달러로 내려갔으므로 소계와 할인 후 총액 모두 원래보다 줄어듭니다. 정정 후 총액은 원래 청구액인 1,532.23달러보다 적습니다."
+    "ex": "원래 소계 1,563.50달러에서 카트리지 12개의 단가 차액 6달러씩, 즉 72달러가 줄어 1,491.50달러가 됩니다. (40×18.50 + 12×58 + 6×9.25 = 740 + 696 + 55.50)"
    },
    {
     "id": "p7-18-4",
@@ -319,17 +319,17 @@
    },
    {
     "id": "p7-19-2",
-    "type": "세부 정보",
-    "difficulty": 2,
-    "q": "What problem did the reviewer have with the spa voucher?",
+    "type": "복수 지문 연계",
+    "difficulty": 3,
+    "q": "Why was the reviewer most likely eligible for a spa voucher?",
     "c": [
-     "It was not given to the guest at check-in.",
-     "It only covered massages.",
-     "It had expired before the guest arrived.",
-     "It could not be used on weekends."
+     "The reviewer booked through the phone.",
+     "The reviewer visited in the summer.",
+     "The reviewer stayed on a weekend.",
+     "The reviewer stayed more than three nights."
     ],
     "a": 3,
-    "ex": "후기 작성자는 스파 바우처가 주말에는 사용할 수 없었다고 말하며 광고에 이 내용이 없었다고 지적합니다."
+    "ex": "광고에 3박 이상 예약하면 스파 바우처를 준다고 했고, 후기 작성자는 4박을 묵었습니다."
    },
    {
     "id": "p7-19-3",
@@ -361,7 +361,7 @@
    },
    {
     "id": "p7-19-5",
-    "type": "세부 정보",
+    "type": "복수 지문 연계",
     "difficulty": 3,
     "q": "In the manager's reply, what does \"We have also added a note on our website\" most likely refer to?",
     "c": [
@@ -399,17 +399,17 @@
   "questions": [
    {
     "id": "p7-20-1",
-    "type": "세부 정보",
+    "type": "복수 지문 연계",
     "difficulty": 2,
-    "q": "What is required of candidates according to the job posting?",
+    "q": "How many days after the application deadline is Mr. Kwon's interview scheduled?",
     "c": [
-     "Knowledge of a foreign language other than English",
-     "A certificate from a government agency",
-     "A degree in accounting or finance and English fluency",
-     "Five years of audit experience"
+     "Two days",
+     "Seven days",
+     "Twelve days",
+     "Twenty days"
     ],
     "a": 2,
-    "ex": "구인 공고는 회계 또는 재무 학위와 영어 유창성을 요구합니다."
+    "ex": "공고의 지원 마감은 8월 15일이고 면접 초대장의 면접일은 8월 27일이므로 12일 뒤입니다."
    },
    {
     "id": "p7-20-2",
@@ -427,17 +427,17 @@
    },
    {
     "id": "p7-20-3",
-    "type": "추론",
+    "type": "복수 지문 연계",
     "difficulty": 3,
-    "q": "Why does Mr. Kwon mention that he is available after August 20?",
+    "q": "What can be inferred about the interview date?",
     "c": [
-     "He is not free before that date and wants a time slot.",
-     "He wants to start working right away.",
-     "He is moving to another city in late August.",
-     "He needs more time to finish his degree."
+     "It falls within the period Mr. Kwon said he was available.",
+     "It was chosen before Mr. Kwon applied.",
+     "It is earlier than Mr. Kwon wanted.",
+     "It must be changed by August 20."
     ],
     "a": 0,
-    "ex": "Mr. Kwon은 8월 20일 이후에 면접이 가능하다고 밝혀 면접 시간 조율을 돕고 있습니다."
+    "ex": "Kwon은 지원서에서 8월 20일 이후에 면접이 가능하다고 했고, 면접일은 8월 27일이므로 가능한 기간 안에 있습니다."
    },
    {
     "id": "p7-20-4",

@@ -28,7 +28,7 @@ export const MOCK_SPECS = {
       ['5', { items: 30 }],
       ['6', { sets: 4 }],
       ['7s', { items: 29 }],
-      ['7m', { sets: 5 }],
+      ['7m', { sets: 5, docs: { 2: 2, 3: 3 } }],
     ],
   },
 };
@@ -125,6 +125,15 @@ export function buildMock({ mode, items, groups, itemById, rand = Math.random, s
       ordered.push(...sets.flatMap((g) => g.itemIds.map((id) => itemById[id])));
     } else if (need.items !== undefined) {
       ordered.push(...pickPractice({ items, groups, itemById, part, count: need.items, rand, seen }));
+    } else if (need.docs) {
+      // 복수 지문: 실제 시험처럼 이중 지문 2세트와 삼중 지문 3세트를 고른다(문서 수별로 따로 뽑는다).
+      const pool = groups.filter((g) => g.part === part && g.setType === setType);
+      for (const [docCount, sets] of Object.entries(need.docs)) {
+        const ofKind = pool.filter((g) => g.docCount === Number(docCount));
+        const picked = orderByNovelty(ofKind, (g) => g.itemIds, seen, rand).slice(0, sets);
+        if (picked.length < sets) throw new Error(`문서 ${docCount}개짜리 복수 지문 세트가 ${sets}개 필요하지만 ${picked.length}개뿐입니다`);
+        ordered.push(...picked.flatMap((g) => g.itemIds.map((id) => itemById[id])));
+      }
     } else {
       ordered.push(...pickPractice({ items, groups, itemById, part, setType, count: need.sets, rand, seen }));
     }
